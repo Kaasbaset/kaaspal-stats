@@ -19,8 +19,6 @@ PAL_NAMES = json.loads((Path(__file__).parent / "pal_names.json").read_text("utf
 TICKS = 10_000_000  # per second
 MAX_GAP = 45 * 60   # longest gap between samples that still counts as playtime
 SAVED_RECENTLY = 10 * 60
-PUBLIC_SETTINGS = ["ExpRate", "PalCaptureRate", "PalSpawnNumRate", "CollectionDropRate", "EnemyDropItemRate",
-                   "WorkSpeedRate", "ItemWeightRate", "PalEggDefaultHatchingTime", "DeathPenalty"]
 
 # The library predates this property type (used in PS5 players' saves).
 _property = FArchiveReader.property
@@ -134,10 +132,9 @@ def records(path):
     }
 
 
-def settings(path):
-    text = Path(path).read_text("utf-8", errors="replace")
-    return {k: m[1].strip('"') for k in PUBLIC_SETTINGS if (m := re.search(rf"[(,]{k}=([^,)]*)", text))} | {
-        "ServerName": m[1] if (m := re.search(r'[(,]ServerName="([^"]*)"', text)) else "Palworld server"}
+def server_name(path):
+    m = re.search(r'[(,]ServerName="([^"]*)"', Path(path).read_text("utf-8", errors="replace"))
+    return m[1] if m else "Palworld server"
 
 
 def build(world_dir, ini, previous):
@@ -185,7 +182,7 @@ def build(world_dir, ini, previous):
     return {
         "savedAt": saved.isoformat(timespec="seconds"), "clock": real,
         "day": int(val(clock["GameDateTimeTicks"]) // (864 * 10**9)) + 1,
-        "settings": settings(ini), "players": players,
+        "server": server_name(ini), "players": players,
         "guilds": [{"name": g["name"], "members": sorted(names[u] for u in g["last_online"])} for g in teams if g["last_online"]],
     }
 

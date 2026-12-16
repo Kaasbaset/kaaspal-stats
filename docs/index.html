@@ -44,7 +44,6 @@ footer{margin-top:48px;font-size:.875rem;color:var(--dim)}
       <option value="species">Species caught</option><option value="bosses">Bosses beaten</option></select></label></div>
   <div id="players"></div>
   <h2>Guilds</h2><ul id="guilds"></ul>
-  <h2>Server rates</h2><dl id="settings"></dl>
   <footer>Unofficial fan page for a private server. Playtime is an estimate, counted from when this page started tracking.</footer>
 </main>
 <script>
@@ -55,9 +54,6 @@ const ago = iso => { const s = (Date.now() - new Date(iso)) / 1000;
   return s < 90 ? "just now" : s < 5400 ? `${Math.round(s/60)} min ago` : s < 129600 ? `${Math.round(s/3600)} hours ago` : `${Math.round(s/86400)} days ago`; };
 const dur = s => s < 3600 ? `${Math.floor((s||0)/60)} min` : `${Math.floor(s/3600)}h ${Math.floor(s%3600/60)}m`;
 const pair = (k, v) => { const d = el("div"); d.append(el("dt", "", k), el("dd", "", v)); return d; };
-const labels = {ExpRate:"XP",PalCaptureRate:"Capture rate",PalSpawnNumRate:"Wild Pals",CollectionDropRate:"Resource drops",EnemyDropItemRate:"Enemy loot",WorkSpeedRate:"Work speed",ItemWeightRate:"Item weight",PalEggDefaultHatchingTime:"Egg hatching",DeathPenalty:"Drop on death"};
-const death = {None:"Nothing",Item:"Items, not equipment",ItemAndEquipment:"Items and equipment",All:"Everything, team Pals too"};
-const setting = (k, v) => k === "DeathPenalty" ? death[v] ?? v : k === "PalEggDefaultHatchingTime" ? `up to ${+v} hours` : `${+v}x`;
 const score = {level:p=>`Lv ${p.level}`,playtime:p=>dur(p.playtime),caught:p=>n(p.caught),species:p=>n(p.species),bosses:p=>n(p.bosses)};
 let data;
 
@@ -82,14 +78,13 @@ function drawPlayers() {
 }
 
 function draw() {
-  const s = data.settings, fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
-  $("title").textContent = s.ServerName; document.title = `${s.ServerName} stats`;
+  const fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
+  $("title").textContent = data.server; document.title = `${data.server} stats`;
   $("updated").textContent = `World last saved ${ago(data.savedAt)}`;
   const fact = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("span", "small dim", k)); return d; };
   $("facts").replaceChildren(fact(`Day ${data.day}`, "in the world"), fact(fresh ? data.players.filter(p => p.online).length : 0, "online at last update"),
     fact(data.players.length, "players"), fact(n(data.players.reduce((t, p) => t + (p.caught || 0), 0)), "Pals caught"));
   $("guilds").replaceChildren(...data.guilds.map(g => el("li", "", `${g.name}: ${g.members.join(", ")}`)));
-  $("settings").replaceChildren(...Object.entries(labels).filter(([k]) => k in s).map(([k, l]) => pair(l, setting(k, s[k]))));
   drawPlayers();
 }
 
