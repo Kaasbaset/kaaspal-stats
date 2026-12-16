@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-16T13:16:04+00:00",
- "clock": 4951820000,
- "day": 1,
+ "savedAt": "2026-12-16T13:44:04+00:00",
+ "clock": 21751900000,
+ "day": 2,
  "settings": {
   "ExpRate": "10",
   "PalCaptureRate": "2.2",
@@ -17,23 +17,23 @@
  "players": [
   {
    "name": "Cheesebeast69",
-   "level": 3,
-   "exp": 370,
-   "guild": "Unnamed Guild",
+   "level": 7,
+   "exp": 2218,
+   "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-16T13:16:04+00:00",
-   "playtime": 60,
+   "lastSeen": "2026-12-16T13:44:04+00:00",
+   "playtime": 1740,
    "pals": 0,
    "topPals": [],
    "caught": 0,
    "species": 0,
    "bosses": 0,
-   "technologies": 7
+   "technologies": 10
   }
  ],
  "guilds": [
   {
-   "name": "Unnamed Guild",
+   "name": "Cheesepal",
    "members": [
     "Cheesebeast69"
    ]
