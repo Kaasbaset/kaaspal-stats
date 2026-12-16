@@ -1,0 +1,232 @@
+"""Read a Palworld world save over SFTP and write public stats to docs/data/stats.json.
+
+Usage: python collector/collect.py [--local WORLD_DIR --ini PalWorldSettings.ini]
+Env for SFTP mode: SFTP_HOST, SFTP_PORT, SFTP_USER, SFTP_KEY (key path), SFTP_KNOWN_HOSTS (optional path)
+Only names and game stats are published: never IDs, platform accounts, IPs or passwords.
+"""
+import argparse, collections, contextlib, io, json, os, re, struct, subprocess, sys, tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+import ooz
+from palworld_save_tools.archive import FArchiveReader
+from palworld_save_tools.gvas import GvasFile
+from palworld_save_tools.paltypes import PALWORLD_TYPE_HINTS as HINTS
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "docs" / "data" / "stats.json"
+PAL_NAMES = json.loads((Path(__file__).parent / "pal_names.json").read_text("utf-8"))
+TICKS = 10_000_000  # per second
+MAX_GAP = 45 * 60   # longest gap between samples that still counts as playtime
+SAVED_RECENTLY = 10 * 60
+PUBLIC_SETTINGS = ["ExpRate", "PalCaptureRate", "PalSpawnNumRate", "CollectionDropRate", "EnemyDropItemRate",
+                   "WorkSpeedRate", "ItemWeightRate", "PalEggDefaultHatchingTime", "DeathPenalty"]
+
+# The library predates this property type (used in PS5 players' saves).
+_property = FArchiveReader.property
+def _patched(self, type_name, size, path, nested_caller_path=""):
+    if type_name == "UInt64Property":
+        return {"id": self.optional_guid(), "value": self.u64(), "type": type_name}
+    return _property(self, type_name, size, path, nested_caller_path)
+FArchiveReader.property = _patched
+
+
+def val(x):
+    while isinstance(x, dict) and "value" in x:
+        x = x["value"]
+    return x
+
+
+def load_sav(path):
+    d = Path(path).read_bytes()
+    size, csize = struct.unpack("<II", d[:8])
+    if d[8:11] != b"PlM":
+        raise ValueError(f"Unsupported save format {d[8:12]!r}")
+    raw = ooz.decompress(d[12:12 + csize], size)
+    with contextlib.redirect_stdout(io.StringIO()):
+        return GvasFile.read(raw, HINTS, {}, allow_nan=True).properties
+
+
+def raw_bytes(entry):
+    x = val(entry["value"]["RawData"])
+    return bytes(x["values"] if isinstance(x, dict) else x)
+
+
+def characters(world):
+    for e in val(world.get("CharacterSaveParameterMap", [])) or []:
+        with contextlib.redirect_stdout(io.StringIO()):
+            obj = FArchiveReader(raw_bytes(e), HINTS, {}, allow_nan=True).properties_until_end()
+        yield str(val(e["key"]["PlayerUId"])), obj["SaveParameter"]["value"]
+
+
+def fstring(b, o):
+    """Return (text, next offset), or None if there is no string at o."""
+    if o + 4 > len(b):
+        return None
+    n = struct.unpack_from("<i", b, o)[0]
+    if n == 0:
+        return "", o + 4
+    size, enc, end = (n, "utf-8", 1) if n > 0 else (-n * 2, "utf-16-le", 2)
+    if size > 400 or o + 4 + size > len(b):
+        return None
+    try:
+        return b[o + 4:o + 4 + size - end].decode(enc), o + 4 + size
+    except UnicodeDecodeError:
+        return None
+
+
+def uid_bytes(uid):
+    """On-disk form of a UID: four little-endian 32-bit words."""
+    h = bytes.fromhex(uid.replace("-", ""))
+    return b"".join(h[i:i + 4][::-1] for i in range(0, 16, 4))
+
+
+def guilds(world, players):
+    """Return [{name, uids, last_online{uid: ticks}}]."""
+    out = []
+    for e in val(world.get("GroupSaveDataMap", [])) or []:
+        if "::Guild" not in str(val(e["value"]["GroupType"])):
+            continue
+        b = raw_bytes(e)
+        seen = {}
+        for uid, name in players.items():
+            key, at = uid_bytes(uid), -1
+            while (at := b.find(key, at + 1)) >= 0:
+                s = fstring(b, at + 24)  # uid, int64 last online, name
+                if s and s[0] == name:
+                    seen[uid] = struct.unpack_from("<q", b, at + 16)[0]
+        # id, group name, member handles (32 bytes each), then the guild name further on
+        _, o = fstring(b, 16)
+        o += 4 + 32 * struct.unpack_from("<I", b, o)[0]
+        name = None
+        for i in range(o, min(o + 400, len(b) - 4)):
+            s = fstring(b, i)
+            if s and len(s[0]) >= 2 and s[0].isprintable():
+                name = s[0]
+                break
+        out.append({"name": name or "Unnamed Guild", "last_online": seen})
+    return out
+
+
+def pal_name(cid):
+    base = re.sub(r"^(BOSS|Boss)_", "", cid)
+    return PAL_NAMES.get(base.lower()) or re.sub(r"(?<=[a-z])(?=[A-Z])", " ", base.replace("_", " "))
+
+
+def num(sp, key, default=0):
+    x = val(sp.get(key, default))
+    return x if isinstance(x, (int, float)) else default
+
+
+def records(path):
+    """Progress counters from a player's own file. Missing keys mean nothing happened yet."""
+    if not path.exists():
+        return {}
+    save = val(load_sav(path)["SaveData"])
+    rec = val(save.get("RecordData", {})) or {}
+    entries = lambda k: val(rec.get(k, [])) or []
+    caught = {str(val(e["key"])).lower(): int(val(e["value"])) for e in entries("PalCaptureCount")}
+    return {
+        "caught": sum(caught.values()),
+        "species": sum(1 for n in caught.values() if n),
+        "bosses": sum(1 for e in entries("NormalBossDefeatFlag") if val(e["value"])),
+        "technologies": len((val(save.get("UnlockedRecipeTechnologyNames", {})) or {}).get("values", [])),
+    }
+
+
+def settings(path):
+    text = Path(path).read_text("utf-8", errors="replace")
+    return {k: m[1].strip('"') for k in PUBLIC_SETTINGS if (m := re.search(rf"[(,]{k}=([^,)]*)", text))} | {
+        "ServerName": m[1] if (m := re.search(r'[(,]ServerName="([^"]*)"', text)) else "Palworld server"}
+
+
+def build(world_dir, ini, previous):
+    level = world_dir / "Level.sav"
+    saved = datetime.fromtimestamp(level.stat().st_mtime, timezone.utc)
+    world = val(load_sav(level)["worldSaveData"])
+    clock = val(world["GameTimeSaveData"])
+    real = val(clock["RealDateTimeTicks"])
+    recently_saved = (datetime.now(timezone.utc) - saved).total_seconds() < SAVED_RECENTLY
+
+    people, pals = {}, collections.defaultdict(list)
+    for uid, sp in characters(world):
+        if val(sp.get("IsPlayer", False)):
+            people[uid] = sp
+        elif (owner := sp.get("OwnerPlayerUId")) is not None:
+            cid = str(val(sp.get("CharacterID", "Unknown")))
+            pals[str(val(owner))].append({
+                "name": pal_name(cid), "level": int(num(sp, "Level", 1)),
+                "lucky": bool(val(sp.get("IsRarePal", False))), "alpha": cid.upper().startswith("BOSS_")})
+    names = {u: str(val(sp.get("NickName", "Unknown"))) for u, sp in people.items()}
+    teams = guilds(world, names)
+
+    # A clock that went backwards means the world was reset, so playtime starts again.
+    same_world = previous.get("clock", 0) <= real
+    before = {p["name"]: p for p in previous.get("players", [])} if same_world else {}
+    gap = (real - previous.get("clock", real)) / TICKS if same_world else 0
+
+    players = []
+    for uid, sp in people.items():
+        team = next((g for g in teams if uid in g["last_online"]), None)
+        away = (real - team["last_online"][uid]) / TICKS if team else None
+        active = away is not None and away < 60
+        owned = sorted(pals[uid], key=lambda p: -p["level"])
+        played = before.get(names[uid], {}).get("playtime", 0)
+        if active and 0 < gap <= MAX_GAP:
+            played += gap
+        players.append({
+            "name": names[uid], "level": int(num(sp, "Level", 1)), "exp": int(num(sp, "Exp")),
+            "guild": team["name"] if team else None, "online": active and recently_saved,
+            "lastSeen": datetime.fromtimestamp(saved.timestamp() - max(away, 0), timezone.utc).isoformat(timespec="seconds")
+            if away is not None else None,
+            "playtime": round(played), "pals": len(owned), "topPals": owned[:6],
+            **records(world_dir / "Players" / (uid.replace("-", "").upper() + ".sav"))})
+    players.sort(key=lambda p: (-p["level"], -p["exp"], p["name"].lower()))
+    return {
+        "savedAt": saved.isoformat(timespec="seconds"), "clock": real,
+        "day": int(val(clock["GameDateTimeTicks"]) // (864 * 10**9)) + 1,
+        "settings": settings(ini), "players": players,
+        "guilds": [{"name": g["name"], "members": sorted(names[u] for u in g["last_online"])} for g in teams if g["last_online"]],
+    }
+
+
+def sftp(batch):
+    e = os.environ
+    cmd = ["sftp", "-q", "-b", "-", "-i", e["SFTP_KEY"], "-o", "IdentitiesOnly=yes", "-o", "BatchMode=yes", "-o", "ConnectTimeout=20"]
+    if e.get("SFTP_KNOWN_HOSTS"):
+        cmd += ["-o", f"UserKnownHostsFile={e['SFTP_KNOWN_HOSTS']}", "-o", "StrictHostKeyChecking=yes"]
+    cmd += ["-P", e.get("SFTP_PORT", "2022"), f"{e['SFTP_USER']}@{e['SFTP_HOST']}"]
+    r = subprocess.run(cmd, input=batch, text=True, capture_output=True, timeout=180)
+    if r.returncode:
+        raise RuntimeError(f"SFTP failed: {r.stderr.strip()[-300:]}")
+
+
+def download(tmp):
+    """Read-only: fetches the config, then the active world without its backups."""
+    cfg = "Pal/Saved/Config/LinuxServer"
+    t = tmp.as_posix()
+    sftp(f'get {cfg}/GameUserSettings.ini "{t}/gus.ini"\nget {cfg}/PalWorldSettings.ini "{t}/pal.ini"\n')
+    wid = re.search(r"^DedicatedServerName=(\w+)", (tmp / "gus.ini").read_text("utf-8", errors="replace"), re.M)[1]
+    (tmp / "Players").mkdir()
+    w = f"Pal/Saved/SaveGames/0/{wid}"
+    sftp(f'get -p {w}/Level.sav "{t}/Level.sav"\n-get -p {w}/Players/*.sav "{t}/Players/"\n')
+    return tmp, tmp / "pal.ini"
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("--local", type=Path)
+    a.add_argument("--ini", type=Path)
+    a.add_argument("--out", type=Path, default=OUT)
+    a = a.parse_args()
+    previous = json.loads(a.out.read_text("utf-8")) if a.out.exists() else {}
+    with tempfile.TemporaryDirectory() as t:
+        world, ini = (a.local, a.ini) if a.local else download(Path(t))
+        stats = build(world, ini, previous)
+    a.out.parent.mkdir(parents=True, exist_ok=True)
+    a.out.write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    print(f"day {stats['day']}, {len(stats['players'])} player(s), saved {stats['savedAt']}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

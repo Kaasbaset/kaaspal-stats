@@ -1,0 +1,6 @@
+__pycache__/
+*.sav
+*.ini
+.env
+kinetic_pal*
+.claude/

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kaaspal stats</title>
+<style>
+:root{--bg:#f6f3e8;--card:#fffdf6;--ink:#26301f;--dim:#667058;--line:#ddd8c4;--accent:#b36b00;--bar:#f0b429;--on:#2e7d46}
+@media(prefers-color-scheme:dark){:root{--bg:#171c15;--card:#20271d;--ink:#eef0e4;--dim:#a3ac95;--line:#353e30;--accent:#f5bd45;--bar:#f0b429;--on:#6fd08c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:40px 20px 60px}
+h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;margin:0 0 10px;letter-spacing:-.03em}
+h2{font-size:1.15rem;margin:44px 0 12px}
+p{margin:0}.dim{color:var(--dim)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:26px;padding:18px 0;border-block:1px solid var(--line)}
+.facts b{display:block;font-size:1.6rem;line-height:1.2}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin-bottom:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{display:grid;grid-template-columns:2ch 1fr auto;gap:14px;align-items:center;padding:14px 18px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.rank{color:var(--dim);font-variant-numeric:tabular-nums}
+.name{font-weight:650;overflow-wrap:anywhere}.online{color:var(--on);font-weight:600}
+.small{font-size:.875rem}.score{text-align:right;font-weight:700;font-size:1.2rem;white-space:nowrap}
+.body{padding:4px 18px 18px;border-top:1px solid var(--line)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:14px 0 0}
+dt{color:var(--dim);font-size:.875rem}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+li{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:.9rem}
+footer{margin-top:48px;font-size:.875rem;color:var(--dim)}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Kaaspal</h1>
+  <p class="dim" id="updated" role="status">Loading stats…</p>
+  <div class="facts" id="facts"></div>
+  <div class="bar"><h2>Players</h2>
+    <label class="small dim">Sort by <select id="sort">
+      <option value="level">Level</option><option value="playtime">Playtime</option><option value="caught">Pals caught</option>
+      <option value="species">Species caught</option><option value="bosses">Bosses beaten</option></select></label></div>
+  <div id="players"></div>
+  <h2>Guilds</h2><ul id="guilds"></ul>
+  <h2>Server rates</h2><dl id="settings"></dl>
+  <footer>Unofficial fan page for a private server. Playtime is an estimate, counted from when this page started tracking.</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const n = x => (x ?? 0).toLocaleString("en");
+const ago = iso => { const s = (Date.now() - new Date(iso)) / 1000;
+  return s < 90 ? "just now" : s < 5400 ? `${Math.round(s/60)} min ago` : s < 129600 ? `${Math.round(s/3600)} hours ago` : `${Math.round(s/86400)} days ago`; };
+const dur = s => s < 3600 ? `${Math.floor((s||0)/60)} min` : `${Math.floor(s/3600)}h ${Math.floor(s%3600/60)}m`;
+const pair = (k, v) => { const d = el("div"); d.append(el("dt", "", k), el("dd", "", v)); return d; };
+const labels = {ExpRate:"XP",PalCaptureRate:"Capture rate",PalSpawnNumRate:"Wild Pals",CollectionDropRate:"Resource drops",EnemyDropItemRate:"Enemy loot",WorkSpeedRate:"Work speed",ItemWeightRate:"Item weight",PalEggDefaultHatchingTime:"Egg hatching",DeathPenalty:"Drop on death"};
+const death = {None:"Nothing",Item:"Items, not equipment",ItemAndEquipment:"Items and equipment",All:"Everything, team Pals too"};
+const setting = (k, v) => k === "DeathPenalty" ? death[v] ?? v : k === "PalEggDefaultHatchingTime" ? `up to ${+v} hours` : `${+v}x`;
+const score = {level:p=>`Lv ${p.level}`,playtime:p=>dur(p.playtime),caught:p=>n(p.caught),species:p=>n(p.species),bosses:p=>n(p.bosses)};
+let data;
+
+function drawPlayers() {
+  const key = $("sort").value, open = new Set([...document.querySelectorAll("details[open]")].map(d => d.dataset.name));
+  const fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
+  const list = [...data.players].sort((a, b) => (b[key]||0) - (a[key]||0) || b.exp - a.exp);
+  $("players").replaceChildren(...list.map((p, i) => {
+    const d = el("details"), s = el("summary"), who = el("div"), body = el("div", "body"), dl = el("dl");
+    d.dataset.name = p.name; d.open = open.has(p.name) || list.length === 1;
+    const on = p.online && fresh;
+    who.append(el("div", "name", p.name), el("div", "small " + (on ? "online" : "dim"), on ? "Online at last update" : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"));
+    s.append(el("span", "rank", i + 1), who, el("div", "score", score[key](p)));
+    dl.append(pair("Level", p.level), pair("Total XP", n(p.exp)), pair("Playtime", dur(p.playtime)), pair("Pals owned", n(p.pals)), pair("Pals caught", n(p.caught)),
+      pair("Species caught", n(p.species)), pair("Bosses beaten", n(p.bosses)), pair("Technologies", n(p.technologies)), pair("Guild", p.guild ?? "None"));
+    body.append(dl);
+    if (p.topPals.length) { const ul = el("ul"); ul.append(...p.topPals.map(x => el("li", "", `${x.name} · Lv ${x.level}${x.lucky ? " · Lucky" : ""}${x.alpha ? " · Alpha" : ""}`)));
+      const h = el("p", "small dim", "Strongest Pals"); h.style.marginTop = "16px"; body.append(h, ul); }
+    d.append(s, body); return d;
+  }));
+  if (!list.length) $("players").append(el("p", "dim", "Nobody has joined this world yet."));
+}
+
+function draw() {
+  const s = data.settings, fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
+  $("title").textContent = s.ServerName; document.title = `${s.ServerName} stats`;
+  $("updated").textContent = `World last saved ${ago(data.savedAt)}`;
+  const fact = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("span", "small dim", k)); return d; };
+  $("facts").replaceChildren(fact(`Day ${data.day}`, "in the world"), fact(fresh ? data.players.filter(p => p.online).length : 0, "online at last update"),
+    fact(data.players.length, "players"), fact(n(data.players.reduce((t, p) => t + (p.caught || 0), 0)), "Pals caught"));
+  $("guilds").replaceChildren(...data.guilds.map(g => el("li", "", `${g.name}: ${g.members.join(", ")}`)));
+  $("settings").replaceChildren(...Object.entries(labels).filter(([k]) => k in s).map(([k, l]) => pair(l, setting(k, s[k]))));
+  drawPlayers();
+}
+
+async function load() {
+  try { const r = await fetch(`data/stats.json?t=${Date.now()}`); if (!r.ok) throw new Error(r.status); data = await r.json(); draw(); }
+  catch { if (!data) $("updated").textContent = "Couldn't load the stats. Try again in a few minutes."; }
+}
+$("sort").addEventListener("change", drawPlayers);
+load(); setInterval(load, 5 * 60e3);
+</script>
+</body>
+</html>
