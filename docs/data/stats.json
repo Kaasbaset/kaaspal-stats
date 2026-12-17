@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-17T23:30:39+00:00",
- "clock": 1237412690000,
+ "savedAt": "2026-12-17T23:34:39+00:00",
+ "clock": 1239812730000,
  "day": 68,
  "server": "Kaaspal",
  "players": [
@@ -76,7 +76,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1014,
-   "crafted": 7914,
+   "crafted": 7975,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -87,10 +87,10 @@
   {
    "name": "Faycal",
    "level": 60,
-   "exp": 6835388,
+   "exp": 6911779,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:30:39+00:00",
+   "lastSeen": "2026-12-17T23:34:39+00:00",
    "pals": 78,
    "bestIv": {
     "name": "Female Soldier03",
@@ -156,9 +156,9 @@
    "camps": 0,
    "effigies": 9,
    "spheres": 882,
-   "crafted": 7135,
+   "crafted": 7196,
    "areas": 30,
-   "fastTravel": 28,
+   "fastTravel": 29,
    "notes": 4,
    "npcs": 6,
    "seen": 57,
@@ -167,10 +167,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 57,
-   "exp": 4970206,
+   "exp": 4978997,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:30:39+00:00",
+   "lastSeen": "2026-12-17T23:34:39+00:00",
    "pals": 79,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -236,22 +236,22 @@
    "camps": 1,
    "effigies": 7,
    "spheres": 1016,
-   "crafted": 7909,
+   "crafted": 7970,
    "areas": 28,
    "fastTravel": 23,
    "notes": 3,
    "npcs": 10,
    "seen": 72,
-   "technologies": 109
+   "technologies": 110
   },
   {
    "name": "Tiffie",
    "level": 51,
-   "exp": 2642722,
+   "exp": 2677767,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:30:39+00:00",
-   "pals": 40,
+   "lastSeen": "2026-12-17T23:34:39+00:00",
+   "pals": 45,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -263,11 +263,39 @@
     "alpha": true
    },
    "lucky": 0,
-   "alphas": 5,
+   "alphas": 6,
    "topPals": [
     {
      "name": "Ronin",
      "id": "Ronin",
+     "level": 49,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Arsox",
+     "id": "FlameBuffalo",
+     "level": 49,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Vanwyrm Cryst",
+     "id": "BirdDragon_Ice",
+     "level": 49,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 49,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Jormuntide",
+     "id": "Umihebi",
      "level": 49,
      "lucky": false,
      "alpha": false
@@ -278,34 +306,6 @@
      "level": 47,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Naughty Cat",
-     "id": "NaughtyCat",
-     "level": 47,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Wixen",
-     "id": "FoxMage",
-     "level": 43,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Sibelyx",
-     "id": "WhiteMoth",
-     "level": 40,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Lamball",
-     "id": "Sheepball",
-     "level": 38,
-     "lucky": false,
-     "alpha": false
     }
    ],
    "caught": 46,
@@ -316,7 +316,7 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1024,
-   "crafted": 7980,
+   "crafted": 8041,
    "areas": 26,
    "fastTravel": 17,
    "notes": 0,
@@ -396,7 +396,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 883,
-   "crafted": 7155,
+   "crafted": 7216,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -476,7 +476,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 300,
-   "crafted": 3590,
+   "crafted": 3651,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -486,6 +486,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-17T23:34:39+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-17T23:30:39+00:00",
    "who": "Dracule MiGoat",
@@ -839,12 +845,6 @@
    "who": "Dracule MiGoat",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (68 total)"
-  },
-  {
-   "t": "2026-12-17T21:15:39+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (60 total)"
   }
  ],
  "records": {
