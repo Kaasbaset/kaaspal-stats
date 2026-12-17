@@ -1,16 +1,68 @@
 {
- "savedAt": "2026-12-17T02:18:35+00:00",
- "clock": 474455430000,
- "day": 26,
+ "savedAt": "2026-12-17T08:39:09+00:00",
+ "clock": 702512740000,
+ "day": 37,
  "server": "Kaaspal",
  "players": [
   {
-   "name": "Cheesebeast69",
-   "level": 41,
-   "exp": 995222,
+   "name": "KoldFang",
+   "level": 42,
+   "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T01:36:15+00:00",
+   "lastSeen": "2026-12-17T02:36:44+00:00",
+   "playtime": 0,
+   "pals": 43,
+   "topPals": [
+    {
+     "name": "Cat Vampire",
+     "level": 41,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Relaxaurus",
+     "level": 41,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Mammorest",
+     "level": 41,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "King Alpaca",
+     "level": 41,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Nitewing",
+     "level": 41,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Gumoss",
+     "level": 37,
+     "lucky": false,
+     "alpha": true
+    }
+   ],
+   "caught": 42,
+   "species": 32,
+   "bosses": 6,
+   "technologies": 152
+  },
+  {
+   "name": "Cheesebeast69",
+   "level": 41,
+   "exp": 934588,
+   "guild": "Cheesepal",
+   "online": false,
+   "lastSeen": "2026-12-17T01:36:44+00:00",
    "playtime": 2070,
    "pals": 75,
    "topPals": [
@@ -57,64 +109,12 @@
    "technologies": 114
   },
   {
-   "name": "KoldFang",
-   "level": 39,
-   "exp": 836720,
-   "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-17T02:18:35+00:00",
-   "playtime": 0,
-   "pals": 40,
-   "topPals": [
-    {
-     "name": "Relaxaurus",
-     "level": 37,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Mammorest",
-     "level": 37,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Gumoss",
-     "level": 37,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "King Alpaca",
-     "level": 37,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Nitewing",
-     "level": 37,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Mammorest",
-     "level": 34,
-     "lucky": false,
-     "alpha": false
-    }
-   ],
-   "caught": 39,
-   "species": 29,
-   "bosses": 5,
-   "technologies": 151
-  },
-  {
    "name": "Dracule MiGoat",
    "level": 36,
-   "exp": 579448,
+   "exp": 544422,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-16T19:22:12+00:00",
+   "lastSeen": "2026-12-16T19:22:40+00:00",
    "playtime": 0,
    "pals": 42,
    "topPals": [
@@ -163,10 +163,10 @@
   {
    "name": "Tiffie",
    "level": 31,
-   "exp": 329271,
+   "exp": 310265,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T01:09:44+00:00",
+   "lastSeen": "2026-12-17T01:10:12+00:00",
    "playtime": 330,
    "pals": 24,
    "topPals": [
@@ -215,10 +215,10 @@
   {
    "name": "Faycal",
    "level": 27,
-   "exp": 197304,
+   "exp": 212893,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T00:44:07+00:00",
+   "lastSeen": "2026-12-17T00:44:35+00:00",
    "playtime": 0,
    "pals": 29,
    "topPals": [
