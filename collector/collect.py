@@ -105,6 +105,9 @@ def guilds(world, players):
     return out
 
 
+PALDECK = {p["id"].lower(): p["id"] for p in json.loads((Path(__file__).with_name("paldeck.json")).read_text("utf-8"))}
+
+
 def pal_name(cid):
     base = re.sub(r"^(BOSS|Boss)_", "", cid)
     return PAL_NAMES.get(base.lower()) or re.sub(r"(?<=[a-z])(?=[A-Z])", " ", base.replace("_", " "))
@@ -129,6 +132,7 @@ def records(path):
     crafted = count("CraftItemCount")
     return {
         "caught": sum(caught.values()),
+        "deck": sorted(PALDECK[k.lower()] for k, n in caught.items() if n and k.lower() in PALDECK),
         "species": sum(1 for n in caught.values() if n),
         "bosses": sum(1 for e in entries("NormalBossDefeatFlag") if val(e["value"])),
         "towers": sum(count("TowerBossDefeatCount").values()),

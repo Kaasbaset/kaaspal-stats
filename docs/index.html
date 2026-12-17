@@ -212,6 +212,30 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 .rec small{color:var(--dim);font-weight:700}
 .rec.first{border-left:4px solid var(--accent)}.rec.best{border-left:4px solid var(--grass)}
 .sec{margin-top:40px}
+
+.race{display:grid;gap:10px;margin-bottom:18px}
+.racer{display:grid;grid-template-columns:28px minmax(110px,180px) 1fr auto;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:10px 14px;animation:enter .5s var(--ease) both;animation-delay:calc(var(--i)*50ms)}
+.racer .pos{font:700 1.1rem Fredoka,sans-serif;color:var(--dim);text-align:center}
+.racer b{font:600 1rem Fredoka,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.racer .bar{height:12px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.racer .bar i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--grass),var(--accent));border-radius:inherit;animation:grow 1s var(--ease) both}
+@keyframes grow{from{width:0}}
+.racer .num{font-weight:800;text-align:right;white-space:nowrap}.racer .num small{display:block;color:var(--dim);font-weight:700;font-size:.78rem}
+.racer.lead{border-color:var(--accent)}
+.deckbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.deckbar button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+.deckbar button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.deckbar .sep{width:1px;height:28px;background:var(--line);margin:0 4px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
+.mon{position:relative;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px 4px 6px;transition:transform .2s var(--ease)}
+.mon:hover{transform:translateY(-2px)}
+.mon img{width:52px;height:52px;border-radius:50%;background:var(--surface-2);display:block;margin:0 auto 4px}
+.mon .no{position:absolute;top:4px;left:7px;font-size:.68rem;font-weight:800;color:var(--dim)}
+.mon span{display:block;font-size:.72rem;font-weight:800;line-height:1.15;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mon.miss img{filter:grayscale(1) brightness(.35);opacity:.55}
+.mon.miss span{color:var(--dim)}
+.mon.got{border-color:var(--grass)}
+@media(max-width:560px){.racer{grid-template-columns:22px 1fr auto}.racer .bar{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -250,6 +274,14 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
     <h2 id="ph">Level progress</h2>
     <p class="lead">Each player's level over time. Tap a name to hide or show them.</p>
     <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="dh">
+    <h2 id="dh">Paldeck race</h2>
+    <p class="lead">Who is closest to catching every Pal? Pick a player to see which Pals they still need.</p>
+    <div class="race" id="race"></div>
+    <div class="deckbar" id="deckbar"></div>
+    <div class="deck" id="deck"></div>
   </section>
 
   <section class="sec" aria-labelledby="rh">
@@ -425,7 +457,7 @@ function draw() {
   document.getElementById("status").textContent = online ? `${online} online now` : "Nobody online";
   document.getElementById("dot").classList.toggle("off", !online);
   document.getElementById("updated").textContent = `Day ${n(data.day)} · world saved ${ago(data.savedAt)}`;
-  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds(); drawStatus(); drawRecords(); drawChart();
+  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds(); drawStatus(); drawRecords(); drawChart(); drawDeck();
 }
 
 document.getElementById("tabs").addEventListener("click", e => {
@@ -542,6 +574,47 @@ async function loadHist() {
 }
 setInterval(drawStatus, 30e3);
 
+// ---- Paldeck race + grid ----
+let DECK = null, deckWho = null, deckShow = "all";
+const ICON = id => `https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${id}_icon_normal.webp`;
+function drawDeck() {
+  if (!DECK || !data) return;
+  const total = DECK.length;
+  const rows = data.players.map(p => ({ p, got: (p.deck || []).length }))
+    .sort((a, b) => b.got - a.got || a.p.name.localeCompare(b.p.name));
+  const has = rows.some(r => r.p.deck);
+  const race = document.getElementById("race");
+  if (!has) { race.innerHTML = `<p class="empty">Paldeck data arrives with the next update.</p>`; document.getElementById("deck").innerHTML = ""; document.getElementById("deckbar").innerHTML = ""; return; }
+  race.innerHTML = rows.map((r, i) => {
+    const pct = r.got / total * 100;
+    return `<div class="racer${i === 0 ? " lead" : ""}" style="--i:${i}"><span class="pos">${i + 1}</span><b>${esc(r.p.name)}</b>
+      <span class="bar" role="img" aria-label="${r.got} of ${total}"><i style="--w:${pct.toFixed(1)}%"></i></span>
+      <span class="num">${r.got} / ${total}<small>${pct.toFixed(1)}% · ${total - r.got} to go</small></span></div>`;
+  }).join("");
+  const anyone = new Set(rows.flatMap(r => r.p.deck || []));
+  if (deckWho !== "__all" && !data.players.some(p => p.name === deckWho)) deckWho = rows[0].p.name;
+  const got = deckWho === "__all" ? anyone : new Set(data.players.find(p => p.name === deckWho).deck || []);
+  const btn = (k, label, cur) => `<button type="button" data-k="${esc(k)}" aria-pressed="${k === cur}">${esc(label)}</button>`;
+  document.getElementById("deckbar").innerHTML =
+    rows.map(r => btn(r.p.name, r.p.name, deckWho)).join("") + btn("__all", "Whole server", deckWho) +
+    `<span class="sep"></span>` + [["all", "All"], ["got", "Caught"], ["miss", "Missing"]].map(([k, l]) => btn("show:" + k, l, "show:" + deckShow)).join("");
+  const list = DECK.filter(d => deckShow === "all" || (deckShow === "got") === got.has(d.id));
+  document.getElementById("deck").innerHTML = list.length ? list.map(d => {
+    const ok = got.has(d.id);
+    return `<div class="mon ${ok ? "got" : "miss"}" title="#${esc(d.no)} ${esc(d.name)}${ok ? "" : " (not caught yet)"}"><span class="no">#${esc(d.no)}</span>
+      <img loading="lazy" decoding="async" width="52" height="52" src="${ICON(d.id)}" alt=""><span>${ok ? esc(d.name) : esc(d.name)}</span></div>`;
+  }).join("") : `<p class="empty" style="grid-column:1/-1">${deckShow === "miss" ? "Nothing missing. Paldeck complete!" : "Nothing caught yet."}</p>`;
+}
+document.getElementById("deckbar").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const k = b.dataset.k;
+  if (k.startsWith("show:")) deckShow = k.slice(5); else deckWho = k;
+  drawDeck(); document.querySelector(`#deckbar button[data-k="${CSS.escape(k)}"]`)?.focus();
+});
+async function loadDeck() {
+  try { const r = await fetch("data/paldeck.json"); if (r.ok) { DECK = await r.json(); drawDeck(); } } catch {}
+}
+
 async function load(first) {
   try {
     const r = await fetch(`data/stats.json?t=${Date.now()}`); if (!r.ok) throw new Error(r.status);
@@ -553,7 +626,7 @@ async function load(first) {
   }
 }
 fetch("avatars/index.json").then(r => r.ok ? r.json() : []).catch(() => []).then(list => { AVATARS = new Set(list); if (data) draw(); });
-load(true); loadHist(); setInterval(() => { load(); loadHist(); }, 5 * 60e3);
+load(true); loadHist(); loadDeck(); setInterval(() => { load(); loadHist(); }, 5 * 60e3);
 </script>
 </body>
 </html>

@@ -1,0 +1,2391 @@
+[
+{
+"no": "1",
+"id": "SheepBall",
+"name": "Lamball",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "2",
+"id": "PinkCat",
+"name": "Cattiva",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "3",
+"id": "ChickenPal",
+"name": "Chikipi",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "4",
+"id": "Carbunclo",
+"name": "Lifmunk",
+"el": [
+"Grass"
+]
+},
+{
+"no": "5",
+"id": "BluePlatypus",
+"name": "Fuack",
+"el": [
+"Water"
+]
+},
+{
+"no": "5B",
+"id": "BluePlatypus_Fire",
+"name": "Fuack Ignis",
+"el": [
+"Water",
+"Fire"
+]
+},
+{
+"no": "6",
+"id": "CuteFox",
+"name": "Vixy",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "7",
+"id": "FlyingManta",
+"name": "Celaray",
+"el": [
+"Water"
+]
+},
+{
+"no": "7B",
+"id": "FlyingManta_Thunder",
+"name": "Celaray Lux",
+"el": [
+"Water",
+"Electric"
+]
+},
+{
+"no": "8",
+"id": "WoolFox",
+"name": "Cremis",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "9",
+"id": "KendoFrog",
+"name": "Croajiro",
+"el": [
+"Water"
+]
+},
+{
+"no": "9B",
+"id": "KendoFrog_Dark",
+"name": "Croajiro Noct",
+"el": [
+"Water",
+"Dark"
+]
+},
+{
+"no": "10",
+"id": "LeafMomonga",
+"name": "Herbil",
+"el": [
+"Grass",
+"Neutral"
+]
+},
+{
+"no": "11",
+"id": "Ganesha",
+"name": "Teafant",
+"el": [
+"Water"
+]
+},
+{
+"no": "12",
+"id": "PlantSlime",
+"name": "Gumoss",
+"el": [
+"Grass",
+"Ground"
+]
+},
+{
+"no": "13",
+"id": "SamuraiDog",
+"name": "Pupperai",
+"el": [
+"Ground"
+]
+},
+{
+"no": "14",
+"id": "CloverFairy",
+"name": "Clovee",
+"el": [
+"Grass",
+"Neutral"
+]
+},
+{
+"no": "15",
+"id": "Hedgehog",
+"name": "Jolthog",
+"el": [
+"Electric"
+]
+},
+{
+"no": "15B",
+"id": "Hedgehog_Ice",
+"name": "Jolthog Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "16",
+"id": "NegativeKoala",
+"name": "Depresso",
+"el": [
+"Dark"
+]
+},
+{
+"no": "17",
+"id": "Penguin",
+"name": "Pengullet",
+"el": [
+"Water",
+"Ice"
+]
+},
+{
+"no": "17B",
+"id": "Penguin_Electric",
+"name": "Pengullet Lux",
+"el": [
+"Water",
+"Electric"
+]
+},
+{
+"no": "18",
+"id": "CaptainPenguin",
+"name": "Penking",
+"el": [
+"Water",
+"Ice"
+]
+},
+{
+"no": "18B",
+"id": "CaptainPenguin_Black",
+"name": "Penking Lux",
+"el": [
+"Water",
+"Electric"
+]
+},
+{
+"no": "19",
+"id": "WizardOwl",
+"name": "Hoocrates",
+"el": [
+"Dark"
+]
+},
+{
+"no": "20",
+"id": "Alpaca",
+"name": "Melpaca",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "21",
+"id": "KingAlpaca",
+"name": "Kingpaca",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "21B",
+"id": "KingAlpaca_Ice",
+"name": "Kingpaca Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "22",
+"id": "DreamDemon",
+"name": "Daedream",
+"el": [
+"Dark"
+]
+},
+{
+"no": "23",
+"id": "Monkey",
+"name": "Tanzee",
+"el": [
+"Grass"
+]
+},
+{
+"no": "23B",
+"id": "Monkey_Fire",
+"name": "Tanzee Ignis",
+"el": [
+"Fire"
+]
+},
+{
+"no": "24",
+"id": "NightFox",
+"name": "Nox",
+"el": [
+"Dark"
+]
+},
+{
+"no": "25",
+"id": "LavaGirl",
+"name": "Flambelle",
+"el": [
+"Fire"
+]
+},
+{
+"no": "26",
+"id": "FlameBambi",
+"name": "Rooby",
+"el": [
+"Fire"
+]
+},
+{
+"no": "27",
+"id": "Bastet",
+"name": "Mau",
+"el": [
+"Dark"
+]
+},
+{
+"no": "27B",
+"id": "Bastet_Ice",
+"name": "Mau Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "28",
+"id": "Boar",
+"name": "Rushoar",
+"el": [
+"Ground"
+]
+},
+{
+"no": "29",
+"id": "Kitsunebi",
+"name": "Foxparks",
+"el": [
+"Fire"
+]
+},
+{
+"no": "29B",
+"id": "Kitsunebi_Ice",
+"name": "Foxparks Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "30",
+"id": "NegativeOctopus",
+"name": "Killamari",
+"el": [
+"Dark",
+"Water"
+]
+},
+{
+"no": "30B",
+"id": "NegativeOctopus_Neutral",
+"name": "Killamari Primo",
+"el": [
+"Neutral",
+"Water"
+]
+},
+{
+"no": "31",
+"id": "CuteMole",
+"name": "Fuddler",
+"el": [
+"Ground"
+]
+},
+{
+"no": "32",
+"id": "Deer",
+"name": "Eikthyrdeer",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "32B",
+"id": "Deer_Ground",
+"name": "Eikthyrdeer Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "33",
+"id": "Garm",
+"name": "Direhowl",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "34",
+"id": "BerryGoat",
+"name": "Caprity",
+"el": [
+"Grass"
+]
+},
+{
+"no": "34B",
+"id": "BerryGoat_Dark",
+"name": "Caprity Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "35",
+"id": "MopBaby",
+"name": "Swee",
+"el": [
+"Ice"
+]
+},
+{
+"no": "36",
+"id": "MopKing",
+"name": "Sweepa",
+"el": [
+"Ice"
+]
+},
+{
+"no": "37",
+"id": "TentacleTurtle",
+"name": "Turtacle",
+"el": [
+"Water"
+]
+},
+{
+"no": "37B",
+"id": "TentacleTurtle_Ground",
+"name": "Turtacle Terra",
+"el": [
+"Water",
+"Ground"
+]
+},
+{
+"no": "38",
+"id": "WindChimes",
+"name": "Hangyu",
+"el": [
+"Ground"
+]
+},
+{
+"no": "38B",
+"id": "WindChimes_Ice",
+"name": "Hangyu Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "39",
+"id": "SweetsSheep",
+"name": "Woolipop",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "39B",
+"id": "SweetsSheep_Ground",
+"name": "Woolipop Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "40",
+"id": "CowPal",
+"name": "Mozzarina",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "41",
+"id": "BlueDragon",
+"name": "Azurobe",
+"el": [
+"Water",
+"Dragon"
+]
+},
+{
+"no": "41B",
+"id": "BlueDragon_Ice",
+"name": "Azurobe Cryst",
+"el": [
+"Ice",
+"Dragon"
+]
+},
+{
+"no": "42",
+"id": "ElecCat",
+"name": "Sparkit",
+"el": [
+"Electric"
+]
+},
+{
+"no": "43",
+"id": "Kelpie",
+"name": "Kelpsea",
+"el": [
+"Water"
+]
+},
+{
+"no": "43B",
+"id": "Kelpie_Fire",
+"name": "Kelpsea Ignis",
+"el": [
+"Fire"
+]
+},
+{
+"no": "44",
+"id": "PinkRabbit",
+"name": "Ribbuny",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "44B",
+"id": "PinkRabbit_Grass",
+"name": "Ribbuny Botan",
+"el": [
+"Grass"
+]
+},
+{
+"no": "45",
+"id": "JellyfishFairy",
+"name": "Jelliette",
+"el": [
+"Water"
+]
+},
+{
+"no": "46",
+"id": "JellyfishGhost",
+"name": "Jellroy",
+"el": [
+"Water",
+"Dark"
+]
+},
+{
+"no": "47",
+"id": "ClioneTwins",
+"name": "Amione",
+"el": [
+"Water"
+]
+},
+{
+"no": "48",
+"id": "OctopusGirl",
+"name": "Gloopie",
+"el": [
+"Water",
+"Dark"
+]
+},
+{
+"no": "48B",
+"id": "OctopusGirl_Neutral",
+"name": "Gloopie Primo",
+"el": [
+"Water",
+"Neutral"
+]
+},
+{
+"no": "49",
+"id": "Eagle",
+"name": "Galeclaw",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "50",
+"id": "GhostBlackCat",
+"name": "Wispaw",
+"el": [
+"Dark"
+]
+},
+{
+"no": "51",
+"id": "HawkBird",
+"name": "Nitewing",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "52",
+"id": "CatBat",
+"name": "Tombat",
+"el": [
+"Dark"
+]
+},
+{
+"no": "53",
+"id": "ColorfulBird",
+"name": "Tocotoco",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "54",
+"id": "Kirin",
+"name": "Univolt",
+"el": [
+"Electric"
+]
+},
+{
+"no": "54B",
+"id": "Kirin_Ice",
+"name": "Univolt Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "55",
+"id": "SharkKid",
+"name": "Gobfin",
+"el": [
+"Water"
+]
+},
+{
+"no": "55B",
+"id": "SharkKid_Fire",
+"name": "Gobfin Ignis",
+"el": [
+"Fire"
+]
+},
+{
+"no": "56",
+"id": "Werewolf",
+"name": "Loupmoon",
+"el": [
+"Dark"
+]
+},
+{
+"no": "56B",
+"id": "Werewolf_Ice",
+"name": "Loupmoon Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "57",
+"id": "DarkCrow",
+"name": "Cawgnito",
+"el": [
+"Dark"
+]
+},
+{
+"no": "58",
+"id": "FlameBuffalo",
+"name": "Arsox",
+"el": [
+"Fire"
+]
+},
+{
+"no": "59",
+"id": "FluffyBird",
+"name": "Muffly",
+"el": [
+"Ice"
+]
+},
+{
+"no": "60",
+"id": "LittleBriarRose",
+"name": "Bristla",
+"el": [
+"Grass"
+]
+},
+{
+"no": "61",
+"id": "CuteButterfly",
+"name": "Cinnamoth",
+"el": [
+"Grass"
+]
+},
+{
+"no": "62",
+"id": "ElecPomeranian",
+"name": "Puffolt",
+"el": [
+"Electric"
+]
+},
+{
+"no": "63",
+"id": "FairyDragon",
+"name": "Elphidran",
+"el": [
+"Dragon"
+]
+},
+{
+"no": "63B",
+"id": "FairyDragon_Water",
+"name": "Elphidran Aqua",
+"el": [
+"Dragon",
+"Water"
+]
+},
+{
+"no": "64",
+"id": "BirdDragon",
+"name": "Vanwyrm",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "64B",
+"id": "BirdDragon_Ice",
+"name": "Vanwyrm Cryst",
+"el": [
+"Ice",
+"Dark"
+]
+},
+{
+"no": "65",
+"id": "CatVampire",
+"name": "Felbat",
+"el": [
+"Dark"
+]
+},
+{
+"no": "66",
+"id": "VioletFairy",
+"name": "Vaelet",
+"el": [
+"Grass"
+]
+},
+{
+"no": "67",
+"id": "SoldierBee",
+"name": "Beegarde",
+"el": [
+"Grass"
+]
+},
+{
+"no": "68",
+"id": "QueenBee",
+"name": "Elizabee",
+"el": [
+"Grass"
+]
+},
+{
+"no": "69",
+"id": "PinkLizard",
+"name": "Lovander",
+"el": [
+"Dark"
+]
+},
+{
+"no": "70",
+"id": "NaughtyCat",
+"name": "Grintale",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "71",
+"id": "PurpleSpider",
+"name": "Tarantriss",
+"el": [
+"Dark"
+]
+},
+{
+"no": "72",
+"id": "IceSeal",
+"name": "Polapup",
+"el": [
+"Ice",
+"Water"
+]
+},
+{
+"no": "72B",
+"id": "IceSeal_Ground",
+"name": "Polapup Terra",
+"el": [
+"Ice",
+"Ground"
+]
+},
+{
+"no": "73",
+"id": "LizardMan",
+"name": "Leezpunk",
+"el": [
+"Dark"
+]
+},
+{
+"no": "73B",
+"id": "LizardMan_Fire",
+"name": "Leezpunk Ignis",
+"el": [
+"Fire"
+]
+},
+{
+"no": "74",
+"id": "Gorilla",
+"name": "Gorirat",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "74B",
+"id": "Gorilla_Ground",
+"name": "Gorirat Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "75",
+"id": "Serpent",
+"name": "Surfent",
+"el": [
+"Water"
+]
+},
+{
+"no": "75B",
+"id": "Serpent_Ground",
+"name": "Surfent Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "76",
+"id": "RobinHood",
+"name": "Robinquill",
+"el": [
+"Grass"
+]
+},
+{
+"no": "76B",
+"id": "RobinHood_Ground",
+"name": "Robinquill Terra",
+"el": [
+"Grass",
+"Ground"
+]
+},
+{
+"no": "77",
+"id": "FlowerRabbit",
+"name": "Flopie",
+"el": [
+"Grass"
+]
+},
+{
+"no": "78",
+"id": "FoxMage",
+"name": "Wixen",
+"el": [
+"Fire"
+]
+},
+{
+"no": "78B",
+"id": "FoxMage_Dark",
+"name": "Wixen Noct",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "79",
+"id": "CatMage",
+"name": "Katress",
+"el": [
+"Dark"
+]
+},
+{
+"no": "79B",
+"id": "CatMage_Fire",
+"name": "Katress Ignis",
+"el": [
+"Dark",
+"Fire"
+]
+},
+{
+"no": "80",
+"id": "HadesBird",
+"name": "Helzephyr",
+"el": [
+"Dark"
+]
+},
+{
+"no": "80B",
+"id": "HadesBird_Electric",
+"name": "Helzephyr Lux",
+"el": [
+"Dark",
+"Electric"
+]
+},
+{
+"no": "81",
+"id": "GrassMinotaur",
+"name": "Elgrove",
+"el": [
+"Grass"
+]
+},
+{
+"no": "81B",
+"id": "GrassMinotaur_Ice",
+"name": "Elgrove Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "82",
+"id": "Mutant",
+"name": "Lunaris",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "83",
+"id": "FengyunDeeper",
+"name": "Fenglope",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "83B",
+"id": "FengyunDeeper_Electric",
+"name": "Fenglope Lux",
+"el": [
+"Electric"
+]
+},
+{
+"no": "84",
+"id": "FlowerDinosaur",
+"name": "Dinossom",
+"el": [
+"Grass",
+"Dragon"
+]
+},
+{
+"no": "84B",
+"id": "FlowerDinosaur_Electric",
+"name": "Dinossom Lux",
+"el": [
+"Electric",
+"Dragon"
+]
+},
+{
+"no": "85",
+"id": "Ronin",
+"name": "Bushi",
+"el": [
+"Fire"
+]
+},
+{
+"no": "85B",
+"id": "Ronin_Dark",
+"name": "Bushi Noct",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "86",
+"id": "IceCrocodile",
+"name": "Munchill",
+"el": [
+"Ice",
+"Water"
+]
+},
+{
+"no": "87",
+"id": "GrassMammoth",
+"name": "Mammorest",
+"el": [
+"Grass",
+"Ground"
+]
+},
+{
+"no": "87B",
+"id": "GrassMammoth_Ice",
+"name": "Mammorest Cryst",
+"el": [
+"Ice",
+"Ground"
+]
+},
+{
+"no": "88",
+"id": "StuffedShark",
+"name": "Finsider",
+"el": [
+"Water"
+]
+},
+{
+"no": "88B",
+"id": "StuffedShark_Fire",
+"name": "Finsider Ignis",
+"el": [
+"Water",
+"Fire"
+]
+},
+{
+"no": "89",
+"id": "FlowerDoll",
+"name": "Petallia",
+"el": [
+"Grass"
+]
+},
+{
+"no": "89B",
+"id": "FlowerDoll_Fire",
+"name": "Petallia Ignis",
+"el": [
+"Grass",
+"Fire"
+]
+},
+{
+"no": "90",
+"id": "PandaGirl",
+"name": "Leafan",
+"el": [
+"Grass"
+]
+},
+{
+"no": "91",
+"id": "Baphomet",
+"name": "Incineram",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "91B",
+"id": "Baphomet_Dark",
+"name": "Incineram Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "92",
+"id": "RaijinDaughter",
+"name": "Dazzi",
+"el": [
+"Electric"
+]
+},
+{
+"no": "92B",
+"id": "RaijinDaughter_Water",
+"name": "Dazzi Noct",
+"el": [
+"Dark",
+"Electric"
+]
+},
+{
+"no": "93",
+"id": "FireKirin",
+"name": "Pyrin",
+"el": [
+"Fire"
+]
+},
+{
+"no": "93B",
+"id": "FireKirin_Dark",
+"name": "Pyrin Noct",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "94",
+"id": "LazyDragon",
+"name": "Relaxaurus",
+"el": [
+"Dragon",
+"Water"
+]
+},
+{
+"no": "94B",
+"id": "LazyDragon_Electric",
+"name": "Relaxaurus Lux",
+"el": [
+"Dragon",
+"Electric"
+]
+},
+{
+"no": "95",
+"id": "IceFox",
+"name": "Foxcicle",
+"el": [
+"Ice"
+]
+},
+{
+"no": "96",
+"id": "ThunderBird",
+"name": "Beakon",
+"el": [
+"Electric"
+]
+},
+{
+"no": "96B",
+"id": "ThunderBird_Ice",
+"name": "Beakon Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "97",
+"id": "GhostAnglerfish",
+"name": "Ghangler",
+"el": [
+"Dark",
+"Water"
+]
+},
+{
+"no": "97B",
+"id": "GhostAnglerfish_Fire",
+"name": "Ghangler Ignis",
+"el": [
+"Fire",
+"Water"
+]
+},
+{
+"no": "98",
+"id": "ThunderDog",
+"name": "Rayhound",
+"el": [
+"Electric"
+]
+},
+{
+"no": "98B",
+"id": "ThunderDog_Ice",
+"name": "Rayhound Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "99",
+"id": "DarkScorpion",
+"name": "Menasting",
+"el": [
+"Dark",
+"Ground"
+]
+},
+{
+"no": "99B",
+"id": "DarkScorpion_Ground",
+"name": "Menasting Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "100",
+"id": "CactusDoll",
+"name": "Needoll",
+"el": [
+"Grass"
+]
+},
+{
+"no": "100B",
+"id": "CactusDoll_Dark",
+"name": "Needoll Noct",
+"el": [
+"Dark",
+"Grass"
+]
+},
+{
+"no": "101",
+"id": "IceDeer",
+"name": "Reindrix",
+"el": [
+"Ice"
+]
+},
+{
+"no": "102",
+"id": "GrassPanda",
+"name": "Mossanda",
+"el": [
+"Grass"
+]
+},
+{
+"no": "102B",
+"id": "GrassPanda_Electric",
+"name": "Mossanda Lux",
+"el": [
+"Electric"
+]
+},
+{
+"no": "103",
+"id": "WeaselDragon",
+"name": "Chillet",
+"el": [
+"Ice",
+"Dragon"
+]
+},
+{
+"no": "103B",
+"id": "WeaselDragon_Fire",
+"name": "Chillet Ignis",
+"el": [
+"Fire",
+"Dragon"
+]
+},
+{
+"no": "104",
+"id": "RedArmorBird",
+"name": "Ragnahawk",
+"el": [
+"Fire"
+]
+},
+{
+"no": "105",
+"id": "VolcanoDragon",
+"name": "Moldron",
+"el": [
+"Fire",
+"Ground"
+]
+},
+{
+"no": "105B",
+"id": "VolcanoDragon_Ice",
+"name": "Moldron Cryst",
+"el": [
+"Ice",
+"Ground"
+]
+},
+{
+"no": "106",
+"id": "TropicalOstrich",
+"name": "Palumba",
+"el": [
+"Grass"
+]
+},
+{
+"no": "107",
+"id": "DrillGame",
+"name": "Digtoise",
+"el": [
+"Ground"
+]
+},
+{
+"no": "108",
+"id": "SakuraSaurus",
+"name": "Broncherry",
+"el": [
+"Grass"
+]
+},
+{
+"no": "108B",
+"id": "SakuraSaurus_Water",
+"name": "Broncherry Aqua",
+"el": [
+"Grass",
+"Water"
+]
+},
+{
+"no": "109",
+"id": "LazyCatfish",
+"name": "Dumud",
+"el": [
+"Ground",
+"Water"
+]
+},
+{
+"no": "109B",
+"id": "LazyCatfish_Gold",
+"name": "Dumud Gild",
+"el": [
+"Ground",
+"Water"
+]
+},
+{
+"no": "110",
+"id": "Plesiosaur",
+"name": "Braloha",
+"el": [
+"Grass",
+"Ground"
+]
+},
+{
+"no": "111",
+"id": "AmaterasuWolf",
+"name": "Kitsun",
+"el": [
+"Fire"
+]
+},
+{
+"no": "111B",
+"id": "AmaterasuWolf_Dark",
+"name": "Kitsun Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "112",
+"id": "Manticore",
+"name": "Blazehowl",
+"el": [
+"Fire"
+]
+},
+{
+"no": "112B",
+"id": "Manticore_Dark",
+"name": "Blazehowl Noct",
+"el": [
+"Fire",
+"Dark"
+]
+},
+{
+"no": "113",
+"id": "HerculesBeetle",
+"name": "Warsect",
+"el": [
+"Ground",
+"Grass"
+]
+},
+{
+"no": "113B",
+"id": "HerculesBeetle_Ground",
+"name": "Warsect Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "114",
+"id": "SnowPeafowl",
+"name": "Frostplume",
+"el": [
+"Ice"
+]
+},
+{
+"no": "115",
+"id": "DarkFlameFox",
+"name": "Majex",
+"el": [
+"Dark",
+"Fire"
+]
+},
+{
+"no": "116",
+"id": "WhiteMoth",
+"name": "Sibelyx",
+"el": [
+"Ice"
+]
+},
+{
+"no": "116B",
+"id": "WhiteMoth_Neutral",
+"name": "Sibelyx Primo",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "117",
+"id": "GhostBeast",
+"name": "Maraith",
+"el": [
+"Dark"
+]
+},
+{
+"no": "118",
+"id": "MushroomDragon",
+"name": "Shroomer",
+"el": [
+"Grass"
+]
+},
+{
+"no": "118B",
+"id": "MushroomDragon_Dark",
+"name": "Shroomer Noct",
+"el": [
+"Grass",
+"Dark"
+]
+},
+{
+"no": "119",
+"id": "IceWitch",
+"name": "Icelyn",
+"el": [
+"Ice"
+]
+},
+{
+"no": "120",
+"id": "MummyPal",
+"name": "Gildra",
+"el": [
+"Dark",
+"Ground"
+]
+},
+{
+"no": "121",
+"id": "Umihebi",
+"name": "Jormuntide",
+"el": [
+"Dragon",
+"Water"
+]
+},
+{
+"no": "121B",
+"id": "Umihebi_Fire",
+"name": "Jormuntide Ignis",
+"el": [
+"Dragon",
+"Fire"
+]
+},
+{
+"no": "122",
+"id": "Suzaku",
+"name": "Suzaku",
+"el": [
+"Fire"
+]
+},
+{
+"no": "122B",
+"id": "Suzaku_Water",
+"name": "Suzaku Aqua",
+"el": [
+"Water"
+]
+},
+{
+"no": "123",
+"id": "FeatherOstrich",
+"name": "Dazemu",
+"el": [
+"Ground"
+]
+},
+{
+"no": "124",
+"id": "SkyDragon",
+"name": "Quivern",
+"el": [
+"Dragon"
+]
+},
+{
+"no": "124B",
+"id": "SkyDragon_Grass",
+"name": "Quivern Botan",
+"el": [
+"Dragon",
+"Grass"
+]
+},
+{
+"no": "125",
+"id": "LeafPrincess",
+"name": "Lullu",
+"el": [
+"Grass"
+]
+},
+{
+"no": "126",
+"id": "SmallArmadillo",
+"name": "Kikit",
+"el": [
+"Ground"
+]
+},
+{
+"no": "127",
+"id": "GuardianDog",
+"name": "Yakumo",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "128",
+"id": "SwordCutlassfish",
+"name": "Skutlass",
+"el": [
+"Water"
+]
+},
+{
+"no": "128B",
+"id": "SwordCutlassfish_Fire",
+"name": "Skutlass Ignis",
+"el": [
+"Water",
+"Fire"
+]
+},
+{
+"no": "129",
+"id": "VolcanicMonster",
+"name": "Reptyro",
+"el": [
+"Fire",
+"Ground"
+]
+},
+{
+"no": "129B",
+"id": "VolcanicMonster_Ice",
+"name": "Reptyro Cryst",
+"el": [
+"Ice",
+"Ground"
+]
+},
+{
+"no": "130",
+"id": "NightBlueHorse",
+"name": "Starryon",
+"el": [
+"Dark"
+]
+},
+{
+"no": "130B",
+"id": "NightBlueHorse_Neutral",
+"name": "Starryon Primo",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "131",
+"id": "RockBeast",
+"name": "Pierdon",
+"el": [
+"Ground"
+]
+},
+{
+"no": "131B",
+"id": "RockBeast_Ice",
+"name": "Pierdon Cryst",
+"el": [
+"Ice"
+]
+},
+{
+"no": "132",
+"id": "WhiteTiger",
+"name": "Cryolinx",
+"el": [
+"Ice"
+]
+},
+{
+"no": "132B",
+"id": "WhiteTiger_Ground",
+"name": "Cryolinx Terra",
+"el": [
+"Ground"
+]
+},
+{
+"no": "133",
+"id": "SmallYeti",
+"name": "Snugloo",
+"el": [
+"Ice"
+]
+},
+{
+"no": "134",
+"id": "Yeti",
+"name": "Wumpo",
+"el": [
+"Ice"
+]
+},
+{
+"no": "134B",
+"id": "Yeti_Grass",
+"name": "Wumpo Botan",
+"el": [
+"Grass"
+]
+},
+{
+"no": "135",
+"id": "CandleGhost",
+"name": "Sootseer",
+"el": [
+"Dark",
+"Fire"
+]
+},
+{
+"no": "136",
+"id": "VenusFlytrap",
+"name": "Carnibora",
+"el": [
+"Grass"
+]
+},
+{
+"no": "137",
+"id": "KingBahamut",
+"name": "Blazamut",
+"el": [
+"Fire"
+]
+},
+{
+"no": "137B",
+"id": "KingBahamut_Dragon",
+"name": "Blazamut Ryu",
+"el": [
+"Dragon",
+"Fire"
+]
+},
+{
+"no": "138",
+"id": "GrassGolem",
+"name": "Dualith",
+"el": [
+"Ground",
+"Grass"
+]
+},
+{
+"no": "138B",
+"id": "GrassGolem_Dark",
+"name": "Dualith Noct",
+"el": [
+"Ground",
+"Dark"
+]
+},
+{
+"no": "139",
+"id": "Anubis",
+"name": "Anubis",
+"el": [
+"Ground"
+]
+},
+{
+"no": "140",
+"id": "Sekhmet",
+"name": "Sekhmet",
+"el": [
+"Ground"
+]
+},
+{
+"no": "141",
+"id": "ScorpionMan",
+"name": "Prixter",
+"el": [
+"Dark",
+"Ground"
+]
+},
+{
+"no": "141B",
+"id": "ScorpionMan_Electric",
+"name": "Prixter Lux",
+"el": [
+"Electric",
+"Ground"
+]
+},
+{
+"no": "142",
+"id": "CubeTurtle",
+"name": "Tetroise",
+"el": [
+"Ground"
+]
+},
+{
+"no": "142B",
+"id": "CubeTurtle_Neutral",
+"name": "Tetroise Primo",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "143",
+"id": "BadCatgirl",
+"name": "Nyafia",
+"el": [
+"Dark"
+]
+},
+{
+"no": "144",
+"id": "MimicDog",
+"name": "Mimog",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "145",
+"id": "DarkAlien",
+"name": "Xenovader",
+"el": [
+"Dark"
+]
+},
+{
+"no": "146",
+"id": "WhiteAlienDragon",
+"name": "Xenogard",
+"el": [
+"Dragon"
+]
+},
+{
+"no": "147",
+"id": "BlueberryFairy",
+"name": "Prunelia",
+"el": [
+"Grass",
+"Dark"
+]
+},
+{
+"no": "148",
+"id": "GhostRabbit",
+"name": "Nitemary",
+"el": [
+"Dark"
+]
+},
+{
+"no": "148B",
+"id": "GhostRabbit_Grass",
+"name": "Nitemary Botan",
+"el": [
+"Grass"
+]
+},
+{
+"no": "149",
+"id": "BlackPuppy",
+"name": "Smokie",
+"el": [
+"Dark"
+]
+},
+{
+"no": "149B",
+"id": "BlackPuppy_Ice",
+"name": "Smokie Cryst",
+"el": [
+"Dark",
+"Ice"
+]
+},
+{
+"no": "150",
+"id": "MysteryMask",
+"name": "Omascul",
+"el": [
+"Dark"
+]
+},
+{
+"no": "151",
+"id": "IceNarwhal",
+"name": "Whalaska",
+"el": [
+"Ice",
+"Water"
+]
+},
+{
+"no": "151B",
+"id": "IceNarwhal_Fire",
+"name": "Whalaska Ignis",
+"el": [
+"Ice",
+"Fire"
+]
+},
+{
+"no": "152",
+"id": "GrassRabbitMan",
+"name": "Verdash",
+"el": [
+"Grass"
+]
+},
+{
+"no": "153",
+"id": "GrimGirl",
+"name": "Splatterina",
+"el": [
+"Dark"
+]
+},
+{
+"no": "154",
+"id": "GoldenHorse",
+"name": "Gildane",
+"el": [
+"Ground"
+]
+},
+{
+"no": "155",
+"id": "SifuDog",
+"name": "Dogen",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "156",
+"id": "SumoDog",
+"name": "Bulldosu",
+"el": [
+"Ground"
+]
+},
+{
+"no": "157",
+"id": "WhiteDeer",
+"name": "Celesdir",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "157B",
+"id": "WhiteDeer_Dark",
+"name": "Celesdir Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "158",
+"id": "BlackMetalDragon",
+"name": "Astegon",
+"el": [
+"Dragon",
+"Dark"
+]
+},
+{
+"no": "159",
+"id": "WingGolem",
+"name": "Knocklem",
+"el": [
+"Ground"
+]
+},
+{
+"no": "159B",
+"id": "WingGolem_Fire",
+"name": "Knocklem Ignis",
+"el": [
+"Fire"
+]
+},
+{
+"no": "160",
+"id": "WhiteShieldDragon",
+"name": "Silvegis",
+"el": [
+"Dragon"
+]
+},
+{
+"no": "161",
+"id": "BlueThunderHorse",
+"name": "Azurmane",
+"el": [
+"Electric"
+]
+},
+{
+"no": "162",
+"id": "LongCat",
+"name": "Valentail",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "163",
+"id": "ElecSnail",
+"name": "Snock",
+"el": [
+"Electric"
+]
+},
+{
+"no": "163B",
+"id": "ElecSnail_Ground",
+"name": "Snock Terra",
+"el": [
+"Electric",
+"Ground"
+]
+},
+{
+"no": "164",
+"id": "DandelionGirl",
+"name": "Souffline",
+"el": [
+"Grass"
+]
+},
+{
+"no": "165",
+"id": "BrownRabbit",
+"name": "Lapiron",
+"el": [
+"Ground"
+]
+},
+{
+"no": "166",
+"id": "HoodGhost",
+"name": "Hoodle",
+"el": [
+"Dark"
+]
+},
+{
+"no": "167",
+"id": "ElecLizard",
+"name": "Slowatt",
+"el": [
+"Electric"
+]
+},
+{
+"no": "168",
+"id": "OniGhostGirl",
+"name": "Bakemi",
+"el": [
+"Dark"
+]
+},
+{
+"no": "169",
+"id": "KingSunfish",
+"name": "Solmora",
+"el": [
+"Water"
+]
+},
+{
+"no": "169B",
+"id": "KingSunfish_Thunder",
+"name": "Solmora Lux",
+"el": [
+"Water",
+"Electric"
+]
+},
+{
+"no": "170",
+"id": "SleeveRabbit",
+"name": "Lapure",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "171",
+"id": "GhostDragon",
+"name": "Eidrolon",
+"el": [
+"Dragon",
+"Dark"
+]
+},
+{
+"no": "171B",
+"id": "GhostDragon_Fire",
+"name": "Eidrolon Ignis",
+"el": [
+"Dragon",
+"Fire"
+]
+},
+{
+"no": "172",
+"id": "ThunderFluffyBird",
+"name": "Dynamoff",
+"el": [
+"Electric"
+]
+},
+{
+"no": "173",
+"id": "RedFlowerBird",
+"name": "Tropicaw",
+"el": [
+"Grass"
+]
+},
+{
+"no": "174",
+"id": "FoxExorcist",
+"name": "Flaracle",
+"el": [
+"Fire"
+]
+},
+{
+"no": "175",
+"id": "LotusDragon",
+"name": "Ophydia",
+"el": [
+"Grass",
+"Water"
+]
+},
+{
+"no": "176",
+"id": "ClownRabbit",
+"name": "Dupin",
+"el": [
+"Fire"
+]
+},
+{
+"no": "177",
+"id": "ThiefBird",
+"name": "Roujay",
+"el": [
+"Dark"
+]
+},
+{
+"no": "178",
+"id": "SnakeGirl",
+"name": "Venusa",
+"el": [
+"Dark"
+]
+},
+{
+"no": "179",
+"id": "MushroomLady",
+"name": "Mycora",
+"el": [
+"Grass"
+]
+},
+{
+"no": "180",
+"id": "LanternButler",
+"name": "Loomen",
+"el": [
+"Dark",
+"Fire"
+]
+},
+{
+"no": "181",
+"id": "MoonChild",
+"name": "Wistella",
+"el": [
+"Dark"
+]
+},
+{
+"no": "182",
+"id": "MonochromeQueen",
+"name": "Solenne",
+"el": [
+"Dark",
+"Neutral"
+]
+},
+{
+"no": "183",
+"id": "KabukiMan",
+"name": "Renjishi",
+"el": [
+"Fire"
+]
+},
+{
+"no": "184",
+"id": "DomeArmorDragon",
+"name": "Aegidron",
+"el": [
+"Dragon",
+"Ground"
+]
+},
+{
+"no": "185",
+"id": "ElecPanda",
+"name": "Grizzbolt",
+"el": [
+"Electric"
+]
+},
+{
+"no": "186",
+"id": "LilyQueen",
+"name": "Lyleen",
+"el": [
+"Grass"
+]
+},
+{
+"no": "186B",
+"id": "LilyQueen_Dark",
+"name": "Lyleen Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "187",
+"id": "ThunderDragonMan",
+"name": "Orserk",
+"el": [
+"Dragon",
+"Electric"
+]
+},
+{
+"no": "188",
+"id": "Horus",
+"name": "Faleris",
+"el": [
+"Fire"
+]
+},
+{
+"no": "188B",
+"id": "Horus_Water",
+"name": "Faleris Aqua",
+"el": [
+"Water"
+]
+},
+{
+"no": "189",
+"id": "BlackGriffon",
+"name": "Shadowbeak",
+"el": [
+"Dark"
+]
+},
+{
+"no": "190",
+"id": "MoonQueen",
+"name": "Selyne",
+"el": [
+"Dark",
+"Neutral"
+]
+},
+{
+"no": "191",
+"id": "SnowTigerBeastman",
+"name": "Bastigor",
+"el": [
+"Ice"
+]
+},
+{
+"no": "192",
+"id": "BlueSkyDragon",
+"name": "Shaolong",
+"el": [
+"Dragon",
+"Water"
+]
+},
+{
+"no": "193",
+"id": "Mothman",
+"name": "Silvance",
+"el": [
+"Grass"
+]
+},
+{
+"no": "194",
+"id": "FlowerPrince",
+"name": "Dandilord",
+"el": [
+"Grass",
+"Dark"
+]
+},
+{
+"no": "195",
+"id": "NightLady",
+"name": "Bellanoir",
+"el": [
+"Dark"
+]
+},
+{
+"no": "195B",
+"id": "NightLady_Dark",
+"name": "Bellanoir Libero",
+"el": [
+"Dark"
+]
+},
+{
+"no": "196",
+"id": "DarkMechaDragon",
+"name": "Xenolord",
+"el": [
+"Dark",
+"Dragon"
+]
+},
+{
+"no": "197",
+"id": "LegendDeer",
+"name": "Hartalis",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "198",
+"id": "SaintCentaur",
+"name": "Paladius",
+"el": [
+"Neutral"
+]
+},
+{
+"no": "199",
+"id": "BlackCentaur",
+"name": "Necromus",
+"el": [
+"Dark"
+]
+},
+{
+"no": "200",
+"id": "IceHorse",
+"name": "Frostallion",
+"el": [
+"Ice"
+]
+},
+{
+"no": "200B",
+"id": "IceHorse_Dark",
+"name": "Frostallion Noct",
+"el": [
+"Dark"
+]
+},
+{
+"no": "201",
+"id": "PoseidonOrca",
+"name": "Neptilius",
+"el": [
+"Water"
+]
+},
+{
+"no": "202",
+"id": "JetDragon",
+"name": "Jetragon",
+"el": [
+"Dragon"
+]
+},
+{
+"no": "203",
+"id": "KingWhale",
+"name": "Panthalus",
+"el": [
+"Water"
+]
+},
+{
+"no": "204",
+"id": "WorldTreeDragon",
+"name": "Astralym",
+"el": []
+}
+]
