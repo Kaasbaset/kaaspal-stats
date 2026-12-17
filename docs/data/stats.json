@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-17T23:45:09+00:00",
- "clock": 1246112870000,
- "day": 68,
+ "savedAt": "2026-12-17T23:45:39+00:00",
+ "clock": 1246412710000,
+ "day": 69,
  "server": "Kaaspal",
  "players": [
   {
@@ -164,7 +164,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1014,
-   "crafted": 8192,
+   "crafted": 8195,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -175,10 +175,10 @@
   {
    "name": "Faycal",
    "level": 60,
-   "exp": 7141351,
+   "exp": 7141899,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:45:09+00:00",
+   "lastSeen": "2026-12-17T23:45:39+00:00",
    "pals": 78,
    "bestIv": {
     "name": "Female Soldier03",
@@ -303,8 +303,8 @@
    "camps": 0,
    "effigies": 9,
    "spheres": 882,
-   "crafted": 7413,
-   "areas": 35,
+   "crafted": 7420,
+   "areas": 36,
    "fastTravel": 33,
    "notes": 4,
    "npcs": 6,
@@ -314,10 +314,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 58,
-   "exp": 5411109,
+   "exp": 5411637,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:45:09+00:00",
+   "lastSeen": "2026-12-17T23:45:39+00:00",
    "pals": 81,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -458,7 +458,7 @@
    "camps": 1,
    "effigies": 7,
    "spheres": 1016,
-   "crafted": 8187,
+   "crafted": 8194,
    "areas": 28,
    "fastTravel": 23,
    "notes": 3,
@@ -469,11 +469,11 @@
   {
    "name": "Tiffie",
    "level": 51,
-   "exp": 2831786,
+   "exp": 2831962,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:45:09+00:00",
-   "pals": 46,
+   "lastSeen": "2026-12-17T23:45:39+00:00",
+   "pals": 41,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -485,7 +485,7 @@
     "alpha": true
    },
    "lucky": 0,
-   "alphas": 6,
+   "alphas": 5,
    "topPals": [
     {
      "name": "Ronin Dark",
@@ -495,39 +495,39 @@
      "alpha": false
     },
     {
-     "name": "Jormuntide",
-     "id": "Umihebi",
-     "level": 50,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Helzephyr",
-     "id": "HadesBird",
-     "level": 50,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Arsox",
-     "id": "FlameBuffalo",
-     "level": 50,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Vanwyrm Cryst",
-     "id": "BirdDragon_Ice",
-     "level": 50,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Ronin",
      "id": "Ronin",
      "level": 49,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Chillet",
+     "id": "WeaselDragon",
+     "level": 47,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Naughty Cat",
+     "id": "NaughtyCat",
+     "level": 47,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Wixen",
+     "id": "FoxMage",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Sibelyx",
+     "id": "WhiteMoth",
+     "level": 40,
+     "lucky": false,
+     "alpha": true
     }
    ],
    "caught": 47,
@@ -580,7 +580,7 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1024,
-   "crafted": 8258,
+   "crafted": 8261,
    "areas": 28,
    "fastTravel": 18,
    "notes": 1,
@@ -693,7 +693,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 883,
-   "crafted": 7433,
+   "crafted": 7440,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -791,7 +791,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 300,
-   "crafted": 3868,
+   "crafted": 3871,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -802,31 +802,31 @@
  ],
  "feed": [
   {
-   "t": "2026-12-17T23:45:09+00:00",
+   "t": "2026-12-17T23:45:39+00:00",
    "who": "Dracule MiGoat",
    "kind": "level",
    "text": "reached level 58"
   },
   {
-   "t": "2026-12-17T23:45:09+00:00",
+   "t": "2026-12-17T23:45:39+00:00",
    "who": "Dracule MiGoat",
    "kind": "bosses",
    "text": "defeated a field boss"
   },
   {
-   "t": "2026-12-17T23:45:09+00:00",
+   "t": "2026-12-17T23:45:39+00:00",
    "who": "Dracule MiGoat",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (78 total)"
   },
   {
-   "t": "2026-12-17T23:45:09+00:00",
+   "t": "2026-12-17T23:45:39+00:00",
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
   },
   {
-   "t": "2026-12-17T23:45:09+00:00",
+   "t": "2026-12-17T23:45:39+00:00",
    "who": "Tiffie",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (40 total)"
