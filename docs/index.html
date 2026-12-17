@@ -176,7 +176,7 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
     <div class="guilds" id="guilds"></div>
   </section>
 
-  <footer>Unofficial fan page for a private server, not affiliated with the game's makers. Stats come from the world save every few minutes. Pal pictures load from paldb.cc. Playtime is an estimate since tracking started.</footer>
+  <footer>Unofficial fan page for a private server, not affiliated with the game's makers. Stats come from the world save every few minutes. Pal pictures load from paldb.cc.</footer>
 </main>
 
 <script>
@@ -191,7 +191,6 @@ const ICONS = {
   effigies:'<path d="M12 2l3 7h-6zM9 9h6l2 13H7z"/>',
   spheres:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>',
   pals:'<circle cx="7" cy="8" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="17" cy="8" r="2"/><path d="M12 11c-3 0-6 3-6 6a3 3 0 0 0 3 3c1.2 0 2-.6 3-.6s1.8.6 3 .6a3 3 0 0 0 3-3c0-3-3-6-6-6z"/>',
-  playtime:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   tech:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
   crafted:'<path d="m14 7 3-3 3 3-3 3M17 4 4 17l3 3 13-13"/>',
   chevron:'<path d="m6 9 6 6 6-6"/>',
@@ -199,7 +198,6 @@ const ICONS = {
 };
 const svg = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
 const n = x => (x ?? 0).toLocaleString("en");
-const dur = s => !s ? "0m" : s < 3600 ? `${Math.max(1, Math.round(s / 60))}m` : `${Math.floor(s / 3600)}h ${Math.round(s % 3600 / 60)}m`;
 const ago = iso => { const s = (Date.now() - new Date(iso)) / 1e3;
   return s < 90 ? "just now" : s < 5400 ? `${Math.round(s / 60)} min ago` : s < 129600 ? `${Math.round(s / 3600)} hours ago` : `${Math.round(s / 86400)} days ago`; };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -211,7 +209,6 @@ const CATS = [
   {key:"bosses", label:"Bosses", unit:"beaten", fmt:p => n(p.bosses + (p.towers || 0)), val:p => p.bosses + (p.towers || 0)},
   {key:"dungeons", label:"Dungeons", unit:"cleared", fmt:p => n(p.dungeons)},
   {key:"spheres", label:"Spheres made", unit:"crafted", fmt:p => n(p.spheres)},
-  {key:"playtime", label:"Playtime", unit:"tracked", fmt:p => dur(p.playtime)},
 ];
 const value = (c, p) => c.val ? c.val(p) : (p[c.key] || 0);
 let data, cat = CATS.find(c => c.key === new URLSearchParams(location.search).get("by")) || CATS[0];
@@ -268,7 +265,6 @@ function drawBoard(openNames = new Set()) {
           ${chip("species", n(p.species), "Paldeck species")}${chip("bosses", n(p.bosses), "Field bosses")}${chip("towers", n(p.towers), "Tower bosses")}
           ${chip("dungeons", n(p.dungeons), "Dungeons cleared")}${chip("camps", n(p.camps), "Camps conquered")}${chip("effigies", n(p.effigies), "Effigies found")}
           ${chip("spheres", n(p.spheres), "Spheres crafted")}${chip("crafted", n(p.crafted), "Items crafted")}${chip("tech", n(p.technologies), "Technologies")}
-          ${chip("playtime", dur(p.playtime), "Playtime tracked")}
         </div>
         ${p.topPals?.length ? `<h3>Strongest Pals</h3><ul class="pals">${p.topPals.map(x =>
           `<li>${x.id ? `<img class="pic" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(x.id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : ""}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}

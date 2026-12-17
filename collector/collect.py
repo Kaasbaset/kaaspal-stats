@@ -17,7 +17,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data" / "stats.json"
 PAL_NAMES = json.loads((Path(__file__).parent / "pal_names.json").read_text("utf-8"))
 TICKS = 10_000_000  # per second
-MAX_GAP = 45 * 60   # longest gap between samples that still counts as playtime
 SAVED_RECENTLY = 10 * 60
 
 # The library predates this property type (used in PS5 players' saves).
@@ -166,26 +165,18 @@ def build(world_dir, ini, previous):
     names = {u: str(val(sp.get("NickName", "Unknown"))) for u, sp in people.items()}
     teams = guilds(world, names)
 
-    # A clock that went backwards means the world was reset, so playtime starts again.
-    same_world = previous.get("clock", 0) <= real
-    before = {p["name"]: p for p in previous.get("players", [])} if same_world else {}
-    gap = (real - previous.get("clock", real)) / TICKS if same_world else 0
-
     players = []
     for uid, sp in people.items():
         team = next((g for g in teams if uid in g["last_online"]), None)
         away = (real - team["last_online"][uid]) / TICKS if team else None
         active = away is not None and away < 60
         owned = sorted(pals[uid], key=lambda p: -p["level"])
-        played = before.get(names[uid], {}).get("playtime", 0)
-        if active and 0 < gap <= MAX_GAP:
-            played += gap
         players.append({
             "name": names[uid], "level": int(num(sp, "Level", 1)), "exp": int(num(sp, "Exp")),
             "guild": team["name"] if team else None, "online": active and recently_saved,
             "lastSeen": datetime.fromtimestamp(saved.timestamp() - max(away, 0), timezone.utc).isoformat(timespec="seconds")
             if away is not None else None,
-            "playtime": round(played), "pals": len(owned), "topPals": owned[:6],
+"pals": len(owned), "topPals": owned[:6],
             **records(world_dir / "Players" / (uid.replace("-", "").upper() + ".sav"))})
     players.sort(key=lambda p: (-p["level"], -p["exp"], p["name"].lower()))
     return {

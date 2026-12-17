@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-17T15:19:39+00:00",
- "clock": 942812710000,
+ "savedAt": "2026-12-17T15:22:09+00:00",
+ "clock": 944312690000,
  "day": 51,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,7 @@
    "exp": 1805062,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:19:39+00:00",
-   "playtime": 3210,
+   "lastSeen": "2026-12-17T15:22:09+00:00",
    "pals": 96,
    "topPals": [
     {
@@ -71,13 +70,19 @@
   {
    "name": "Faycal",
    "level": 43,
-   "exp": 1226118,
+   "exp": 1266157,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:19:39+00:00",
-   "playtime": 1140,
+   "lastSeen": "2026-12-17T15:22:09+00:00",
    "pals": 57,
    "topPals": [
+    {
+     "name": "Leezpunk Ignis",
+     "id": "LizardMan_Fire",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
     {
      "name": "Gorirat",
      "id": "Gorilla",
@@ -89,13 +94,6 @@
      "name": "Wixen",
      "id": "FoxMage",
      "level": 43,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Leezpunk Ignis",
-     "id": "LizardMan_Fire",
-     "level": 42,
      "lucky": false,
      "alpha": false
     },
@@ -139,7 +137,6 @@
    "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-17T14:58:58+00:00",
-   "playtime": 330,
    "pals": 33,
    "topPals": [
     {
@@ -203,7 +200,6 @@
    "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-17T02:36:44+00:00",
-   "playtime": 0,
    "pals": 43,
    "topPals": [
     {
@@ -267,7 +263,6 @@
    "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-16T19:22:40+00:00",
-   "playtime": 0,
    "pals": 42,
    "topPals": [
     {
@@ -323,6 +318,26 @@
    "spheres": 707,
    "crafted": 4158,
    "technologies": 94
+  },
+  {
+   "name": "Bigdollo010",
+   "level": 1,
+   "exp": 30,
+   "guild": "Unnamed Guild",
+   "online": true,
+   "lastSeen": "2026-12-17T15:22:09+00:00",
+   "pals": 0,
+   "topPals": [],
+   "caught": 0,
+   "species": 0,
+   "bosses": 0,
+   "towers": 0,
+   "dungeons": 0,
+   "camps": 0,
+   "effigies": 0,
+   "spheres": 0,
+   "crafted": 0,
+   "technologies": 5
   }
  ],
  "guilds": [
@@ -334,6 +349,12 @@
     "Faycal",
     "KoldFang",
     "Tiffie"
+   ]
+  },
+  {
+   "name": "Unnamed Guild",
+   "members": [
+    "Bigdollo010"
    ]
   }
  ]
