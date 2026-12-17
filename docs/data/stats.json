@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-17T15:22:09+00:00",
- "clock": 944312690000,
+ "savedAt": "2026-12-17T15:22:39+00:00",
+ "clock": 944612650000,
  "day": 51,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 1805062,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:09+00:00",
+   "lastSeen": "2026-12-17T15:22:39+00:00",
    "pals": 96,
    "topPals": [
     {
@@ -73,7 +73,7 @@
    "exp": 1266157,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:09+00:00",
+   "lastSeen": "2026-12-17T15:22:39+00:00",
    "pals": 57,
    "topPals": [
     {
@@ -323,9 +323,9 @@
    "name": "Bigdollo010",
    "level": 1,
    "exp": 30,
-   "guild": "Unnamed Guild",
+   "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:09+00:00",
+   "lastSeen": "2026-12-17T15:22:39+00:00",
    "pals": 0,
    "topPals": [],
    "caught": 0,
@@ -344,17 +344,12 @@
   {
    "name": "Cheesepal",
    "members": [
+    "Bigdollo010",
     "Cheesebeast69",
     "Dracule MiGoat",
     "Faycal",
     "KoldFang",
     "Tiffie"
-   ]
-  },
-  {
-   "name": "Unnamed Guild",
-   "members": [
-    "Bigdollo010"
    ]
   }
  ]
