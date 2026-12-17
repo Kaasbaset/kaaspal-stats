@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-17T21:00:39+00:00",
- "clock": 1147412770000,
- "day": 63,
+ "savedAt": "2026-12-17T21:15:39+00:00",
+ "clock": 1156412710000,
+ "day": 64,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 62,
-   "exp": 8391955,
+   "exp": 8415051,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T21:00:39+00:00",
+   "lastSeen": "2026-12-17T21:15:39+00:00",
    "pals": 170,
    "bestIv": {
     "name": "Chillet",
@@ -75,23 +75,23 @@
    "dungeons": 13,
    "camps": 2,
    "effigies": 6,
-   "spheres": 839,
-   "crafted": 6222,
+   "spheres": 853,
+   "crafted": 6467,
    "areas": 28,
    "fastTravel": 27,
    "notes": 7,
    "npcs": 14,
    "seen": 85,
-   "technologies": 135
+   "technologies": 137
   },
   {
    "name": "Faycal",
    "level": 56,
-   "exp": 4379699,
+   "exp": 4408685,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T21:00:39+00:00",
-   "pals": 72,
+   "lastSeen": "2026-12-17T21:15:39+00:00",
+   "pals": 73,
    "bestIv": {
     "name": "Female Soldier03",
     "id": "Female_Soldier03",
@@ -148,29 +148,29 @@
      "alpha": false
     }
    ],
-   "caught": 85,
-   "species": 59,
+   "caught": 86,
+   "species": 60,
    "bosses": 2,
    "towers": 1,
    "dungeons": 3,
    "camps": 0,
    "effigies": 6,
-   "spheres": 707,
-   "crafted": 5443,
+   "spheres": 721,
+   "crafted": 5688,
    "areas": 25,
    "fastTravel": 20,
    "notes": 4,
    "npcs": 4,
-   "seen": 53,
-   "technologies": 141
+   "seen": 54,
+   "technologies": 144
   },
   {
    "name": "Dracule MiGoat",
    "level": 49,
-   "exp": 2282687,
+   "exp": 2305885,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T21:00:39+00:00",
+   "lastSeen": "2026-12-17T21:15:39+00:00",
    "pals": 66,
    "bestIv": {
     "name": "Samurai Dog",
@@ -235,14 +235,14 @@
    "dungeons": 5,
    "camps": 0,
    "effigies": 6,
-   "spheres": 841,
-   "crafted": 6217,
+   "spheres": 855,
+   "crafted": 6462,
    "areas": 22,
    "fastTravel": 16,
    "notes": 2,
    "npcs": 9,
    "seen": 62,
-   "technologies": 100
+   "technologies": 102
   },
   {
    "name": "Tiffie",
@@ -315,8 +315,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 849,
-   "crafted": 6288,
+   "spheres": 863,
+   "crafted": 6533,
    "areas": 17,
    "fastTravel": 11,
    "notes": 0,
@@ -395,8 +395,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 708,
-   "crafted": 5463,
+   "spheres": 722,
+   "crafted": 5708,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -407,10 +407,10 @@
   {
    "name": "Bigdollo010",
    "level": 34,
-   "exp": 475557,
+   "exp": 484262,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-17T21:00:39+00:00",
+   "online": false,
+   "lastSeen": "2026-12-17T21:06:41+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Lamball",
@@ -456,7 +456,7 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 31,
+     "level": 32,
      "lucky": false,
      "alpha": false
     },
@@ -475,8 +475,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 2,
-   "spheres": 125,
-   "crafted": 1898,
+   "spheres": 139,
+   "crafted": 2143,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -486,6 +486,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-17T21:15:39+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (60 total)"
+  },
   {
    "t": "2026-12-17T21:00:39+00:00",
    "who": "Cheesebeast69",
@@ -839,12 +845,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (72 total)"
-  },
-  {
-   "t": "2026-12-17T19:00:39+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 50"
   }
  ],
  "guilds": [
