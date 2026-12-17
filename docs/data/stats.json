@@ -1,21 +1,21 @@
 {
- "savedAt": "2026-12-17T19:56:39+00:00",
- "clock": 1109012680000,
+ "savedAt": "2026-12-17T20:00:39+00:00",
+ "clock": 1111412670000,
  "day": 61,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
-   "level": 59,
-   "exp": 6133032,
+   "level": 60,
+   "exp": 6547918,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T19:56:39+00:00",
+   "lastSeen": "2026-12-17T20:00:39+00:00",
    "pals": 161,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
-    "level": 54,
+    "level": 55,
     "hp": 100,
     "atk": 93,
     "def": 78,
@@ -35,21 +35,21 @@
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 54,
+     "level": 55,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 54,
+     "level": 55,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 54,
+     "level": 55,
      "lucky": false,
      "alpha": false
     },
@@ -72,11 +72,11 @@
    "species": 80,
    "bosses": 10,
    "towers": 1,
-   "dungeons": 10,
+   "dungeons": 11,
    "camps": 1,
    "effigies": 3,
-   "spheres": 811,
-   "crafted": 5843,
+   "spheres": 814,
+   "crafted": 5883,
    "areas": 26,
    "fastTravel": 21,
    "notes": 7,
@@ -87,10 +87,10 @@
   {
    "name": "Faycal",
    "level": 51,
-   "exp": 2730552,
+   "exp": 2780688,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T19:56:39+00:00",
+   "lastSeen": "2026-12-17T20:00:39+00:00",
    "pals": 65,
    "bestIv": {
     "name": "Female Soldier03",
@@ -155,10 +155,10 @@
    "dungeons": 2,
    "camps": 0,
    "effigies": 5,
-   "spheres": 679,
-   "crafted": 5064,
-   "areas": 18,
-   "fastTravel": 16,
+   "spheres": 682,
+   "crafted": 5104,
+   "areas": 19,
+   "fastTravel": 17,
    "notes": 4,
    "npcs": 4,
    "seen": 51,
@@ -235,8 +235,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 821,
-   "crafted": 5909,
+   "spheres": 824,
+   "crafted": 5949,
    "areas": 17,
    "fastTravel": 11,
    "notes": 0,
@@ -247,10 +247,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 43,
-   "exp": 1180153,
+   "exp": 1191699,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T19:56:39+00:00",
+   "lastSeen": "2026-12-17T20:00:39+00:00",
    "pals": 56,
    "bestIv": {
     "name": "Samurai Dog",
@@ -266,6 +266,13 @@
    "alphas": 9,
    "topPals": [
     {
+     "name": "Grizzbolt",
+     "id": "ElecPanda",
+     "level": 42,
+     "lucky": false,
+     "alpha": true
+    },
+    {
      "name": "Daedream",
      "id": "DreamDemon",
      "level": 41,
@@ -278,13 +285,6 @@
      "level": 41,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Grizzbolt",
-     "id": "ElecPanda",
-     "level": 41,
-     "lucky": false,
-     "alpha": true
     },
     {
      "name": "Chillet",
@@ -315,9 +315,9 @@
    "dungeons": 4,
    "camps": 0,
    "effigies": 5,
-   "spheres": 813,
-   "crafted": 5838,
-   "areas": 18,
+   "spheres": 816,
+   "crafted": 5878,
+   "areas": 19,
    "fastTravel": 12,
    "notes": 2,
    "npcs": 9,
@@ -395,8 +395,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 680,
-   "crafted": 5084,
+   "spheres": 683,
+   "crafted": 5124,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -407,11 +407,11 @@
   {
    "name": "Bigdollo010",
    "level": 31,
-   "exp": 316251,
+   "exp": 328051,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T19:56:39+00:00",
-   "pals": 8,
+   "lastSeen": "2026-12-17T20:00:39+00:00",
+   "pals": 13,
    "bestIv": {
     "name": "Lamball",
     "id": "Sheepball",
@@ -433,37 +433,37 @@
      "alpha": false
     },
     {
+     "name": "Eikthyrdeer",
+     "id": "Deer",
+     "level": 29,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Fairy Dragon",
+     "id": "FairyDragon",
+     "level": 29,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Foxparks",
+     "id": "Kitsunebi",
+     "level": 29,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Grass Mammoth Ice",
+     "id": "GrassMammoth_Ice",
+     "level": 29,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Cattiva",
      "id": "PinkCat",
      "level": 27,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Lamball",
-     "id": "Sheepball",
-     "level": 14,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Lamball",
-     "id": "Sheepball",
-     "level": 14,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Shark Kid Fire",
-     "id": "SharkKid_Fire",
-     "level": 13,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Pink Lizard",
-     "id": "PinkLizard",
-     "level": 4,
      "lucky": false,
      "alpha": false
     }
@@ -475,8 +475,8 @@
    "dungeons": 1,
    "camps": 0,
    "effigies": 1,
-   "spheres": 97,
-   "crafted": 1519,
+   "spheres": 100,
+   "crafted": 1559,
    "areas": 9,
    "fastTravel": 8,
    "notes": 2,
@@ -486,6 +486,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-17T20:00:39+00:00",
+   "who": "Cheesebeast69",
+   "kind": "level",
+   "text": "reached level 60"
+  },
+  {
+   "t": "2026-12-17T20:00:39+00:00",
+   "who": "Cheesebeast69",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-17T19:56:39+00:00",
    "who": "Cheesebeast69",
@@ -833,18 +845,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-17T16:56:09+00:00",
-   "who": "Tiffie",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-17T16:56:09+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 20"
   }
  ],
  "guilds": [
