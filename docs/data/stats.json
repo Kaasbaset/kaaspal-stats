@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-17T22:00:39+00:00",
- "clock": 1183412640000,
- "day": 65,
+ "savedAt": "2026-12-17T22:15:39+00:00",
+ "clock": 1192412660000,
+ "day": 66,
  "server": "Kaaspal",
  "players": [
   {
@@ -75,8 +75,8 @@
    "dungeons": 13,
    "camps": 2,
    "effigies": 7,
-   "spheres": 991,
-   "crafted": 7029,
+   "spheres": 1014,
+   "crafted": 7168,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -87,10 +87,10 @@
   {
    "name": "Faycal",
    "level": 58,
-   "exp": 5734297,
+   "exp": 5773678,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:00:39+00:00",
+   "lastSeen": "2026-12-17T22:15:39+00:00",
    "pals": 77,
    "bestIv": {
     "name": "Female Soldier03",
@@ -108,13 +108,6 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 56,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "King Bahamut",
-     "id": "KingBahamut",
      "level": 56,
      "lucky": false,
      "alpha": false
@@ -146,6 +139,13 @@
      "level": 52,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Blazehowl",
+     "id": "Manticore",
+     "level": 50,
+     "lucky": false,
+     "alpha": false
     }
    ],
    "caught": 90,
@@ -155,23 +155,23 @@
    "dungeons": 3,
    "camps": 0,
    "effigies": 7,
-   "spheres": 859,
-   "crafted": 6250,
+   "spheres": 882,
+   "crafted": 6389,
    "areas": 26,
    "fastTravel": 23,
    "notes": 4,
    "npcs": 5,
    "seen": 56,
-   "technologies": 146
+   "technologies": 148
   },
   {
    "name": "Dracule MiGoat",
-   "level": 50,
-   "exp": 2594194,
+   "level": 51,
+   "exp": 2876818,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:00:39+00:00",
-   "pals": 69,
+   "lastSeen": "2026-12-17T22:15:39+00:00",
+   "pals": 71,
    "bestIv": {
     "name": "Samurai Dog",
     "id": "SamuraiDog",
@@ -183,79 +183,79 @@
     "alpha": false
    },
    "lucky": 0,
-   "alphas": 11,
+   "alphas": 12,
    "topPals": [
+    {
+     "name": "Ronin Dark",
+     "id": "Ronin_Dark",
+     "level": 56,
+     "lucky": false,
+     "alpha": false
+    },
     {
      "name": "Vanwyrm",
      "id": "BirdDragon",
-     "level": 49,
+     "level": 50,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 49,
+     "level": 50,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Daedream",
      "id": "DreamDemon",
-     "level": 49,
+     "level": 50,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 49,
+     "level": 50,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Grizzbolt",
      "id": "ElecPanda",
-     "level": 49,
+     "level": 50,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Woolipop",
-     "id": "SweetsSheep",
-     "level": 46,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 75,
-   "species": 70,
-   "bosses": 13,
+   "caught": 77,
+   "species": 71,
+   "bosses": 14,
    "towers": 1,
    "dungeons": 5,
    "camps": 0,
    "effigies": 6,
-   "spheres": 993,
-   "crafted": 7024,
-   "areas": 22,
-   "fastTravel": 17,
-   "notes": 2,
-   "npcs": 9,
-   "seen": 65,
+   "spheres": 1016,
+   "crafted": 7163,
+   "areas": 24,
+   "fastTravel": 18,
+   "notes": 3,
+   "npcs": 10,
+   "seen": 66,
    "technologies": 108
   },
   {
    "name": "Tiffie",
    "level": 44,
-   "exp": 1307024,
+   "exp": 1391513,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:00:39+00:00",
-   "pals": 35,
+   "lastSeen": "2026-12-17T22:15:39+00:00",
+   "pals": 37,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
-    "level": 34,
+    "level": 36,
     "hp": 82,
     "atk": 88,
     "def": 94,
@@ -266,15 +266,29 @@
    "alphas": 5,
    "topPals": [
     {
-     "name": "Arsox",
-     "id": "FlameBuffalo",
-     "level": 43,
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 44,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Helzephyr",
-     "id": "HadesBird",
+     "name": "Jormuntide",
+     "id": "Umihebi",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Vanwyrm Cryst",
+     "id": "BirdDragon_Ice",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Arsox",
+     "id": "FlameBuffalo",
      "level": 43,
      "lucky": false,
      "alpha": false
@@ -287,20 +301,6 @@
      "alpha": true
     },
     {
-     "name": "Jormuntide",
-     "id": "Umihebi",
-     "level": 43,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Vanwyrm Cryst",
-     "id": "BirdDragon_Ice",
-     "level": 43,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Wixen",
      "id": "FoxMage",
      "level": 43,
@@ -308,20 +308,20 @@
      "alpha": false
     }
    ],
-   "caught": 36,
-   "species": 31,
+   "caught": 38,
+   "species": 32,
    "bosses": 4,
    "towers": 1,
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1001,
-   "crafted": 7095,
+   "spheres": 1024,
+   "crafted": 7234,
    "areas": 17,
-   "fastTravel": 11,
+   "fastTravel": 12,
    "notes": 0,
    "npcs": 5,
-   "seen": 32,
+   "seen": 33,
    "technologies": 68
   },
   {
@@ -395,8 +395,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 860,
-   "crafted": 6270,
+   "spheres": 883,
+   "crafted": 6409,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -475,8 +475,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 2,
-   "spheres": 277,
-   "crafted": 2705,
+   "spheres": 300,
+   "crafted": 2844,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -486,6 +486,36 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-17T22:15:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 51"
+  },
+  {
+   "t": "2026-12-17T22:15:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-17T22:15:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (71 total)"
+  },
+  {
+   "t": "2026-12-17T22:15:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-17T22:15:39+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (32 total)"
+  },
   {
    "t": "2026-12-17T22:00:39+00:00",
    "who": "Faycal",
@@ -815,36 +845,6 @@
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-17T19:56:39+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 31"
-  },
-  {
-   "t": "2026-12-17T19:56:39+00:00",
-   "who": "Bigdollo010",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-17T19:56:39+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (11 total)"
-  },
-  {
-   "t": "2026-12-17T19:45:39+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (10 total)"
-  },
-  {
-   "t": "2026-12-17T19:31:09+00:00",
-   "who": "Cheesebeast69",
-   "kind": "level",
-   "text": "reached level 58"
   }
  ],
  "guilds": [
