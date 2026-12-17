@@ -122,6 +122,31 @@ h2{font-size:1.6rem;margin:0 0 4px}
 .tag{font-size:.75rem;font-weight:800;color:var(--accent-ink);background:rgb(255 182 39/.35);border-radius:6px;padding:0 6px}
 @media(prefers-color-scheme:dark){.tag{color:var(--accent)}}
 h3{font-size:1rem;margin:18px 0 0;color:var(--dim)}
+.av{--h:140;flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;overflow:hidden;font:700 1.15rem Fredoka,sans-serif;color:#fff;background:radial-gradient(circle at 30% 25%,hsl(var(--h) 75% 68%),hsl(var(--h) 60% 42%));box-shadow:inset 0 -3px 0 rgb(0 0 0/.15),0 0 0 3px var(--surface)}
+.av img{width:100%;height:100%;object-fit:cover}
+.av.lg{width:72px;height:72px;font-size:1.8rem;margin:0 auto 8px}
+.av.sm{width:32px;height:32px;font-size:.9rem}
+.who-cell{display:flex;gap:12px;align-items:center;min-width:0}
+.step .av.lg{margin-top:-4px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.feed{position:static}}
+.feed{position:sticky;top:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.feed h2{font-size:1.25rem;display:flex;align-items:center;gap:8px}
+.feed ol{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px;max-height:560px;overflow:auto}
+.feed li{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:8px;border-radius:12px;animation:enter .45s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+.feed li:hover{background:var(--surface-2)}
+.feed li b{font-weight:800}
+.feed time{display:block;color:var(--dim);font-size:.8rem;font-weight:700}
+.feed .kind{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;background:var(--surface-2);vertical-align:-4px;margin-right:4px}
+.feed .kind svg{width:14px;height:14px;color:var(--grass)}
+.iv{display:flex;gap:14px;align-items:center;background:var(--surface-2);border-radius:14px;padding:12px;margin-top:10px;flex-wrap:wrap}
+.iv .pic{width:52px;height:52px}
+.iv .bars{display:grid;gap:6px;flex:1;min-width:180px}
+.iv .bar{display:grid;grid-template-columns:3.2rem 1fr 2.2rem;gap:8px;align-items:center;font-size:.8rem;font-weight:800;color:var(--dim)}
+.iv .bar span:last-child{text-align:right;color:var(--ink)}
+.iv .track{height:8px;border-radius:999px;background:var(--surface);overflow:hidden}
+.iv .track i{display:block;height:100%;border-radius:inherit;transform-origin:left;transform:scaleX(var(--w));animation:fill .8s var(--ease) both}
+.iv .hp i{background:#e5484d}.iv .atk i{background:#f5a524}.iv .def i{background:#3b82f6}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .badge{display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 6px;border-radius:999px;font-size:.75rem;font-weight:800;background:var(--b,#e8f3df);color:var(--bi,#1f5130);animation:pop .45s var(--spring) both;animation-delay:calc(.35s + var(--i,0)*45ms)}
 .badge{border:0;font-family:inherit;cursor:pointer;min-height:26px;transition:transform .15s var(--ease),box-shadow .15s}
@@ -182,6 +207,7 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 <main class="wrap" id="board">
   <div class="overview" id="overview" aria-label="World overview"></div>
 
+  <div class="layout">
   <section aria-labelledby="lb">
     <h2 id="lb">Leaderboard</h2>
     <p class="lead">Pick a category. Open a player to see everything. Badges go to whoever leads that stat.</p>
@@ -189,6 +215,8 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
     <div class="podium" id="podium"></div>
     <div class="list" id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
   </section>
+  <aside class="feed" aria-labelledby="fh"><h2 id="fh">Recent activity</h2><ol id="feed"></ol></aside>
+  </div>
 
   <section aria-labelledby="gh">
     <h2 id="gh">Guilds</h2>
@@ -255,6 +283,13 @@ const BADGES = [
 const badgesFor = p => BADGES.filter(b => { const v = b.val(p) || 0; if (!v) return false;
   return b.any || v >= Math.max(...data.players.map(x => b.val(x) || 0)); });
 const badge = (b, i, p) => `<button type="button" class="badge ${b.cls}" style="--i:${i}" data-badge="${esc(b.name)}" data-player="${esc(p.name)}" aria-haspopup="dialog">${svg(b.icon)}${esc(b.name)}</button>`;
+let AVATARS = new Set();
+const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const hue = name => [...name].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+const avatar = (name, size = "") => `<span class="av ${size}" style="--h:${hue(name)}" aria-hidden="true">${AVATARS.has(slug(name))
+  ? `<img src="avatars/${slug(name)}.webp" alt="" loading="lazy">` : esc([...name.trim()][0]?.toUpperCase() || "?")}</span>`;
+const palPic = (id, cls = "pic") => id ? `<img class="${cls}" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : "";
+const FEED_ICON = {join:"pals", level:"level", lucky:"lucky", towers:"towers", bosses:"bosses", species:"species", dungeons:"dungeons", camps:"camps", alphas:"alpha"};
 const value = (c, p) => c.val ? c.val(p) : (p[c.key] || 0);
 let data, cat = CATS.find(c => c.key === new URLSearchParams(location.search).get("by")) || CATS[0];
 const fresh = () => Date.now() - new Date(data.savedAt) < 45 * 60e3;
@@ -291,7 +326,7 @@ function drawBoard(openNames = new Set()) {
   pod.innerHTML = ranked.length >= 3 ? ranked.slice(0, 3).map((p, i) => `
     <div class="step p${i + 1}" role="button" tabindex="0" data-name="${esc(p.name)}" aria-label="Rank ${i + 1}, ${esc(p.name)}, ${esc(cat.fmt(p))} ${esc(cat.unit)}">
       ${i === 0 ? svg("crown", "crown") : ""}<span class="medal">${i + 1}</span>
-      <div class="who">${esc(p.name)}</div><span class="big num">${esc(cat.fmt(p))}</span><span class="what">${esc(cat.unit)}</span>
+      ${avatar(p.name, "lg")}<div class="who">${esc(p.name)}</div><span class="big num">${esc(cat.fmt(p))}</span><span class="what">${esc(cat.unit)}</span>
     </div>`).join("") : "";
   const list = document.getElementById("list");
   if (!ranked.length) { list.innerHTML = `<p class="empty">Nobody has joined this world yet.</p>`; return; }
@@ -300,8 +335,8 @@ function drawBoard(openNames = new Set()) {
     return `<details class="row" style="--i:${i}" data-name="${esc(p.name)}" ${openNames.has(p.name) ? "open" : ""}>
       <summary>
         <span class="rank">${i + 1}</span>
-        <span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span>${(() => { const bs = badgesFor(p);
-          return bs.length ? `<span class="badges" aria-label="Badges">${bs.slice(0, 3).map((b, j) => badge(b, i + j, p)).join("")}${bs.length > 3 ? `<span class="badge more" style="--i:${i + 3}">+${bs.length - 3} more</span>` : ""}</span>` : ""; })()}</span>
+        <span class="who-cell">${avatar(p.name)}<span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span>${(() => { const bs = badgesFor(p);
+          return bs.length ? `<span class="badges" aria-label="Badges">${bs.slice(0, 3).map((b, j) => badge(b, i + j, p)).join("")}${bs.length > 3 ? `<span class="badge more" style="--i:${i + 3}">+${bs.length - 3} more</span>` : ""}</span>` : ""; })()}</span></span>
         <span class="meter" aria-hidden="true"><i style="--w:${Math.max(.02, value(cat, p) / top)};--i:${i}"></i></span>
         <span class="score-wrap"><span class="score num">${esc(cat.fmt(p))}</span>${svg("chevron", "chev")}</span>
       </summary>
@@ -320,11 +355,22 @@ function drawBoard(openNames = new Set()) {
           ${chip("spheres", n(p.spheres), "Spheres crafted")}${chip("crafted", n(p.crafted), "Items crafted")}${chip("tech", n(p.technologies), "Technologies")}
         </div>
         ${badgesFor(p).length ? `<p class="section-label">Badges</p><div class="badges">${badgesFor(p).map((b, j) => badge(b, j, p)).join("")}</div>` : ""}
+        ${p.bestIv ? `<p class="section-label">Best IVs</p><div class="iv">${palPic(p.bestIv.id)}
+          <div><b>${esc(p.bestIv.name)}</b> <span class="lv">Lv ${p.bestIv.level}</span>${p.bestIv.lucky ? ' <span class="tag">Lucky</span>' : ""}${p.bestIv.alpha ? ' <span class="tag">Alpha</span>' : ""}
+          <div class="seen">${p.bestIv.hp + p.bestIv.atk + p.bestIv.def} / 300 talent points</div></div>
+          <div class="bars">${[["HP","hp"],["Attack","atk"],["Defense","def"]].map(([l, k]) => `<div class="bar ${k}"><span>${l}</span><span class="track"><i style="--w:${p.bestIv[k] / 100}"></i></span><span>${p.bestIv[k]}</span></div>`).join("")}</div></div>` : ""}
         ${p.topPals?.length ? `<h3>Strongest Pals</h3><ul class="pals">${p.topPals.map(x =>
-          `<li>${x.id ? `<img class="pic" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(x.id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : ""}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}
+          `<li>${palPic(x.id)}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}
         ${p.guild ? `<h3>Guild</h3><p style="margin:4px 0 0;font-weight:700">${esc(p.guild)}</p>` : ""}
       </div>
     </details>`; }).join("");
+}
+
+function drawFeed() {
+  const list = (data.feed || []).slice(0, 30);
+  document.getElementById("feed").innerHTML = list.length ? list.map((e, i) => `<li style="--i:${i}">${avatar(e.who, "sm")}
+    <div><span class="kind">${svg(FEED_ICON[e.kind] || "level")}</span><b>${esc(e.who)}</b> ${esc(e.text)}<time datetime="${esc(e.t)}">${ago(e.t)}</time></div></li>`).join("")
+    : `<li style="grid-template-columns:1fr;color:var(--dim)">Nothing yet. Level-ups, new species, boss fights and Lucky Pals will show up here.</li>`;
 }
 
 function drawGuilds() {
@@ -339,7 +385,7 @@ function draw() {
   document.getElementById("status").textContent = online ? `${online} online now` : "Nobody online";
   document.getElementById("dot").classList.toggle("off", !online);
   document.getElementById("updated").textContent = `Day ${n(data.day)} · world saved ${ago(data.savedAt)}`;
-  drawOverview(); drawTabs(); drawBoard(); drawGuilds();
+  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds();
 }
 
 document.getElementById("tabs").addEventListener("click", e => {
@@ -387,6 +433,7 @@ async function load(first) {
     if (!data) document.getElementById("list").innerHTML = `<p class="error">Couldn't load the stats. Check your connection and refresh in a minute.</p>`;
   }
 }
+fetch("avatars/index.json").then(r => r.ok ? r.json() : []).catch(() => []).then(list => { AVATARS = new Set(list); if (data) draw(); });
 load(true); setInterval(load, 5 * 60e3);
 </script>
 </body>

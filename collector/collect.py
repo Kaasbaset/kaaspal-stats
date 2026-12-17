@@ -146,6 +146,47 @@ def records(path):
     }
 
 
+def best_iv(owned):
+    """The Pal with the highest combined talents (each 0-100)."""
+    if not owned:
+        return None
+    p = max(owned, key=lambda p: (p["hp"] + p["atk"] + p["def"], p["level"]))
+    return {k: p[k] for k in ("name", "id", "level", "hp", "atk", "def", "lucky", "alpha")}
+
+
+FEED_SIZE = 60
+EVENTS = [  # (stat, message for an increase)
+    ("lucky", lambda d, p: "found a Lucky Pal" if d == 1 else f"found {d} Lucky Pals"),
+    ("towers", lambda d, p: "beat a tower boss" if d == 1 else f"beat {d} tower bosses"),
+    ("bosses", lambda d, p: "defeated a field boss" if d == 1 else f"defeated {d} field bosses"),
+    ("species", lambda d, p: f"added {d} new species to the Paldeck ({p['species']} total)"),
+    ("dungeons", lambda d, p: "cleared a dungeon" if d == 1 else f"cleared {d} dungeons"),
+    ("camps", lambda d, p: "conquered an enemy camp" if d == 1 else f"conquered {d} enemy camps"),
+    ("alphas", lambda d, p: "tamed an Alpha Pal" if d == 1 else f"tamed {d} Alpha Pals"),
+]
+
+
+def feed(previous, players, when):
+    """Compare with the last snapshot and add what changed to the activity feed."""
+    old = {p["name"]: p for p in previous.get("players", [])}
+    events = list(previous.get("feed", []))
+    if old:  # skip the very first run, or every stat would count as new
+        new = []
+        for p in players:
+            before = old.get(p["name"])
+            if before is None:
+                new.append({"t": when, "who": p["name"], "kind": "join", "text": "joined the server"})
+                continue
+            if p["level"] > before.get("level", p["level"]):
+                new.append({"t": when, "who": p["name"], "kind": "level", "text": f"reached level {p['level']}"})
+            for key, say in EVENTS:
+                d = p.get(key, 0) - before.get(key, p.get(key, 0))
+                if d > 0:
+                    new.append({"t": when, "who": p["name"], "kind": key, "text": say(d, p)})
+        events = new + events
+    return events[:FEED_SIZE]
+
+
 def server_name(path):
     m = re.search(r'[(,]ServerName="([^"]*)"', Path(path).read_text("utf-8", errors="replace"))
     return m[1] if m else "Palworld server"
@@ -167,6 +208,7 @@ def build(world_dir, ini, previous):
             cid = str(val(sp.get("CharacterID", "Unknown")))
             pals[str(val(owner))].append({
                 "name": pal_name(cid), "id": re.sub(r"^boss_", "", cid, flags=re.I), "level": int(num(sp, "Level", 1)),
+                "hp": int(num(sp, "Talent_HP")), "atk": int(num(sp, "Talent_Shot")), "def": int(num(sp, "Talent_Defense")),
                 "lucky": bool(val(sp.get("IsRarePal", False))), "alpha": cid.upper().startswith("BOSS_")})
     names = {u: str(val(sp.get("NickName", "Unknown"))) for u, sp in people.items()}
     teams = guilds(world, names)
@@ -182,13 +224,14 @@ def build(world_dir, ini, previous):
             "guild": team["name"] if team else None, "online": active and recently_saved,
             "lastSeen": datetime.fromtimestamp(saved.timestamp() - max(away, 0), timezone.utc).isoformat(timespec="seconds")
             if away is not None else None,
-"pals": len(owned), "lucky": sum(p["lucky"] for p in owned), "alphas": sum(p["alpha"] for p in owned), "topPals": owned[:6],
+"pals": len(owned), "bestIv": best_iv(owned), "lucky": sum(p["lucky"] for p in owned), "alphas": sum(p["alpha"] for p in owned), "topPals": [{k: v for k, v in x.items() if k not in ("hp", "atk", "def")} for x in owned[:6]],
             **records(world_dir / "Players" / (uid.replace("-", "").upper() + ".sav"))})
     players.sort(key=lambda p: (-p["level"], -p["exp"], p["name"].lower()))
     return {
         "savedAt": saved.isoformat(timespec="seconds"), "clock": real,
         "day": int(val(clock["GameDateTimeTicks"]) // (864 * 10**9)) + 1,
         "server": server_name(ini), "players": players,
+        "feed": feed(previous, players, saved.isoformat(timespec="seconds")),
         "guilds": [{"name": g["name"], "members": sorted(names[u] for u in g["last_online"])} for g in teams if g["last_online"]],
     }
 
