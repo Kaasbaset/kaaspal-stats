@@ -4,96 +4,318 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Kaaspal stats</title>
+<meta name="color-scheme" content="light dark">
+<title>Kaaspal leaderboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
 <style>
-:root{--bg:#f6f3e8;--card:#fffdf6;--ink:#26301f;--dim:#667058;--line:#ddd8c4;--accent:#b36b00;--bar:#f0b429;--on:#2e7d46}
-@media(prefers-color-scheme:dark){:root{--bg:#171c15;--card:#20271d;--ink:#eef0e4;--dim:#a3ac95;--line:#353e30;--accent:#f5bd45;--bar:#f0b429;--on:#6fd08c}}
+:root{
+  --sky-1:#8fd3ff;--sky-2:#d9f2ff;--hill-1:#7cc96a;--hill-2:#4fa556;--hill-3:#2f7d45;
+  --bg:#f4f8ec;--surface:#ffffff;--surface-2:#eef5e4;--ink:#1d2b20;--dim:#55645a;--line:#d5e2cb;
+  --accent:#ffb627;--accent-ink:#5a3a00;--grass:#2f8f4e;--on:#1f8a4c;
+  --gold:#f2b705;--silver:#a8b4bd;--bronze:#cd7f45;
+  --radius:18px;--shadow:0 1px 2px rgb(30 60 30/.06),0 8px 24px rgb(30 60 30/.08);
+  --ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1);
+}
+@media(prefers-color-scheme:dark){:root{
+  --sky-1:#0d1838;--sky-2:#26335e;--hill-1:#1f4a33;--hill-2:#173a29;--hill-3:#0f2a1d;
+  --bg:#0e1712;--surface:#16231b;--surface-2:#1c2c22;--ink:#eef5ea;--dim:#a6b8aa;--line:#2b3d31;
+  --accent:#ffc247;--accent-ink:#3a2600;--grass:#6fd08c;--on:#6fe39a;--shadow:0 1px 2px rgb(0 0 0/.3),0 10px 30px rgb(0 0 0/.35)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{max-width:960px;margin:auto;padding:40px 20px 60px}
-h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;margin:0 0 10px;letter-spacing:-.03em}
-h2{font-size:1.15rem;margin:44px 0 12px}
-p{margin:0}.dim{color:var(--dim)}
-.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:26px;padding:18px 0;border-block:1px solid var(--line)}
-.facts b{display:block;font-size:1.6rem;line-height:1.2}
-.bar{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
-select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin-bottom:12px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
-summary{display:grid;grid-template-columns:2ch 1fr auto;gap:14px;align-items:center;padding:14px 18px;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.rank{color:var(--dim);font-variant-numeric:tabular-nums}
-.name{font-weight:650;overflow-wrap:anywhere}.online{color:var(--on);font-weight:600}
-.small{font-size:.875rem}.score{text-align:right;font-weight:700;font-size:1.2rem;white-space:nowrap}
-.body{padding:4px 18px 18px;border-top:1px solid var(--line)}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:14px 0 0}
-dt{color:var(--dim);font-size:.875rem}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
-ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px}
-li{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:.9rem}
-footer{margin-top:48px;font-size:.875rem;color:var(--dim)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.num{font-family:Fredoka,Nunito,system-ui,sans-serif}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:8px 14px;border-radius:10px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:10px}
+
+/* Hero: sky, sun or moon, drifting clouds and layered hills */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky-1),var(--sky-2));padding:56px 20px 150px;isolation:isolate}
+.orb{position:absolute;top:34px;right:max(6vw,24px);width:86px;height:86px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7c2,#ffd23f 60%,#ffb627);box-shadow:0 0 60px 18px rgb(255 210 63/.45);z-index:-1}
+@media(prefers-color-scheme:dark){.orb{background:radial-gradient(circle at 35% 35%,#fffbe8,#e6e2cf 70%);box-shadow:0 0 50px 10px rgb(230 226 207/.25)}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 28% 40%,#fff,transparent),radial-gradient(1.5px 1.5px at 46% 14%,#fff,transparent),radial-gradient(1px 1px at 63% 33%,#fff,transparent),radial-gradient(1px 1px at 78% 52%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 18%,#fff,transparent),radial-gradient(1px 1px at 8% 58%,#fff,transparent);animation:twinkle 4s ease-in-out infinite alternate}}
+.cloud{position:absolute;height:28px;border-radius:999px;background:rgb(255 255 255/.85);z-index:-1;animation:drift linear infinite}
+.cloud::before,.cloud::after{content:"";position:absolute;border-radius:50%;background:inherit}
+.cloud::before{width:44%;height:180%;left:16%;bottom:20%}.cloud::after{width:34%;height:150%;right:14%;bottom:20%}
+.c1{width:120px;top:70px;animation-duration:70s;animation-delay:-20s}.c2{width:90px;top:130px;animation-duration:95s;animation-delay:-60s;opacity:.7}.c3{width:150px;top:40px;animation-duration:120s;animation-delay:-5s;opacity:.6}
+@media(prefers-color-scheme:dark){.cloud{background:rgb(255 255 255/.08)}}
+.hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:150px;z-index:-1}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero .wrap{padding:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgb(255 255 255/.75);color:#1d3b24;border-radius:999px;padding:6px 14px;font-weight:800;font-size:.85rem;letter-spacing:.02em;backdrop-filter:blur(6px)}
+@media(prefers-color-scheme:dark){.eyebrow{background:rgb(20 35 26/.7);color:var(--ink)}}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--on);box-shadow:0 0 0 0 rgb(31 138 76/.6);animation:pulse 2s ease-out infinite}
+.dot.off{background:var(--dim);animation:none}
+h1{font-size:clamp(2.8rem,9vw,5.2rem);line-height:.95;margin:16px 0 10px;letter-spacing:-.02em;color:#123321;text-shadow:0 2px 0 rgb(255 255 255/.5)}
+@media(prefers-color-scheme:dark){h1{color:var(--ink);text-shadow:none}}
+.sub{margin:0;font-weight:700;color:#24452f}
+@media(prefers-color-scheme:dark){.sub{color:var(--dim)}}
+
+/* Overview stats floating over the hills */
+.overview{position:relative;margin-top:-104px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--surface);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stat .num{display:block;font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;line-height:1.1}
+.stat span:last-child{color:var(--dim);font-weight:700;font-size:.9rem}
+@media(max-width:700px){.overview{grid-template-columns:repeat(2,1fr)}}
+
+section{margin-top:48px}
+h2{font-size:1.6rem;margin:0 0 4px}
+.lead{margin:0 0 18px;color:var(--dim)}
+
+/* Category tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;cursor:pointer;transition:background .2s var(--ease),transform .2s var(--ease),border-color .2s}
+.tab svg{width:18px;height:18px}
+.tab:hover{border-color:var(--grass);transform:translateY(-1px)}
+.tab:active{transform:scale(.97)}
+.tab[aria-pressed=true]{background:var(--grass);border-color:var(--grass);color:#fff}
+@media(prefers-color-scheme:dark){.tab[aria-pressed=true]{color:#0e1712}}
+
+/* Podium */
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:12px;margin:22px 0 18px}
+.step{position:relative;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius) var(--radius) 10px 10px;box-shadow:var(--shadow);padding:52px 12px 18px;cursor:pointer;transform-origin:bottom;animation:rise .7s var(--spring) both;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.step:hover{transform:translateY(-4px)}
+.step.p1{order:2;padding-top:64px;animation-delay:.18s;background:linear-gradient(180deg,rgb(242 183 5/.16),var(--surface) 60%)}
+.step.p2{order:1;animation-delay:.06s}.step.p3{order:3;animation-delay:.3s}
+.medal{position:absolute;top:-26px;left:50%;translate:-50% 0;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:700 1.4rem Fredoka,sans-serif;color:#2a1d00;border:4px solid var(--surface);box-shadow:0 4px 12px rgb(0 0 0/.15)}
+.p1 .medal{width:66px;height:66px;top:-32px;background:radial-gradient(circle at 35% 30%,#fff4b8,var(--gold));animation:bob 3s ease-in-out infinite}
+.p2 .medal{background:radial-gradient(circle at 35% 30%,#fff,var(--silver))}.p3 .medal{background:radial-gradient(circle at 35% 30%,#ffd9b8,var(--bronze))}
+.crown{position:absolute;top:-52px;left:50%;translate:-50% 0;width:34px;color:var(--gold);filter:drop-shadow(0 2px 2px rgb(0 0 0/.15))}
+.step .who{font:700 1.1rem Fredoka,sans-serif;overflow-wrap:anywhere}
+.step .big{display:block;font:700 clamp(1.5rem,4vw,2.1rem) Fredoka,sans-serif;color:var(--grass);margin-top:2px}
+.step .what{color:var(--dim);font-weight:700;font-size:.85rem}
+@media(max-width:560px){.podium{grid-template-columns:1fr;gap:40px;margin-top:40px}.step,.step.p1,.step.p2,.step.p3{order:0;padding-top:44px}.step.p1{order:-1}}
+
+/* Ranking list */
+.list{display:grid;gap:10px}
+.row{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;animation:enter .5s var(--ease) both;animation-delay:calc(var(--i)*45ms);transition:border-color .2s}
+.row:hover{border-color:var(--grass)}
+.row summary{display:grid;grid-template-columns:2.4rem 1fr minmax(90px,28%) auto;gap:14px;align-items:center;padding:14px 18px;min-height:64px;cursor:pointer;list-style:none}
+.row summary::-webkit-details-marker{display:none}
+.rank{font:700 1.15rem Fredoka,sans-serif;color:var(--dim);text-align:center}
+.name{font-weight:800;overflow-wrap:anywhere}
+.seen{font-size:.85rem;color:var(--dim);font-weight:700;display:flex;align-items:center;gap:6px}
+.seen.is-on{color:var(--on)}
+.meter{height:10px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--hill-1),var(--grass));transform-origin:left;transform:scaleX(var(--w));animation:fill .9s var(--ease) both;animation-delay:calc(.2s + var(--i)*45ms)}
+.score{font:700 1.25rem Fredoka,sans-serif;text-align:right;white-space:nowrap}
+.chev{width:20px;height:20px;color:var(--dim);transition:transform .25s var(--ease)}
+.row[open] .chev{transform:rotate(180deg)}
+.score-wrap{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+@media(max-width:560px){.row summary{grid-template-columns:2rem 1fr auto;row-gap:8px}.meter{grid-column:2/-1;grid-row:2}}
+.detail{padding:4px 18px 20px;border-top:1px solid var(--line);animation:open .3s var(--ease)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:14px}
+.chip{display:flex;gap:10px;align-items:center;background:var(--surface-2);border-radius:14px;padding:10px 12px}
+.chip svg{flex:none;width:22px;height:22px;color:var(--grass)}
+.chip b{display:block;font:700 1.1rem Fredoka,sans-serif;line-height:1.1}
+.chip small{color:var(--dim);font-weight:700;font-size:.8rem}
+.pals{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.pals li{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;font-weight:700;font-size:.9rem;transition:transform .2s var(--ease),border-color .2s}
+.pals li:hover{transform:translateY(-2px);border-color:var(--grass)}
+.pic{width:40px;height:40px;border-radius:50%;background:var(--surface-2);object-fit:cover;flex:none}
+.pals li:hover .pic{animation:hop .45s var(--spring)}
+@keyframes hop{40%{transform:translateY(-5px) rotate(-6deg)}}
+.lv{background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:1px 8px;font:700 .8rem Fredoka,sans-serif}
+.tag{font-size:.75rem;font-weight:800;color:var(--accent-ink);background:rgb(255 182 39/.35);border-radius:6px;padding:0 6px}
+@media(prefers-color-scheme:dark){.tag{color:var(--accent)}}
+h3{font-size:1rem;margin:18px 0 0;color:var(--dim)}
+
+.guilds{display:flex;flex-wrap:wrap;gap:12px}
+.guild{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);min-width:240px}
+.guild b{font:700 1.2rem Fredoka,sans-serif}
+.guild p{margin:4px 0 0;color:var(--dim)}
+footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
+.empty,.error{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:24px;text-align:center;color:var(--dim)}
+.skeleton{height:64px;border-radius:var(--radius);background:linear-gradient(90deg,var(--surface) 30%,var(--surface-2) 50%,var(--surface) 70%);background-size:300% 100%;animation:shimmer 1.4s linear infinite}
+
+@keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgb(31 138 76/.55)}100%{box-shadow:0 0 0 10px rgb(31 138 76/0)}}
+@keyframes rise{from{transform:translateY(40px) scaleY(.85);opacity:0}to{transform:none;opacity:1}}
+@keyframes bob{50%{translate:-50% -5px}}
+@keyframes enter{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fill{from{transform:scaleX(0)}}
+@keyframes open{from{opacity:0;transform:translateY(-6px)}}
+@keyframes shimmer{to{background-position:-300% 0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<main>
-  <h1 id="title">Kaaspal</h1>
-  <p class="dim" id="updated" role="status">Loading stats…</p>
-  <div class="facts" id="facts"></div>
-  <div class="bar"><h2>Players</h2>
-    <label class="small dim">Sort by <select id="sort">
-      <option value="level">Level</option><option value="playtime">Playtime</option><option value="caught">Pals caught</option>
-      <option value="species">Species caught</option><option value="bosses">Bosses beaten</option></select></label></div>
-  <div id="players"></div>
-  <h2>Guilds</h2><ul id="guilds"></ul>
-  <footer>Unofficial fan page for a private server. Playtime is an estimate, counted from when this page started tracking.</footer>
-</main>
-<script>
-const $ = id => document.getElementById(id);
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-const n = x => (x ?? 0).toLocaleString("en");
-const ago = iso => { const s = (Date.now() - new Date(iso)) / 1000;
-  return s < 90 ? "just now" : s < 5400 ? `${Math.round(s/60)} min ago` : s < 129600 ? `${Math.round(s/3600)} hours ago` : `${Math.round(s/86400)} days ago`; };
-const dur = s => s < 3600 ? `${Math.floor((s||0)/60)} min` : `${Math.floor(s/3600)}h ${Math.floor(s%3600/60)}m`;
-const pair = (k, v) => { const d = el("div"); d.append(el("dt", "", k), el("dd", "", v)); return d; };
-const score = {level:p=>`Lv ${p.level}`,playtime:p=>dur(p.playtime),caught:p=>n(p.caught),species:p=>n(p.species),bosses:p=>n(p.bosses)};
-let data;
+<a class="skip" href="#board">Skip to leaderboard</a>
+<header class="hero">
+  <div class="orb" aria-hidden="true"></div>
+  <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot off" id="dot"></span><span id="status">Loading…</span></span>
+    <h1 id="title">Kaaspal</h1>
+    <p class="sub" id="updated">Fetching the latest world save</p>
+  </div>
+  <svg class="hills" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="var(--hill-3)" d="M0 70C180 20 330 30 470 60s300 60 470 20 330-70 500-30v100H0z"/>
+    <path fill="var(--hill-2)" d="M0 100c160-40 320-50 520-10s380 40 560 0 260-30 360-10v70H0z"/>
+    <path fill="var(--bg)" d="M0 128c240-26 480-30 720-10s480 22 720-2v34H0z"/>
+  </svg>
+</header>
 
-function drawPlayers() {
-  const key = $("sort").value, open = new Set([...document.querySelectorAll("details[open]")].map(d => d.dataset.name));
-  const fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
-  const list = [...data.players].sort((a, b) => (b[key]||0) - (a[key]||0) || b.exp - a.exp);
-  $("players").replaceChildren(...list.map((p, i) => {
-    const d = el("details"), s = el("summary"), who = el("div"), body = el("div", "body"), dl = el("dl");
-    d.dataset.name = p.name; d.open = open.has(p.name) || list.length === 1;
-    const on = p.online && fresh;
-    who.append(el("div", "name", p.name), el("div", "small " + (on ? "online" : "dim"), on ? "Online at last update" : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"));
-    s.append(el("span", "rank", i + 1), who, el("div", "score", score[key](p)));
-    dl.append(pair("Level", p.level), pair("Total XP", n(p.exp)), pair("Playtime", dur(p.playtime)), pair("Pals owned", n(p.pals)), pair("Pals caught", n(p.caught)),
-      pair("Species caught", n(p.species)), pair("Bosses beaten", n(p.bosses)), pair("Technologies", n(p.technologies)), pair("Guild", p.guild ?? "None"));
-    body.append(dl);
-    if (p.topPals.length) { const ul = el("ul"); ul.append(...p.topPals.map(x => el("li", "", `${x.name} · Lv ${x.level}${x.lucky ? " · Lucky" : ""}${x.alpha ? " · Alpha" : ""}`)));
-      const h = el("p", "small dim", "Strongest Pals"); h.style.marginTop = "16px"; body.append(h, ul); }
-    d.append(s, body); return d;
-  }));
-  if (!list.length) $("players").append(el("p", "dim", "Nobody has joined this world yet."));
+<main class="wrap" id="board">
+  <div class="overview" id="overview" aria-label="World overview"></div>
+
+  <section aria-labelledby="lb">
+    <h2 id="lb">Leaderboard</h2>
+    <p class="lead">Pick a category. Open a player to see everything.</p>
+    <div class="tabs" role="group" aria-label="Leaderboard category" id="tabs"></div>
+    <div class="podium" id="podium"></div>
+    <div class="list" id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+  </section>
+
+  <section aria-labelledby="gh">
+    <h2 id="gh">Guilds</h2>
+    <div class="guilds" id="guilds"></div>
+  </section>
+
+  <footer>Unofficial fan page for a private server, not affiliated with the game's makers. Stats come from the world save every few minutes. Pal pictures load from paldb.cc. Playtime is an estimate since tracking started.</footer>
+</main>
+
+<script>
+const ICONS = {
+  level:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>',
+  caught:'<circle cx="12" cy="12" r="9"/><path d="M3 12h6m6 0h6"/><circle cx="12" cy="12" r="3"/>',
+  species:'<path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/>',
+  bosses:'<path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/>',
+  towers:'<path d="M4 21V8l3-2v2h2V6l3-2 3 2v2h2V6l3 2v13z"/><path d="M10 21v-5h4v5"/>',
+  dungeons:'<path d="M3 21V11a9 9 0 0 1 18 0v10"/><path d="M8 21v-6a4 4 0 0 1 8 0v6"/>',
+  camps:'<path d="M5 21V4m0 0h11l-2 4 2 4H5"/>',
+  effigies:'<path d="M12 2l3 7h-6zM9 9h6l2 13H7z"/>',
+  spheres:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>',
+  pals:'<circle cx="7" cy="8" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="17" cy="8" r="2"/><path d="M12 11c-3 0-6 3-6 6a3 3 0 0 0 3 3c1.2 0 2-.6 3-.6s1.8.6 3 .6a3 3 0 0 0 3-3c0-3-3-6-6-6z"/>',
+  playtime:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  tech:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
+  crafted:'<path d="m14 7 3-3 3 3-3 3M17 4 4 17l3 3 13-13"/>',
+  chevron:'<path d="m6 9 6 6 6-6"/>',
+  crown:'<path d="M3 18 2 7l5 4 5-7 5 7 5-4-1 11z" fill="currentColor"/>'
+};
+const svg = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
+const n = x => (x ?? 0).toLocaleString("en");
+const dur = s => !s ? "0m" : s < 3600 ? `${Math.max(1, Math.round(s / 60))}m` : `${Math.floor(s / 3600)}h ${Math.round(s % 3600 / 60)}m`;
+const ago = iso => { const s = (Date.now() - new Date(iso)) / 1e3;
+  return s < 90 ? "just now" : s < 5400 ? `${Math.round(s / 60)} min ago` : s < 129600 ? `${Math.round(s / 3600)} hours ago` : `${Math.round(s / 86400)} days ago`; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const CATS = [
+  {key:"level", label:"Level", unit:"level", fmt:p => `Lv ${p.level}`, val:p => p.level * 1e9 + p.exp},
+  {key:"caught", label:"Pals caught", unit:"caught", fmt:p => n(p.caught)},
+  {key:"species", label:"Paldeck", unit:"species", fmt:p => n(p.species)},
+  {key:"bosses", label:"Bosses", unit:"beaten", fmt:p => n(p.bosses + (p.towers || 0)), val:p => p.bosses + (p.towers || 0)},
+  {key:"dungeons", label:"Dungeons", unit:"cleared", fmt:p => n(p.dungeons)},
+  {key:"spheres", label:"Spheres made", unit:"crafted", fmt:p => n(p.spheres)},
+  {key:"playtime", label:"Playtime", unit:"tracked", fmt:p => dur(p.playtime)},
+];
+const value = (c, p) => c.val ? c.val(p) : (p[c.key] || 0);
+let data, cat = CATS.find(c => c.key === new URLSearchParams(location.search).get("by")) || CATS[0];
+const fresh = () => Date.now() - new Date(data.savedAt) < 45 * 60e3;
+const isOn = p => p.online && fresh();
+
+function countUp(el, to, fmt) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !to) { el.textContent = fmt(to); return; }
+  const t0 = performance.now(), d = 900;
+  const tick = t => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = fmt(Math.round(to * e)); if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+
+function drawOverview() {
+  const ps = data.players, sum = k => ps.reduce((t, p) => t + (p[k] || 0), 0);
+  const items = [["in the world", data.day, x => `Day ${n(x)}`], ["players online", fresh() ? ps.filter(p => p.online).length : 0, n],
+    ["Pals caught", sum("caught"), n], ["bosses beaten", sum("bosses") + sum("towers"), n]];
+  const box = document.getElementById("overview"); box.innerHTML = "";
+  items.forEach(([label, v, f]) => { const d = document.createElement("div"); d.className = "stat";
+    d.innerHTML = `<span class="num"></span><span>${esc(label)}</span>`; box.append(d); countUp(d.firstChild, v, f); });
+}
+
+function drawTabs() {
+  document.getElementById("tabs").innerHTML = CATS.map(c =>
+    `<button class="tab" type="button" data-k="${c.key}" aria-pressed="${c === cat}">${svg(c.key === "level" ? "level" : c.key)}${esc(c.label)}</button>`).join("");
+}
+
+function chip(icon, v, label) { return `<div class="chip">${svg(icon)}<div><b class="num">${v}</b><small>${esc(label)}</small></div></div>`; }
+
+function drawBoard(openNames = new Set()) {
+  const ranked = [...data.players].sort((a, b) => value(cat, b) - value(cat, a) || b.exp - a.exp);
+  const top = Math.max(1, value(cat, ranked[0] || {}));
+  const pod = document.getElementById("podium");
+  pod.innerHTML = ranked.length >= 3 ? ranked.slice(0, 3).map((p, i) => `
+    <div class="step p${i + 1}" role="button" tabindex="0" data-name="${esc(p.name)}" aria-label="Rank ${i + 1}, ${esc(p.name)}, ${esc(cat.fmt(p))} ${esc(cat.unit)}">
+      ${i === 0 ? svg("crown", "crown") : ""}<span class="medal">${i + 1}</span>
+      <div class="who">${esc(p.name)}</div><span class="big num">${esc(cat.fmt(p))}</span><span class="what">${esc(cat.unit)}</span>
+    </div>`).join("") : "";
+  const list = document.getElementById("list");
+  if (!ranked.length) { list.innerHTML = `<p class="empty">Nobody has joined this world yet.</p>`; return; }
+  list.innerHTML = ranked.map((p, i) => {
+    const on = isOn(p);
+    return `<details class="row" style="--i:${i}" data-name="${esc(p.name)}" ${openNames.has(p.name) ? "open" : ""}>
+      <summary>
+        <span class="rank">${i + 1}</span>
+        <span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span></span>
+        <span class="meter" aria-hidden="true"><i style="--w:${Math.max(.02, value(cat, p) / top)};--i:${i}"></i></span>
+        <span class="score-wrap"><span class="score num">${esc(cat.fmt(p))}</span>${svg("chevron", "chev")}</span>
+      </summary>
+      <div class="detail">
+        <div class="grid">
+          ${chip("level", `Lv ${p.level}`, `${n(p.exp)} XP`)}${chip("pals", n(p.pals), "Pals owned")}${chip("caught", n(p.caught), "Pals caught")}
+          ${chip("species", n(p.species), "Paldeck species")}${chip("bosses", n(p.bosses), "Field bosses")}${chip("towers", n(p.towers), "Tower bosses")}
+          ${chip("dungeons", n(p.dungeons), "Dungeons cleared")}${chip("camps", n(p.camps), "Camps conquered")}${chip("effigies", n(p.effigies), "Effigies found")}
+          ${chip("spheres", n(p.spheres), "Spheres crafted")}${chip("crafted", n(p.crafted), "Items crafted")}${chip("tech", n(p.technologies), "Technologies")}
+          ${chip("playtime", dur(p.playtime), "Playtime tracked")}
+        </div>
+        ${p.topPals?.length ? `<h3>Strongest Pals</h3><ul class="pals">${p.topPals.map(x =>
+          `<li>${x.id ? `<img class="pic" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(x.id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : ""}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}
+        ${p.guild ? `<h3>Guild</h3><p style="margin:4px 0 0;font-weight:700">${esc(p.guild)}</p>` : ""}
+      </div>
+    </details>`; }).join("");
+}
+
+function drawGuilds() {
+  document.getElementById("guilds").innerHTML = data.guilds.length ? data.guilds.map(g =>
+    `<div class="guild"><b>${esc(g.name)}</b><p>${g.members.length} member${g.members.length === 1 ? "" : "s"}: ${g.members.map(esc).join(", ")}</p></div>`).join("")
+    : `<p class="empty">No guilds yet.</p>`;
 }
 
 function draw() {
-  const fresh = Date.now() - new Date(data.savedAt) < 45 * 60e3;
-  $("title").textContent = data.server; document.title = `${data.server} stats`;
-  $("updated").textContent = `World last saved ${ago(data.savedAt)}`;
-  const fact = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("span", "small dim", k)); return d; };
-  $("facts").replaceChildren(fact(`Day ${data.day}`, "in the world"), fact(fresh ? data.players.filter(p => p.online).length : 0, "online at last update"),
-    fact(data.players.length, "players"), fact(n(data.players.reduce((t, p) => t + (p.caught || 0), 0)), "Pals caught"));
-  $("guilds").replaceChildren(...data.guilds.map(g => el("li", "", `${g.name}: ${g.members.join(", ")}`)));
-  drawPlayers();
+  const name = data.server || "Kaaspal", online = fresh() ? data.players.filter(p => p.online).length : 0;
+  document.getElementById("title").textContent = name; document.title = `${name} leaderboard`;
+  document.getElementById("status").textContent = online ? `${online} online now` : "Nobody online";
+  document.getElementById("dot").classList.toggle("off", !online);
+  document.getElementById("updated").textContent = `Day ${n(data.day)} · world saved ${ago(data.savedAt)}`;
+  drawOverview(); drawTabs(); drawBoard(); drawGuilds();
 }
 
-async function load() {
-  try { const r = await fetch(`data/stats.json?t=${Date.now()}`); if (!r.ok) throw new Error(r.status); data = await r.json(); draw(); }
-  catch { if (!data) $("updated").textContent = "Couldn't load the stats. Try again in a few minutes."; }
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest(".tab"); if (!b) return;
+  cat = CATS.find(c => c.key === b.dataset.k);
+  history.replaceState(null, "", cat === CATS[0] ? location.pathname : `?by=${cat.key}`);
+  const open = new Set([...document.querySelectorAll(".row[open]")].map(d => d.dataset.name));
+  drawTabs(); drawBoard(open); document.querySelector(`.tab[data-k="${cat.key}"]`).focus();
+});
+const openRow = el => { const row = [...document.querySelectorAll(".row")].find(r => r.dataset.name === el.dataset.name);
+  if (row) { row.open = true; row.scrollIntoView({block:"center", behavior:"smooth"}); row.querySelector("summary").focus({preventScroll:true}); } };
+document.getElementById("podium").addEventListener("click", e => { const s = e.target.closest(".step"); if (s) openRow(s); });
+document.getElementById("podium").addEventListener("keydown", e => { const s = e.target.closest(".step");
+  if (s && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openRow(s); } });
+
+async function load(first) {
+  try {
+    const r = await fetch(`data/stats.json?t=${Date.now()}`); if (!r.ok) throw new Error(r.status);
+    const next = await r.json();
+    if (!first && data && next.savedAt === data.savedAt) return;
+    data = next; draw();
+  } catch {
+    if (!data) document.getElementById("list").innerHTML = `<p class="error">Couldn't load the stats. Check your connection and refresh in a minute.</p>`;
+  }
 }
-$("sort").addEventListener("change", drawPlayers);
-load(); setInterval(load, 5 * 60e3);
+load(true); setInterval(load, 5 * 60e3);
 </script>
 </body>
 </html>

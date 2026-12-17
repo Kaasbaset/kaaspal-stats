@@ -1,60 +1,136 @@
 {
- "savedAt": "2026-12-17T15:00:39+00:00",
- "clock": 931412700000,
- "day": 50,
+ "savedAt": "2026-12-17T15:19:09+00:00",
+ "clock": 942512740000,
+ "day": 51,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
-   "level": 46,
-   "exp": 1735589,
+   "level": 47,
+   "exp": 1796672,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:00:39+00:00",
-   "playtime": 2070,
-   "pals": 90,
+   "lastSeen": "2026-12-17T15:19:09+00:00",
+   "playtime": 3180,
+   "pals": 96,
    "topPals": [
     {
      "name": "Leaf Momonga",
-     "level": 44,
+     "id": "LeafMomonga",
+     "level": 45,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Daedream",
-     "level": 44,
+     "id": "DreamDemon",
+     "level": 45,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Weasel Dragon",
-     "level": 44,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Drill Game",
-     "level": 44,
+     "name": "Digtoise",
+     "id": "DrillGame",
+     "level": 45,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Eikthyrdeer",
-     "level": 44,
+     "id": "Deer",
+     "level": 45,
      "lucky": false,
      "alpha": false
     },
     {
+     "name": "Chillet",
+     "id": "WeaselDragon",
+     "level": 44,
+     "lucky": false,
+     "alpha": true
+    },
+    {
      "name": "Tanzee",
+     "id": "Monkey",
      "level": 40,
      "lucky": false,
      "alpha": true
     }
    ],
-   "caught": 105,
-   "species": 47,
+   "caught": 111,
+   "species": 51,
    "bosses": 6,
-   "technologies": 125
+   "towers": 1,
+   "dungeons": 7,
+   "camps": 0,
+   "effigies": 2,
+   "spheres": 705,
+   "crafted": 4164,
+   "technologies": 126
+  },
+  {
+   "name": "Faycal",
+   "level": 43,
+   "exp": 1226098,
+   "guild": "Cheesepal",
+   "online": true,
+   "lastSeen": "2026-12-17T15:19:09+00:00",
+   "playtime": 1110,
+   "pals": 57,
+   "topPals": [
+    {
+     "name": "Gorirat",
+     "id": "Gorilla",
+     "level": 43,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Wixen",
+     "id": "FoxMage",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Leezpunk Ignis",
+     "id": "LizardMan_Fire",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Blazehowl",
+     "id": "Manticore",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Volcano Dragon",
+     "id": "VolcanoDragon",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Incineram",
+     "id": "Baphomet",
+     "level": 41,
+     "lucky": false,
+     "alpha": false
+    }
+   ],
+   "caught": 62,
+   "species": 43,
+   "bosses": 1,
+   "towers": 1,
+   "dungeons": 2,
+   "camps": 0,
+   "effigies": 4,
+   "spheres": 573,
+   "crafted": 3385,
+   "technologies": 96
   },
   {
    "name": "Tiffie",
@@ -67,37 +143,43 @@
    "pals": 33,
    "topPals": [
     {
-     "name": "Hades Bird",
+     "name": "Helzephyr",
+     "id": "HadesBird",
      "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Umihebi",
+     "name": "Jormuntide",
+     "id": "Umihebi",
      "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Bird Dragon Ice",
+     "name": "Vanwyrm Cryst",
+     "id": "BirdDragon_Ice",
      "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Flame Buffalo",
+     "name": "Arsox",
+     "id": "FlameBuffalo",
      "level": 42,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "White Moth",
+     "name": "Sibelyx",
+     "id": "WhiteMoth",
      "level": 40,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Lamball",
+     "id": "Sheepball",
      "level": 38,
      "lucky": false,
      "alpha": false
@@ -106,59 +188,13 @@
    "caught": 36,
    "species": 31,
    "bosses": 4,
+   "towers": 1,
+   "dungeons": 3,
+   "camps": 1,
+   "effigies": 2,
+   "spheres": 715,
+   "crafted": 4230,
    "technologies": 68
-  },
-  {
-   "name": "Faycal",
-   "level": 43,
-   "exp": 1170995,
-   "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-17T15:00:39+00:00",
-   "playtime": 0,
-   "pals": 57,
-   "topPals": [
-    {
-     "name": "Lizard Man Fire",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Gorilla",
-     "level": 42,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Manticore",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Fox Mage",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Volcano Dragon",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Nitewing",
-     "level": 41,
-     "lucky": false,
-     "alpha": false
-    }
-   ],
-   "caught": 62,
-   "species": 43,
-   "bosses": 1,
-   "technologies": 96
   },
   {
    "name": "KoldFang",
@@ -171,37 +207,43 @@
    "pals": 43,
    "topPals": [
     {
-     "name": "Cat Vampire",
+     "name": "Felbat",
+     "id": "CatVampire",
      "level": 41,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Relaxaurus",
+     "id": "LazyDragon",
      "level": 41,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Mammorest",
+     "id": "GrassMammoth",
      "level": 41,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "King Alpaca",
+     "name": "Kingpaca",
+     "id": "KingAlpaca",
      "level": 41,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Nitewing",
+     "id": "HawkBird",
      "level": 41,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Gumoss",
+     "id": "PlantSlime",
      "level": 37,
      "lucky": false,
      "alpha": true
@@ -210,6 +252,12 @@
    "caught": 42,
    "species": 32,
    "bosses": 6,
+   "towers": 1,
+   "dungeons": 3,
+   "camps": 1,
+   "effigies": 2,
+   "spheres": 574,
+   "crafted": 3405,
    "technologies": 152
   },
   {
@@ -223,37 +271,43 @@
    "pals": 42,
    "topPals": [
     {
-     "name": "Weasel Dragon",
+     "name": "Chillet",
+     "id": "WeaselDragon",
      "level": 33,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Lamball",
+     "id": "Sheepball",
      "level": 33,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Mammorest",
+     "id": "GrassMammoth",
      "level": 33,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Daedream",
+     "id": "DreamDemon",
      "level": 33,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Cattiva",
+     "id": "PinkCat",
      "level": 33,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Relaxaurus",
+     "id": "LazyDragon",
      "level": 33,
      "lucky": false,
      "alpha": false
@@ -262,6 +316,12 @@
    "caught": 47,
    "species": 43,
    "bosses": 6,
+   "towers": 1,
+   "dungeons": 3,
+   "camps": 0,
+   "effigies": 4,
+   "spheres": 707,
+   "crafted": 4158,
    "technologies": 94
   }
  ],

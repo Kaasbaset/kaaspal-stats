@@ -123,11 +123,20 @@ def records(path):
     save = val(load_sav(path)["SaveData"])
     rec = val(save.get("RecordData", {})) or {}
     entries = lambda k: val(rec.get(k, [])) or []
-    caught = {str(val(e["key"])).lower(): int(val(e["value"])) for e in entries("PalCaptureCount")}
+    count = lambda k: {str(val(e["key"])): int(val(e["value"]) or 0) for e in entries(k)}
+    number = lambda k: int(val(rec.get(k, 0)) or 0)
+    caught = count("PalCaptureCount")
+    crafted = count("CraftItemCount")
     return {
         "caught": sum(caught.values()),
         "species": sum(1 for n in caught.values() if n),
         "bosses": sum(1 for e in entries("NormalBossDefeatFlag") if val(e["value"])),
+        "towers": sum(count("TowerBossDefeatCount").values()),
+        "dungeons": number("NormalDungeonClearCount") + number("FixedDungeonClearCount"),
+        "camps": number("CampConqueredCount"),
+        "effigies": number("RelicPossessNum"),
+        "spheres": sum(n for k, n in crafted.items() if "sphere" in k.lower()),
+        "crafted": sum(crafted.values()),
         "technologies": len((val(save.get("UnlockedRecipeTechnologyNames", {})) or {}).get("values", [])),
     }
 
@@ -152,7 +161,7 @@ def build(world_dir, ini, previous):
         elif (owner := sp.get("OwnerPlayerUId")) is not None:
             cid = str(val(sp.get("CharacterID", "Unknown")))
             pals[str(val(owner))].append({
-                "name": pal_name(cid), "level": int(num(sp, "Level", 1)),
+                "name": pal_name(cid), "id": re.sub(r"^boss_", "", cid, flags=re.I), "level": int(num(sp, "Level", 1)),
                 "lucky": bool(val(sp.get("IsRarePal", False))), "alpha": cid.upper().startswith("BOSS_")})
     names = {u: str(val(sp.get("NickName", "Unknown"))) for u, sp in people.items()}
     teams = guilds(world, names)
