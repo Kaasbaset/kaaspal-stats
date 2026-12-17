@@ -1,52 +1,54 @@
 {
- "savedAt": "2026-12-17T15:27:09+00:00",
- "clock": 947312660000,
- "day": 51,
+ "savedAt": "2026-12-17T16:12:39+00:00",
+ "clock": 974612770000,
+ "day": 53,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
-   "level": 47,
-   "exp": 1814082,
+   "level": 53,
+   "exp": 3430872,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:27:09+00:00",
-   "pals": 97,
+   "lastSeen": "2026-12-17T16:12:39+00:00",
+   "pals": 125,
+   "lucky": 0,
+   "alphas": 18,
    "topPals": [
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 45,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Daedream",
      "id": "DreamDemon",
-     "level": 45,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Digtoise",
-     "id": "DrillGame",
-     "level": 45,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Eikthyrdeer",
-     "id": "Deer",
-     "level": 45,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 44,
+     "level": 47,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Digtoise",
+     "id": "DrillGame",
+     "level": 47,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Eikthyrdeer",
+     "id": "Deer",
+     "level": 47,
+     "lucky": false,
+     "alpha": false
     },
     {
      "name": "Tanzee",
@@ -56,29 +58,50 @@
      "alpha": true
     }
    ],
-   "caught": 112,
-   "species": 52,
-   "bosses": 6,
+   "caught": 140,
+   "species": 58,
+   "bosses": 7,
    "towers": 1,
-   "dungeons": 7,
+   "dungeons": 10,
    "camps": 0,
    "effigies": 2,
-   "spheres": 705,
-   "crafted": 4166,
-   "technologies": 126
+   "spheres": 706,
+   "crafted": 4546,
+   "areas": 18,
+   "fastTravel": 16,
+   "notes": 6,
+   "npcs": 12,
+   "seen": 58,
+   "technologies": 127
   },
   {
    "name": "Faycal",
    "level": 44,
-   "exp": 1295437,
+   "exp": 1408853,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:27:09+00:00",
-   "pals": 59,
+   "lastSeen": "2026-12-17T16:12:39+00:00",
+   "pals": 63,
+   "lucky": 0,
+   "alphas": 3,
    "topPals": [
+    {
+     "name": "Volcano Dragon",
+     "id": "VolcanoDragon",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
     {
      "name": "Leezpunk Ignis",
      "id": "LizardMan_Fire",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Wixen",
+     "id": "FoxMage",
      "level": 43,
      "lucky": false,
      "alpha": false
@@ -91,44 +114,35 @@
      "alpha": true
     },
     {
-     "name": "Wixen",
-     "id": "FoxMage",
-     "level": 43,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Blazehowl",
      "id": "Manticore",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Volcano Dragon",
-     "id": "VolcanoDragon",
-     "level": 42,
+     "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 41,
+     "level": 42,
      "lucky": false,
      "alpha": false
     }
    ],
-   "caught": 64,
-   "species": 44,
+   "caught": 68,
+   "species": 46,
    "bosses": 1,
    "towers": 1,
    "dungeons": 2,
    "camps": 0,
    "effigies": 4,
-   "spheres": 573,
-   "crafted": 3387,
-   "technologies": 96
+   "spheres": 574,
+   "crafted": 3767,
+   "areas": 16,
+   "fastTravel": 11,
+   "notes": 2,
+   "npcs": 4,
+   "seen": 45,
+   "technologies": 133
   },
   {
    "name": "Tiffie",
@@ -138,6 +152,8 @@
    "online": false,
    "lastSeen": "2026-12-17T14:58:58+00:00",
    "pals": 33,
+   "lucky": 0,
+   "alphas": 4,
    "topPals": [
     {
      "name": "Helzephyr",
@@ -189,8 +205,13 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 715,
-   "crafted": 4232,
+   "spheres": 716,
+   "crafted": 4612,
+   "areas": 17,
+   "fastTravel": 11,
+   "notes": 0,
+   "npcs": 5,
+   "seen": 31,
    "technologies": 68
   },
   {
@@ -201,6 +222,8 @@
    "online": false,
    "lastSeen": "2026-12-17T02:36:44+00:00",
    "pals": 43,
+   "lucky": 1,
+   "alphas": 6,
    "topPals": [
     {
      "name": "Felbat",
@@ -252,8 +275,13 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 574,
-   "crafted": 3407,
+   "spheres": 575,
+   "crafted": 3787,
+   "areas": 11,
+   "fastTravel": 10,
+   "notes": 4,
+   "npcs": 11,
+   "seen": 31,
    "technologies": 152
   },
   {
@@ -264,6 +292,8 @@
    "online": false,
    "lastSeen": "2026-12-16T19:22:40+00:00",
    "pals": 42,
+   "lucky": 0,
+   "alphas": 3,
    "topPals": [
     {
      "name": "Chillet",
@@ -315,29 +345,77 @@
    "dungeons": 3,
    "camps": 0,
    "effigies": 4,
-   "spheres": 707,
-   "crafted": 4160,
+   "spheres": 708,
+   "crafted": 4540,
+   "areas": 11,
+   "fastTravel": 8,
+   "notes": 2,
+   "npcs": 9,
+   "seen": 43,
    "technologies": 94
   },
   {
    "name": "Bigdollo010",
-   "level": 5,
-   "exp": 780,
+   "level": 15,
+   "exp": 24565,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:27:09+00:00",
-   "pals": 0,
-   "topPals": [],
-   "caught": 0,
-   "species": 0,
+   "lastSeen": "2026-12-17T16:12:39+00:00",
+   "pals": 5,
+   "lucky": 0,
+   "alphas": 0,
+   "topPals": [
+    {
+     "name": "Lamball",
+     "id": "Sheepball",
+     "level": 14,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Lamball",
+     "id": "Sheepball",
+     "level": 14,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Lamball",
+     "id": "Sheepball",
+     "level": 14,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Cattiva",
+     "id": "PinkCat",
+     "level": 14,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Foxparks",
+     "id": "Kitsunebi",
+     "level": 11,
+     "lucky": false,
+     "alpha": false
+    }
+   ],
+   "caught": 5,
+   "species": 3,
    "bosses": 0,
    "towers": 0,
    "dungeons": 0,
    "camps": 0,
-   "effigies": 0,
-   "spheres": 0,
-   "crafted": 3,
-   "technologies": 5
+   "effigies": 1,
+   "spheres": 1,
+   "crafted": 385,
+   "areas": 3,
+   "fastTravel": 3,
+   "notes": 0,
+   "npcs": 3,
+   "seen": 3,
+   "technologies": 11
   }
  ],
  "guilds": [

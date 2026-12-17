@@ -122,6 +122,14 @@ h2{font-size:1.6rem;margin:0 0 4px}
 .tag{font-size:.75rem;font-weight:800;color:var(--accent-ink);background:rgb(255 182 39/.35);border-radius:6px;padding:0 6px}
 @media(prefers-color-scheme:dark){.tag{color:var(--accent)}}
 h3{font-size:1rem;margin:18px 0 0;color:var(--dim)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 6px;border-radius:999px;font-size:.75rem;font-weight:800;background:var(--b,#e8f3df);color:var(--bi,#1f5130);animation:pop .45s var(--spring) both;animation-delay:calc(.35s + var(--i,0)*45ms)}
+.badge svg{width:14px;height:14px}
+.badge.more{--b:transparent;--bi:var(--dim);border:1px dashed var(--line)}
+.badge.lucky{--b:#fff1c7;--bi:#6b4a00}.badge.alpha{--b:#fde1e1;--bi:#8a1f1f}.badge.explore{--b:#dcefff;--bi:#124a75}.badge.boss{--b:#efe3ff;--bi:#4b2380}.badge.top{--b:#ffe9b0;--bi:#5a3a00}
+@media(prefers-color-scheme:dark){.badge{--b:#20412c;--bi:#b9f0c9}.badge.lucky{--b:#4a3a0f;--bi:#ffe08a}.badge.alpha{--b:#4a1f22;--bi:#ffb4b4}.badge.explore{--b:#163552;--bi:#a9d6ff}.badge.boss{--b:#33204f;--bi:#d8bfff}.badge.top{--b:#4a3a0f;--bi:#ffd76a}}
+.section-label{margin:20px 0 0;font:700 .95rem Fredoka,sans-serif;color:var(--dim)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
 
 .guilds{display:flex;flex-wrap:wrap;gap:12px}
 .guild{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);min-width:240px}
@@ -165,7 +173,7 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 
   <section aria-labelledby="lb">
     <h2 id="lb">Leaderboard</h2>
-    <p class="lead">Pick a category. Open a player to see everything.</p>
+    <p class="lead">Pick a category. Open a player to see everything. Badges go to whoever leads that stat.</p>
     <div class="tabs" role="group" aria-label="Leaderboard category" id="tabs"></div>
     <div class="podium" id="podium"></div>
     <div class="list" id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
@@ -193,6 +201,12 @@ const ICONS = {
   pals:'<circle cx="7" cy="8" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="17" cy="8" r="2"/><path d="M12 11c-3 0-6 3-6 6a3 3 0 0 0 3 3c1.2 0 2-.6 3-.6s1.8.6 3 .6a3 3 0 0 0 3-3c0-3-3-6-6-6z"/>',
   tech:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
   crafted:'<path d="m14 7 3-3 3 3-3 3M17 4 4 17l3 3 13-13"/>',
+  explore:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+  travel:'<path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>',
+  notes:'<path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6"/>',
+  npcs:'<path d="M4 5h16v11H8l-4 4z"/>',
+  lucky:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
+  alpha:'<path d="M12 2c3 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-4 2-6 2-9z"/>',
   chevron:'<path d="m6 9 6 6 6-6"/>',
   crown:'<path d="M3 18 2 7l5 4 5-7 5 7 5-4-1 11z" fill="currentColor"/>'
 };
@@ -207,9 +221,28 @@ const CATS = [
   {key:"caught", label:"Pals caught", unit:"caught", fmt:p => n(p.caught)},
   {key:"species", label:"Paldeck", unit:"species", fmt:p => n(p.species)},
   {key:"bosses", label:"Bosses", unit:"beaten", fmt:p => n(p.bosses + (p.towers || 0)), val:p => p.bosses + (p.towers || 0)},
+  {key:"areas", icon:"explore", label:"Explorer", unit:"areas found", fmt:p => n(p.areas)},
   {key:"dungeons", label:"Dungeons", unit:"cleared", fmt:p => n(p.dungeons)},
   {key:"spheres", label:"Spheres made", unit:"crafted", fmt:p => n(p.spheres)},
 ];
+const BADGES = [
+  {name:"Top level", icon:"level", cls:"top", val:p => p.level},
+  {name:"Collector", icon:"species", cls:"", val:p => p.species},
+  {name:"Pal hoarder", icon:"pals", cls:"", val:p => p.pals},
+  {name:"Explorer", icon:"explore", cls:"explore", val:p => p.areas},
+  {name:"Pathfinder", icon:"travel", cls:"explore", val:p => p.fastTravel},
+  {name:"Bookworm", icon:"notes", cls:"explore", val:p => p.notes},
+  {name:"Chatterbox", icon:"npcs", cls:"explore", val:p => p.npcs},
+  {name:"Boss hunter", icon:"bosses", cls:"boss", val:p => (p.bosses || 0) + (p.towers || 0)},
+  {name:"Dungeon diver", icon:"dungeons", cls:"boss", val:p => p.dungeons},
+  {name:"Alpha tamer", icon:"alpha", cls:"alpha", val:p => p.alphas},
+  {name:"Lucky find", icon:"lucky", cls:"lucky", val:p => p.lucky, any:true},
+  {name:"Sphere factory", icon:"spheres", cls:"", val:p => p.spheres},
+];
+// A badge goes to whoever leads its stat (ties share it). "any" badges go to everyone who has at least one.
+const badgesFor = p => BADGES.filter(b => { const v = b.val(p) || 0; if (!v) return false;
+  return b.any || v >= Math.max(...data.players.map(x => b.val(x) || 0)); });
+const badge = (b, i) => `<span class="badge ${b.cls}" style="--i:${i}">${svg(b.icon)}${esc(b.name)}</span>`;
 const value = (c, p) => c.val ? c.val(p) : (p[c.key] || 0);
 let data, cat = CATS.find(c => c.key === new URLSearchParams(location.search).get("by")) || CATS[0];
 const fresh = () => Date.now() - new Date(data.savedAt) < 45 * 60e3;
@@ -234,7 +267,7 @@ function drawOverview() {
 
 function drawTabs() {
   document.getElementById("tabs").innerHTML = CATS.map(c =>
-    `<button class="tab" type="button" data-k="${c.key}" aria-pressed="${c === cat}">${svg(c.key === "level" ? "level" : c.key)}${esc(c.label)}</button>`).join("");
+    `<button class="tab" type="button" data-k="${c.key}" aria-pressed="${c === cat}">${svg(c.icon || c.key)}${esc(c.label)}</button>`).join("");
 }
 
 function chip(icon, v, label) { return `<div class="chip">${svg(icon)}<div><b class="num">${v}</b><small>${esc(label)}</small></div></div>`; }
@@ -255,17 +288,26 @@ function drawBoard(openNames = new Set()) {
     return `<details class="row" style="--i:${i}" data-name="${esc(p.name)}" ${openNames.has(p.name) ? "open" : ""}>
       <summary>
         <span class="rank">${i + 1}</span>
-        <span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span></span>
+        <span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span>${(() => { const bs = badgesFor(p);
+          return bs.length ? `<span class="badges" aria-label="Badges">${bs.slice(0, 3).map((b, j) => badge(b, i + j)).join("")}${bs.length > 3 ? `<span class="badge more" style="--i:${i + 3}">+${bs.length - 3} more</span>` : ""}</span>` : ""; })()}</span>
         <span class="meter" aria-hidden="true"><i style="--w:${Math.max(.02, value(cat, p) / top)};--i:${i}"></i></span>
         <span class="score-wrap"><span class="score num">${esc(cat.fmt(p))}</span>${svg("chevron", "chev")}</span>
       </summary>
       <div class="detail">
         <div class="grid">
           ${chip("level", `Lv ${p.level}`, `${n(p.exp)} XP`)}${chip("pals", n(p.pals), "Pals owned")}${chip("caught", n(p.caught), "Pals caught")}
-          ${chip("species", n(p.species), "Paldeck species")}${chip("bosses", n(p.bosses), "Field bosses")}${chip("towers", n(p.towers), "Tower bosses")}
+          ${chip("species", n(p.species), "Paldeck species")}${chip("alpha", n(p.alphas), "Alpha Pals owned")}${chip("lucky", n(p.lucky), "Lucky Pals owned")}${chip("bosses", n(p.bosses), "Field bosses")}${chip("towers", n(p.towers), "Tower bosses")}
           ${chip("dungeons", n(p.dungeons), "Dungeons cleared")}${chip("camps", n(p.camps), "Camps conquered")}${chip("effigies", n(p.effigies), "Effigies found")}
+        </div>
+        <p class="section-label">Exploration</p>
+        <div class="grid">
+          ${chip("explore", n(p.areas), "Areas discovered")}${chip("travel", n(p.fastTravel), "Fast travel points")}${chip("notes", n(p.notes), "Journals found")}${chip("npcs", n(p.npcs), "NPCs met")}
+        </div>
+        <p class="section-label">Crafting</p>
+        <div class="grid">
           ${chip("spheres", n(p.spheres), "Spheres crafted")}${chip("crafted", n(p.crafted), "Items crafted")}${chip("tech", n(p.technologies), "Technologies")}
         </div>
+        ${badgesFor(p).length ? `<p class="section-label">Badges</p><div class="badges">${badgesFor(p).map((b, j) => badge(b, j)).join("")}</div>` : ""}
         ${p.topPals?.length ? `<h3>Strongest Pals</h3><ul class="pals">${p.topPals.map(x =>
           `<li>${x.id ? `<img class="pic" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(x.id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : ""}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}
         ${p.guild ? `<h3>Guild</h3><p style="margin:4px 0 0;font-weight:700">${esc(p.guild)}</p>` : ""}

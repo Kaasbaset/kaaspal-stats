@@ -123,6 +123,7 @@ def records(path):
     rec = val(save.get("RecordData", {})) or {}
     entries = lambda k: val(rec.get(k, [])) or []
     count = lambda k: {str(val(e["key"])): int(val(e["value"]) or 0) for e in entries(k)}
+    flags = lambda k: sum(1 for e in entries(k) if val(e["value"]))
     number = lambda k: int(val(rec.get(k, 0)) or 0)
     caught = count("PalCaptureCount")
     crafted = count("CraftItemCount")
@@ -136,6 +137,11 @@ def records(path):
         "effigies": number("RelicPossessNum"),
         "spheres": sum(n for k, n in crafted.items() if "sphere" in k.lower()),
         "crafted": sum(crafted.values()),
+        "areas": flags("FindAreaFlagMap"),
+        "fastTravel": flags("FastTravelPointUnlockFlag"),
+        "notes": flags("NoteObtainForInstanceFlag"),
+        "npcs": len(entries("NPCTalkCountMap")),
+        "seen": flags("PaldeckUnlockFlag"),
         "technologies": len((val(save.get("UnlockedRecipeTechnologyNames", {})) or {}).get("values", [])),
     }
 
@@ -176,7 +182,7 @@ def build(world_dir, ini, previous):
             "guild": team["name"] if team else None, "online": active and recently_saved,
             "lastSeen": datetime.fromtimestamp(saved.timestamp() - max(away, 0), timezone.utc).isoformat(timespec="seconds")
             if away is not None else None,
-"pals": len(owned), "topPals": owned[:6],
+"pals": len(owned), "lucky": sum(p["lucky"] for p in owned), "alphas": sum(p["alpha"] for p in owned), "topPals": owned[:6],
             **records(world_dir / "Players" / (uid.replace("-", "").upper() + ".sav"))})
     players.sort(key=lambda p: (-p["level"], -p["exp"], p["name"].lower()))
     return {
