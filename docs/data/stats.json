@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-17T22:30:39+00:00",
- "clock": 1201412770000,
- "day": 66,
+ "savedAt": "2026-12-17T22:45:39+00:00",
+ "clock": 1210412740000,
+ "day": 67,
  "server": "Kaaspal",
  "players": [
   {
@@ -76,7 +76,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1014,
-   "crafted": 7300,
+   "crafted": 7457,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -87,10 +87,10 @@
   {
    "name": "Faycal",
    "level": 59,
-   "exp": 5948090,
+   "exp": 5977200,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:30:39+00:00",
+   "lastSeen": "2026-12-17T22:45:39+00:00",
    "pals": 78,
    "bestIv": {
     "name": "Female Soldier03",
@@ -108,9 +108,16 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 56,
+     "level": 57,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Gorirat",
+     "id": "Gorilla",
+     "level": 57,
+     "lucky": false,
+     "alpha": true
     },
     {
      "name": "Ragnahawk",
@@ -127,13 +134,6 @@
      "alpha": false
     },
     {
-     "name": "Gorirat",
-     "id": "Gorilla",
-     "level": 56,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
      "level": 52,
@@ -143,7 +143,7 @@
     {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     }
@@ -156,34 +156,34 @@
    "camps": 0,
    "effigies": 8,
    "spheres": 882,
-   "crafted": 6521,
+   "crafted": 6678,
    "areas": 26,
    "fastTravel": 23,
    "notes": 4,
    "npcs": 6,
    "seen": 57,
-   "technologies": 148
+   "technologies": 152
   },
   {
    "name": "Dracule MiGoat",
-   "level": 52,
-   "exp": 3113434,
+   "level": 54,
+   "exp": 3703843,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:30:39+00:00",
-   "pals": 71,
+   "lastSeen": "2026-12-17T22:45:39+00:00",
+   "pals": 75,
    "bestIv": {
-    "name": "Samurai Dog",
-    "id": "SamuraiDog",
-    "level": 4,
-    "hp": 88,
-    "atk": 97,
-    "def": 98,
+    "name": "Fire Cult Flame Thrower",
+    "id": "FireCult_FlameThrower",
+    "level": 41,
+    "hp": 95,
+    "atk": 100,
+    "def": 90,
     "lucky": false,
-    "alpha": false
+    "alpha": true
    },
    "lucky": 0,
-   "alphas": 12,
+   "alphas": 14,
    "topPals": [
     {
      "name": "Ronin Dark",
@@ -195,67 +195,67 @@
     {
      "name": "Vanwyrm",
      "id": "BirdDragon",
-     "level": 50,
+     "level": 53,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 50,
+     "level": 53,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Daedream",
      "id": "DreamDemon",
-     "level": 50,
+     "level": 53,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 50,
+     "level": 53,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Grizzbolt",
      "id": "ElecPanda",
-     "level": 50,
+     "level": 53,
      "lucky": false,
      "alpha": true
     }
    ],
-   "caught": 77,
-   "species": 71,
-   "bosses": 14,
+   "caught": 81,
+   "species": 74,
+   "bosses": 15,
    "towers": 1,
    "dungeons": 5,
-   "camps": 0,
-   "effigies": 6,
+   "camps": 1,
+   "effigies": 7,
    "spheres": 1016,
-   "crafted": 7295,
+   "crafted": 7452,
    "areas": 26,
    "fastTravel": 19,
    "notes": 3,
    "npcs": 10,
-   "seen": 66,
-   "technologies": 108
+   "seen": 69,
+   "technologies": 109
   },
   {
    "name": "Tiffie",
-   "level": 47,
-   "exp": 1866202,
+   "level": 49,
+   "exp": 2195139,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T22:30:39+00:00",
-   "pals": 39,
+   "lastSeen": "2026-12-17T22:45:39+00:00",
+   "pals": 41,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
-    "level": 45,
+    "level": 47,
     "hp": 82,
     "atk": 88,
     "def": 94,
@@ -268,37 +268,37 @@
     {
      "name": "Arsox",
      "id": "FlameBuffalo",
-     "level": 46,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Helzephyr",
      "id": "HadesBird",
-     "level": 46,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Jormuntide",
-     "id": "Umihebi",
-     "level": 46,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Vanwyrm Cryst",
-     "id": "BirdDragon_Ice",
-     "level": 46,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 45,
+     "level": 47,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Jormuntide",
+     "id": "Umihebi",
+     "level": 47,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Vanwyrm Cryst",
+     "id": "BirdDragon_Ice",
+     "level": 47,
+     "lucky": false,
+     "alpha": false
     },
     {
      "name": "Grass Rabbit Man",
@@ -308,20 +308,20 @@
      "alpha": true
     }
    ],
-   "caught": 40,
-   "species": 34,
+   "caught": 42,
+   "species": 35,
    "bosses": 5,
    "towers": 1,
    "dungeons": 5,
    "camps": 1,
    "effigies": 2,
    "spheres": 1024,
-   "crafted": 7366,
-   "areas": 20,
-   "fastTravel": 13,
+   "crafted": 7523,
+   "areas": 21,
+   "fastTravel": 14,
    "notes": 0,
    "npcs": 5,
-   "seen": 34,
+   "seen": 35,
    "technologies": 68
   },
   {
@@ -396,7 +396,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 883,
-   "crafted": 6541,
+   "crafted": 6698,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -476,7 +476,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 300,
-   "crafted": 2976,
+   "crafted": 3133,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -486,6 +486,48 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 54"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 3 new species to the Paldeck (74 total)"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "camps",
+   "text": "conquered an enemy camp"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 49"
+  },
+  {
+   "t": "2026-12-17T22:45:39+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (35 total)"
+  },
   {
    "t": "2026-12-17T22:30:39+00:00",
    "who": "Faycal",
@@ -803,48 +845,6 @@
    "who": "Dracule MiGoat",
    "kind": "level",
    "text": "reached level 47"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (63 total)"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Tiffie",
-   "kind": "level",
-   "text": "reached level 44"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 34"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (15 total)"
-  },
-  {
-   "t": "2026-12-17T20:31:09+00:00",
-   "who": "Bigdollo010",
-   "kind": "camps",
-   "text": "conquered an enemy camp"
   }
  ],
  "records": {
@@ -935,9 +935,9 @@
     "id": "iv",
     "label": "Best IV Pal",
     "who": "Dracule MiGoat",
-    "value": 283,
-    "shown": "Samurai Dog 283/300",
-    "t": "2026-12-17T22:22:09+00:00"
+    "value": 285,
+    "shown": "Fire Cult Flame Thrower 285/300",
+    "t": "2026-12-17T22:45:39+00:00"
    },
    {
     "id": "pals",
