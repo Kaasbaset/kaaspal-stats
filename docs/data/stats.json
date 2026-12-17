@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-17T15:19:09+00:00",
- "clock": 942512740000,
+ "savedAt": "2026-12-17T15:19:39+00:00",
+ "clock": 942812710000,
  "day": 51,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 47,
-   "exp": 1796672,
+   "exp": 1805062,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:19:09+00:00",
-   "playtime": 3180,
+   "lastSeen": "2026-12-17T15:19:39+00:00",
+   "playtime": 3210,
    "pals": 96,
    "topPals": [
     {
@@ -71,11 +71,11 @@
   {
    "name": "Faycal",
    "level": 43,
-   "exp": 1226098,
+   "exp": 1226118,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:19:09+00:00",
-   "playtime": 1110,
+   "lastSeen": "2026-12-17T15:19:39+00:00",
+   "playtime": 1140,
    "pals": 57,
    "topPals": [
     {
