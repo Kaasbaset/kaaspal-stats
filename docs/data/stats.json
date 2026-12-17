@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-17T15:22:39+00:00",
- "clock": 944612650000,
+ "savedAt": "2026-12-17T15:27:09+00:00",
+ "clock": 947312660000,
  "day": 51,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 47,
-   "exp": 1805062,
+   "exp": 1814082,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:39+00:00",
-   "pals": 96,
+   "lastSeen": "2026-12-17T15:27:09+00:00",
+   "pals": 97,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -56,25 +56,25 @@
      "alpha": true
     }
    ],
-   "caught": 111,
-   "species": 51,
+   "caught": 112,
+   "species": 52,
    "bosses": 6,
    "towers": 1,
    "dungeons": 7,
    "camps": 0,
    "effigies": 2,
    "spheres": 705,
-   "crafted": 4164,
+   "crafted": 4166,
    "technologies": 126
   },
   {
    "name": "Faycal",
-   "level": 43,
-   "exp": 1266157,
+   "level": 44,
+   "exp": 1295437,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:39+00:00",
-   "pals": 57,
+   "lastSeen": "2026-12-17T15:27:09+00:00",
+   "pals": 59,
    "topPals": [
     {
      "name": "Leezpunk Ignis",
@@ -119,15 +119,15 @@
      "alpha": false
     }
    ],
-   "caught": 62,
-   "species": 43,
+   "caught": 64,
+   "species": 44,
    "bosses": 1,
    "towers": 1,
    "dungeons": 2,
    "camps": 0,
    "effigies": 4,
    "spheres": 573,
-   "crafted": 3385,
+   "crafted": 3387,
    "technologies": 96
   },
   {
@@ -190,7 +190,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 715,
-   "crafted": 4230,
+   "crafted": 4232,
    "technologies": 68
   },
   {
@@ -253,7 +253,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 574,
-   "crafted": 3405,
+   "crafted": 3407,
    "technologies": 152
   },
   {
@@ -316,16 +316,16 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 707,
-   "crafted": 4158,
+   "crafted": 4160,
    "technologies": 94
   },
   {
    "name": "Bigdollo010",
-   "level": 1,
-   "exp": 30,
+   "level": 5,
+   "exp": 780,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T15:22:39+00:00",
+   "lastSeen": "2026-12-17T15:27:09+00:00",
    "pals": 0,
    "topPals": [],
    "caught": 0,
@@ -336,7 +336,7 @@
    "camps": 0,
    "effigies": 0,
    "spheres": 0,
-   "crafted": 0,
+   "crafted": 3,
    "technologies": 5
   }
  ],
