@@ -190,10 +190,10 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .statusbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-weight:800;font-size:.9rem}
-.chip .d{width:9px;height:9px;border-radius:50%;background:var(--c,var(--on))}
-.chip.warn{--c:#e0a100}.chip.bad{--c:#d6453d}
-.chip small{color:var(--dim);font-weight:700}
+.sb{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-weight:800;font-size:.9rem}
+.sb .d{width:9px;height:9px;border-radius:50%;background:var(--c,var(--on))}
+.sb.warn{--c:#e0a100}.sb.bad{--c:#d6453d}
+.sb small{color:var(--dim);font-weight:700}
 .chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 16px 10px;position:relative}
 .chart svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
 .chart .grid line{stroke:var(--line);stroke-width:1}
@@ -236,6 +236,12 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 .mon.miss span{color:var(--dim)}
 .mon.got{border-color:var(--grass)}
 @media(max-width:560px){.racer{grid-template-columns:22px 1fr auto}.racer .bar{grid-column:1/-1}}
+
+.tab.dex-link{text-decoration:none;border-style:dashed;border-color:var(--accent)}
+.dex-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;padding:0 16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:800;cursor:pointer;transition:transform .2s var(--ease)}
+.dex-btn:hover{transform:translateY(-1px)}.dex-btn svg{width:18px;height:18px}
+.deck.flash{animation:flash 1.2s var(--ease)}
+@keyframes flash{0%{box-shadow:0 0 0 0 var(--accent)}30%{box-shadow:0 0 0 6px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
 </style>
 </head>
 <body>
@@ -386,7 +392,8 @@ function drawOverview() {
 
 function drawTabs() {
   document.getElementById("tabs").innerHTML = CATS.map(c =>
-    `<button class="tab" type="button" data-k="${c.key}" aria-pressed="${c === cat}">${svg(c.icon || c.key)}${esc(c.label)}</button>`).join("");
+    `<button class="tab" type="button" data-k="${c.key}" aria-pressed="${c === cat}">${svg(c.icon || c.key)}${esc(c.label)}</button>`).join("")
+    + `<a class="tab dex-link" href="#dh" data-dex="">${svg("species")}Paldex<span aria-hidden="true">↓</span></a>`;
 }
 
 function chip(icon, v, label) { return `<div class="chip">${svg(icon)}<div><b class="num">${v}</b><small>${esc(label)}</small></div></div>`; }
@@ -418,6 +425,7 @@ function drawBoard(openNames = new Set()) {
           ${chip("species", n(p.species), "Paldeck species")}${chip("alpha", n(p.alphas), "Alpha Pals owned")}${chip("lucky", n(p.lucky), "Lucky Pals owned")}${chip("bosses", n(p.bosses), "Field bosses")}${chip("towers", n(p.towers), "Tower bosses")}
           ${chip("dungeons", n(p.dungeons), "Dungeons cleared")}${chip("camps", n(p.camps), "Camps conquered")}${chip("effigies", n(p.effigies), "Effigies found")}
         </div>
+        <button type="button" class="dex-btn" data-dex="${esc(p.name)}">${svg("species")}Open ${esc(p.name)}'s Paldex · ${(p.deck || []).length} / ${DECK ? DECK.length : 288}</button>
         <p class="section-label">Exploration</p>
         <div class="grid">
           ${chip("explore", n(p.areas), "Areas discovered")}${chip("travel", n(p.fastTravel), "Fast travel points")}${chip("notes", n(p.notes), "Journals found")}${chip("npcs", n(p.npcs), "NPCs met")}
@@ -505,10 +513,10 @@ function drawStatus() {
   const next = 15 - (new Date().getMinutes() % 15);
   const cls = age < 25 ? "" : age < 60 ? "warn" : "bad";
   document.getElementById("statusbar").innerHTML =
-    `<span class="chip${on.length ? "" : " bad"}"><span class="d"></span>${on.length ? `${on.length} online <small>${on.map(p => esc(p.name)).join(", ")}</small>` : "Nobody online"}</span>
-     <span class="chip"><span class="d" style="--c:var(--accent)"></span>Day ${n(data.day)}</span>
-     <span class="chip ${cls}"><span class="d"></span>Updated ${age < 1 ? "just now" : `${age} min ago`}${cls ? " <small>(data may be behind)</small>" : ""}</span>
-     <span class="chip"><small>Next update in about ${next} min</small></span>`;
+    `<span class="sb${on.length ? "" : " bad"}"><span class="d"></span>${on.length ? `${on.length} online <small>${on.map(p => esc(p.name)).join(", ")}</small>` : "Nobody online"}</span>
+     <span class="sb"><span class="d" style="--c:var(--accent)"></span>Day ${n(data.day)}</span>
+     <span class="sb ${cls}"><span class="d"></span>Updated ${age < 1 ? "just now" : `${age} min ago`}${cls ? " <small>(data may be behind)</small>" : ""}</span>
+     <span class="sb"><small>Next update in about ${next} min</small></span>`;
 }
 function drawChart() {
   const box = document.getElementById("chart");
@@ -610,6 +618,15 @@ document.getElementById("deckbar").addEventListener("click", e => {
   const k = b.dataset.k;
   if (k.startsWith("show:")) deckShow = k.slice(5); else deckWho = k;
   drawDeck(); document.querySelector(`#deckbar button[data-k="${CSS.escape(k)}"]`)?.focus();
+});
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-dex]"); if (!t) return;
+  e.preventDefault();
+  if (t.dataset.dex) { deckWho = t.dataset.dex; deckShow = "all"; drawDeck(); }
+  const sec = document.getElementById("dh");
+  sec.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  sec.setAttribute("tabindex", "-1"); sec.focus({ preventScroll: true });
+  const deck = document.getElementById("deck"); deck.classList.remove("flash"); void deck.offsetWidth; deck.classList.add("flash");
 });
 async function loadDeck() {
   try { const r = await fetch("data/paldeck.json"); if (r.ok) { DECK = await r.json(); drawDeck(); } } catch {}
