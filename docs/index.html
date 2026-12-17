@@ -124,7 +124,18 @@ h2{font-size:1.6rem;margin:0 0 4px}
 h3{font-size:1rem;margin:18px 0 0;color:var(--dim)}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .badge{display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 6px;border-radius:999px;font-size:.75rem;font-weight:800;background:var(--b,#e8f3df);color:var(--bi,#1f5130);animation:pop .45s var(--spring) both;animation-delay:calc(.35s + var(--i,0)*45ms)}
+.badge{border:0;font-family:inherit;cursor:pointer;min-height:26px;transition:transform .15s var(--ease),box-shadow .15s}
+.badge:hover{transform:translateY(-1px);box-shadow:0 2px 8px rgb(0 0 0/.12)}
+.badge:active{transform:scale(.95)}
 .badge svg{width:14px;height:14px}
+.pop{position:absolute;z-index:50;width:min(280px,calc(100vw - 24px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px rgb(0 0 0/.22);padding:14px 16px;animation:popin .22s var(--spring)}
+.pop[hidden]{display:none}
+.pop .ph{display:flex;align-items:center;gap:10px;font:700 1.05rem Fredoka,sans-serif}
+.pop .ph .ic{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--b,#e8f3df);color:var(--bi,#1f5130)}
+.pop .ph svg{width:20px;height:20px}
+.pop p{margin:8px 0 0;color:var(--dim)}
+.pop .val{margin-top:10px;font-weight:800;color:var(--ink)}
+@keyframes popin{from{opacity:0;transform:translateY(6px) scale(.96)}}
 .badge.more{--b:transparent;--bi:var(--dim);border:1px dashed var(--line)}
 .badge.lucky{--b:#fff1c7;--bi:#6b4a00}.badge.alpha{--b:#fde1e1;--bi:#8a1f1f}.badge.explore{--b:#dcefff;--bi:#124a75}.badge.boss{--b:#efe3ff;--bi:#4b2380}.badge.top{--b:#ffe9b0;--bi:#5a3a00}
 @media(prefers-color-scheme:dark){.badge{--b:#20412c;--bi:#b9f0c9}.badge.lucky{--b:#4a3a0f;--bi:#ffe08a}.badge.alpha{--b:#4a1f22;--bi:#ffb4b4}.badge.explore{--b:#163552;--bi:#a9d6ff}.badge.boss{--b:#33204f;--bi:#d8bfff}.badge.top{--b:#4a3a0f;--bi:#ffd76a}}
@@ -184,6 +195,7 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
     <div class="guilds" id="guilds"></div>
   </section>
 
+  <div class="pop" id="pop" role="dialog" aria-modal="false" aria-labelledby="pop-title" hidden></div>
   <footer>Unofficial fan page for a private server, not affiliated with the game's makers. Stats come from the world save every few minutes. Pal pictures load from paldb.cc.</footer>
 </main>
 
@@ -226,23 +238,23 @@ const CATS = [
   {key:"spheres", label:"Spheres made", unit:"crafted", fmt:p => n(p.spheres)},
 ];
 const BADGES = [
-  {name:"Top level", icon:"level", cls:"top", val:p => p.level},
-  {name:"Collector", icon:"species", cls:"", val:p => p.species},
-  {name:"Pal hoarder", icon:"pals", cls:"", val:p => p.pals},
-  {name:"Explorer", icon:"explore", cls:"explore", val:p => p.areas},
-  {name:"Pathfinder", icon:"travel", cls:"explore", val:p => p.fastTravel},
-  {name:"Bookworm", icon:"notes", cls:"explore", val:p => p.notes},
-  {name:"Chatterbox", icon:"npcs", cls:"explore", val:p => p.npcs},
-  {name:"Boss hunter", icon:"bosses", cls:"boss", val:p => (p.bosses || 0) + (p.towers || 0)},
-  {name:"Dungeon diver", icon:"dungeons", cls:"boss", val:p => p.dungeons},
-  {name:"Alpha tamer", icon:"alpha", cls:"alpha", val:p => p.alphas},
-  {name:"Lucky find", icon:"lucky", cls:"lucky", val:p => p.lucky, any:true},
-  {name:"Sphere factory", icon:"spheres", cls:"", val:p => p.spheres},
+  {name:"Top level", desc:"Highest level on the server", unit:"level", icon:"level", cls:"top", val:p => p.level},
+  {name:"Collector", desc:"Most different species caught", unit:"species", icon:"species", cls:"", val:p => p.species},
+  {name:"Pal hoarder", desc:"Owns the most Pals", unit:"Pals", icon:"pals", cls:"", val:p => p.pals},
+  {name:"Explorer", desc:"Discovered the most areas", unit:"areas", icon:"explore", cls:"explore", val:p => p.areas},
+  {name:"Pathfinder", desc:"Unlocked the most fast travel points", unit:"points", icon:"travel", cls:"explore", val:p => p.fastTravel},
+  {name:"Bookworm", desc:"Found the most journals", unit:"journals", icon:"notes", cls:"explore", val:p => p.notes},
+  {name:"Chatterbox", desc:"Talked to the most NPCs", unit:"NPCs", icon:"npcs", cls:"explore", val:p => p.npcs},
+  {name:"Boss hunter", desc:"Beat the most field and tower bosses", unit:"bosses", icon:"bosses", cls:"boss", val:p => (p.bosses || 0) + (p.towers || 0)},
+  {name:"Dungeon diver", desc:"Cleared the most dungeons", unit:"dungeons", icon:"dungeons", cls:"boss", val:p => p.dungeons},
+  {name:"Alpha tamer", desc:"Owns the most Alpha Pals", unit:"Alphas", icon:"alpha", cls:"alpha", val:p => p.alphas},
+  {name:"Lucky find", desc:"Owns at least one Lucky Pal", unit:"Lucky Pals", icon:"lucky", cls:"lucky", val:p => p.lucky, any:true},
+  {name:"Sphere factory", desc:"Crafted the most Pal Spheres", unit:"spheres", icon:"spheres", cls:"", val:p => p.spheres},
 ];
 // A badge goes to whoever leads its stat (ties share it). "any" badges go to everyone who has at least one.
 const badgesFor = p => BADGES.filter(b => { const v = b.val(p) || 0; if (!v) return false;
   return b.any || v >= Math.max(...data.players.map(x => b.val(x) || 0)); });
-const badge = (b, i) => `<span class="badge ${b.cls}" style="--i:${i}">${svg(b.icon)}${esc(b.name)}</span>`;
+const badge = (b, i, p) => `<button type="button" class="badge ${b.cls}" style="--i:${i}" data-badge="${esc(b.name)}" data-player="${esc(p.name)}" aria-haspopup="dialog">${svg(b.icon)}${esc(b.name)}</button>`;
 const value = (c, p) => c.val ? c.val(p) : (p[c.key] || 0);
 let data, cat = CATS.find(c => c.key === new URLSearchParams(location.search).get("by")) || CATS[0];
 const fresh = () => Date.now() - new Date(data.savedAt) < 45 * 60e3;
@@ -289,7 +301,7 @@ function drawBoard(openNames = new Set()) {
       <summary>
         <span class="rank">${i + 1}</span>
         <span><span class="name">${esc(p.name)}</span><br><span class="seen ${on ? "is-on" : ""}">${on ? '<span class="dot"></span>Online now' : p.lastSeen ? `Last seen ${ago(p.lastSeen)}` : "Not seen yet"}</span>${(() => { const bs = badgesFor(p);
-          return bs.length ? `<span class="badges" aria-label="Badges">${bs.slice(0, 3).map((b, j) => badge(b, i + j)).join("")}${bs.length > 3 ? `<span class="badge more" style="--i:${i + 3}">+${bs.length - 3} more</span>` : ""}</span>` : ""; })()}</span>
+          return bs.length ? `<span class="badges" aria-label="Badges">${bs.slice(0, 3).map((b, j) => badge(b, i + j, p)).join("")}${bs.length > 3 ? `<span class="badge more" style="--i:${i + 3}">+${bs.length - 3} more</span>` : ""}</span>` : ""; })()}</span>
         <span class="meter" aria-hidden="true"><i style="--w:${Math.max(.02, value(cat, p) / top)};--i:${i}"></i></span>
         <span class="score-wrap"><span class="score num">${esc(cat.fmt(p))}</span>${svg("chevron", "chev")}</span>
       </summary>
@@ -307,7 +319,7 @@ function drawBoard(openNames = new Set()) {
         <div class="grid">
           ${chip("spheres", n(p.spheres), "Spheres crafted")}${chip("crafted", n(p.crafted), "Items crafted")}${chip("tech", n(p.technologies), "Technologies")}
         </div>
-        ${badgesFor(p).length ? `<p class="section-label">Badges</p><div class="badges">${badgesFor(p).map((b, j) => badge(b, j)).join("")}</div>` : ""}
+        ${badgesFor(p).length ? `<p class="section-label">Badges</p><div class="badges">${badgesFor(p).map((b, j) => badge(b, j, p)).join("")}</div>` : ""}
         ${p.topPals?.length ? `<h3>Strongest Pals</h3><ul class="pals">${p.topPals.map(x =>
           `<li>${x.id ? `<img class="pic" src="https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_${encodeURIComponent(x.id)}_icon_normal.webp" alt="" width="40" height="40" loading="lazy" onerror="this.remove()">` : ""}${esc(x.name)} <span class="lv">Lv ${x.level}</span>${x.lucky ? ' <span class="tag">Lucky</span>' : ""}${x.alpha ? ' <span class="tag">Alpha</span>' : ""}</li>`).join("")}</ul>` : ""}
         ${p.guild ? `<h3>Guild</h3><p style="margin:4px 0 0;font-weight:700">${esc(p.guild)}</p>` : ""}
@@ -342,6 +354,28 @@ const openRow = el => { const row = [...document.querySelectorAll(".row")].find(
 document.getElementById("podium").addEventListener("click", e => { const s = e.target.closest(".step"); if (s) openRow(s); });
 document.getElementById("podium").addEventListener("keydown", e => { const s = e.target.closest(".step");
   if (s && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openRow(s); } });
+
+// Badge descriptions: click or Enter opens a small card, Escape or clicking elsewhere closes it.
+const pop = document.getElementById("pop"); let popFrom = null;
+function closePop(focusBack) { if (pop.hidden) return; pop.hidden = true; if (focusBack && popFrom) popFrom.focus(); popFrom = null; }
+document.addEventListener("click", e => {
+  const btn = e.target.closest(".badge[data-badge]");
+  if (!btn) { if (!e.target.closest("#pop")) closePop(false); return; }
+  e.preventDefault(); e.stopPropagation();
+  if (popFrom === btn) { closePop(true); return; }
+  const b = BADGES.find(x => x.name === btn.dataset.badge), p = data.players.find(x => x.name === btn.dataset.player);
+  const v = b.val(p) || 0, holders = data.players.filter(x => badgesFor(x).includes(b)).length;
+  pop.className = `pop badge-${b.cls}`; pop.style.setProperty("--b", getComputedStyle(btn).getPropertyValue("--b")); pop.style.setProperty("--bi", getComputedStyle(btn).getPropertyValue("--bi"));
+  pop.innerHTML = `<div class="ph"><span class="ic">${svg(b.icon)}</span><span id="pop-title">${esc(b.name)}</span></div>
+    <p>${esc(b.desc)}.</p><div class="val">${esc(p.name)}: ${b.unit === "level" ? `level ${v}` : `${n(v)} ${esc(v === 1 && b.unit !== "species" ? b.unit.replace(/s$/, "") : b.unit)}`}${!b.any && holders > 1 ? ` <span style="color:var(--dim);font-weight:700">(shared with ${holders - 1} other${holders > 2 ? "s" : ""})</span>` : ""}</div>`;
+  pop.hidden = false; popFrom = btn;
+  const r = btn.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+  const left = Math.min(Math.max(12, r.left + scrollX + r.width / 2 - w / 2), scrollX + document.documentElement.clientWidth - w - 12);
+  const below = r.bottom + h + 12 < innerHeight;
+  pop.style.left = `${left}px`; pop.style.top = `${(below ? r.bottom + 8 : r.top - h - 8) + scrollY}px`;
+}, true);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closePop(true); });
+addEventListener("resize", () => closePop(false));
 
 async function load(first) {
   try {
