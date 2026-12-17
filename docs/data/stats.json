@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-17T16:57:39+00:00",
- "clock": 1001612750000,
+ "savedAt": "2026-12-17T17:01:39+00:00",
+ "clock": 1004012690000,
  "day": 54,
  "server": "Kaaspal",
  "players": [
@@ -76,7 +76,7 @@
    "camps": 0,
    "effigies": 2,
    "spheres": 706,
-   "crafted": 4692,
+   "crafted": 4735,
    "areas": 21,
    "fastTravel": 17,
    "notes": 6,
@@ -87,20 +87,20 @@
   {
    "name": "Faycal",
    "level": 46,
-   "exp": 1618895,
+   "exp": 1624354,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T16:57:39+00:00",
-   "pals": 64,
+   "lastSeen": "2026-12-17T17:01:39+00:00",
+   "pals": 63,
    "bestIv": {
-    "name": "Ragnahawk",
-    "id": "RedArmorBird",
-    "level": 34,
-    "hp": 94,
-    "atk": 95,
-    "def": 86,
+    "name": "Gorirat",
+    "id": "Gorilla",
+    "level": 44,
+    "hp": 95,
+    "atk": 85,
+    "def": 85,
     "lucky": false,
-    "alpha": false
+    "alpha": true
    },
    "lucky": 0,
    "alphas": 4,
@@ -120,18 +120,18 @@
      "alpha": false
     },
     {
+     "name": "Blazehowl",
+     "id": "Manticore",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Gorirat",
      "id": "Gorilla",
      "level": 44,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Blazehowl",
-     "id": "Manticore",
-     "level": 43,
-     "lucky": false,
-     "alpha": false
     },
     {
      "name": "Volcano Dragon",
@@ -156,7 +156,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 574,
-   "crafted": 3913,
+   "crafted": 3956,
    "areas": 18,
    "fastTravel": 13,
    "notes": 2,
@@ -167,11 +167,11 @@
   {
    "name": "Tiffie",
    "level": 43,
-   "exp": 1240197,
+   "exp": 1245656,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T16:57:39+00:00",
-   "pals": 34,
+   "lastSeen": "2026-12-17T17:01:39+00:00",
+   "pals": 35,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -214,18 +214,18 @@
      "alpha": false
     },
     {
+     "name": "Wixen",
+     "id": "FoxMage",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Arsox",
      "id": "FlameBuffalo",
      "level": 42,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Sibelyx",
-     "id": "WhiteMoth",
-     "level": 40,
-     "lucky": false,
-     "alpha": true
     }
    ],
    "caught": 36,
@@ -236,12 +236,12 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 716,
-   "crafted": 4758,
+   "crafted": 4801,
    "areas": 17,
    "fastTravel": 11,
    "notes": 0,
    "npcs": 5,
-   "seen": 31,
+   "seen": 32,
    "technologies": 68
   },
   {
@@ -316,7 +316,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 575,
-   "crafted": 3933,
+   "crafted": 3976,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -396,7 +396,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 708,
-   "crafted": 4686,
+   "crafted": 4729,
    "areas": 11,
    "fastTravel": 8,
    "notes": 2,
@@ -476,7 +476,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1,
-   "crafted": 531,
+   "crafted": 574,
    "areas": 4,
    "fastTravel": 4,
    "notes": 0,
