@@ -48,9 +48,9 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
-        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'push'
         with:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v4
-        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'push'
