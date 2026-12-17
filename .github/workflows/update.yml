@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -54,3 +54,10 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
         if: steps.save.outputs.changed == 'true' || github.event_name == 'push'
+        continue-on-error: true
+      # GitHub sometimes can't find the artifact straight after upload; wait and try once more.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: deploy-retry
+        uses: actions/deploy-pages@v4
+        if: steps.deploy.outcome == 'failure'
