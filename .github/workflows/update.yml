@@ -40,7 +40,7 @@ jobs:
       - name: Save the new stats
         id: save
         run: |
-          git add docs/data/stats.json
+          git add docs/data/stats.json docs/data/history.json
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

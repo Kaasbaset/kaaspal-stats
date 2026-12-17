@@ -188,6 +188,30 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 @keyframes open{from{opacity:0;transform:translateY(-6px)}}
 @keyframes shimmer{to{background-position:-300% 0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.statusbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-weight:800;font-size:.9rem}
+.chip .d{width:9px;height:9px;border-radius:50%;background:var(--c,var(--on))}
+.chip.warn{--c:#e0a100}.chip.bad{--c:#d6453d}
+.chip small{color:var(--dim);font-weight:700}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 16px 10px;position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.chart .grid line{stroke:var(--line);stroke-width:1}
+.chart .axis text{fill:var(--dim);font:700 11px Nunito,sans-serif}
+.chart .ln{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.chart .lbl{font:700 11px Fredoka,sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.legend button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;font-size:.85rem;cursor:pointer;transition:opacity .2s}
+.legend button[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.legend i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:10px;padding:8px 10px;font-size:.8rem;font-weight:700;white-space:nowrap;transform:translate(-50%,-110%);z-index:5}
+.records{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.rec{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;animation:enter .5s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+.rec .k{color:var(--dim);font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.rec b{display:block;font:600 1.15rem Fredoka,sans-serif;margin:4px 0 2px}
+.rec small{color:var(--dim);font-weight:700}
+.rec.first{border-left:4px solid var(--accent)}.rec.best{border-left:4px solid var(--grass)}
+.sec{margin-top:40px}
 </style>
 </head>
 <body>
@@ -209,6 +233,7 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 
 <main class="wrap" id="board">
   <div class="overview" id="overview" aria-label="World overview"></div>
+  <div class="statusbar" id="statusbar" aria-live="polite"></div>
 
   <div class="layout">
   <section aria-labelledby="lb">
@@ -220,6 +245,18 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
   </section>
   <aside class="feed" aria-labelledby="fh"><h2 id="fh">Recent activity</h2><ol id="feed"></ol></aside>
   </div>
+
+  <section class="sec" aria-labelledby="ph">
+    <h2 id="ph">Level progress</h2>
+    <p class="lead">Each player's level over time. Tap a name to hide or show them.</p>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="rh">
+    <h2 id="rh">Records wall</h2>
+    <p class="lead">Server firsts stay forever. Best-ever records move when someone beats them.</p>
+    <div class="records" id="records"></div>
+  </section>
 
   <section aria-labelledby="gh">
     <h2 id="gh">Guilds</h2>
@@ -388,7 +425,7 @@ function draw() {
   document.getElementById("status").textContent = online ? `${online} online now` : "Nobody online";
   document.getElementById("dot").classList.toggle("off", !online);
   document.getElementById("updated").textContent = `Day ${n(data.day)} · world saved ${ago(data.savedAt)}`;
-  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds();
+  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds(); drawStatus(); drawRecords(); drawChart();
 }
 
 document.getElementById("tabs").addEventListener("click", e => {
@@ -426,6 +463,85 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closePop(true); });
 addEventListener("resize", () => closePop(false));
 
+// ---- status bar, progress chart, records wall ----
+const COLORS = ["#2f8f4e","#e07a00","#3b6fd8","#c2410c","#9333ea","#0e9488","#d6336c","#7c8a00"];
+let HIST = null; const hidden = new Set();
+const mins = t => Math.round((Date.now() - new Date(t)) / 60e3);
+function drawStatus() {
+  if (!data) return;
+  const age = mins(data.savedAt), on = fresh() ? data.players.filter(p => p.online) : [];
+  const next = 15 - (new Date().getMinutes() % 15);
+  const cls = age < 25 ? "" : age < 60 ? "warn" : "bad";
+  document.getElementById("statusbar").innerHTML =
+    `<span class="chip${on.length ? "" : " bad"}"><span class="d"></span>${on.length ? `${on.length} online <small>${on.map(p => esc(p.name)).join(", ")}</small>` : "Nobody online"}</span>
+     <span class="chip"><span class="d" style="--c:var(--accent)"></span>Day ${n(data.day)}</span>
+     <span class="chip ${cls}"><span class="d"></span>Updated ${age < 1 ? "just now" : `${age} min ago`}${cls ? " <small>(data may be behind)</small>" : ""}</span>
+     <span class="chip"><small>Next update in about ${next} min</small></span>`;
+}
+function drawChart() {
+  const box = document.getElementById("chart");
+  const pts = HIST?.points || [];
+  if (pts.length < 2) { box.innerHTML = `<p class="empty" style="margin:0;border:0">The graph fills in as the server keeps saving. Check back in an hour.</p>`; return; }
+  const names = [...new Set(pts.flatMap(p => Object.keys(p.p)))];
+  const color = Object.fromEntries((data?.players || []).map((p, i) => [p.name, COLORS[i % COLORS.length]]));
+  names.forEach((nm, i) => color[nm] ??= COLORS[(i + 3) % COLORS.length]);
+  const W = 900, H = 320, L = 34, R = 100, T = 12, B = 28;
+  const t0 = +new Date(pts[0].t), t1 = +new Date(pts.at(-1).t);
+  const maxLv = Math.max(10, ...pts.flatMap(p => Object.values(p.p).map(v => v[0])));
+  const top = Math.ceil(maxLv / 10) * 10;
+  const x = t => L + (W - L - R) * ((+new Date(t) - t0) / Math.max(1, t1 - t0));
+  const y = lv => T + (H - T - B) * (1 - lv / top);
+  let g = '<g class="grid axis">';
+  for (let v = 0; v <= top; v += 10) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  const span = t1 - t0, fmt = span > 2 * 864e5 ? { day:"numeric", month:"short" } : { hour:"2-digit", minute:"2-digit" };
+  for (let i = 0; i <= 4; i++) { const t = t0 + span * i / 4; g += `<text x="${x(t)}" y="${H - 8}" text-anchor="middle">${new Date(t).toLocaleString("en-GB", fmt)}</text>`; }
+  g += "</g>";
+  // end labels: nudge apart so names don't overlap
+  const ends = [];
+  let lines = "";
+  for (const nm of names) {
+    if (hidden.has(nm)) continue;
+    const ps = pts.filter(p => p.p[nm]);
+    if (!ps.length) continue;
+    const d = ps.map((p, i) => `${i ? "L" : "M"}${x(p.t).toFixed(1)},${y(p.p[nm][0]).toFixed(1)}`).join("");
+    const last = ps.at(-1);
+    lines += `<path class="ln" d="${d}" stroke="${color[nm]}"/><circle cx="${x(last.t)}" cy="${y(last.p[nm][0])}" r="3.5" fill="${color[nm]}"/>`;
+    ends.push({ nm, x: x(last.t) + 8, y: y(last.p[nm][0]) + 4 });
+  }
+  ends.sort((a, b) => a.y - b.y).forEach((e, i, a) => { if (i && e.y - a[i - 1].y < 13) e.y = a[i - 1].y + 13; });
+  lines += ends.map(e => `<text class="lbl" x="${e.x}" y="${e.y}" fill="${color[e.nm]}">${esc(e.nm)}</text>`).join("");
+  const legend = names.map(nm => `<button type="button" data-n="${esc(nm)}" aria-pressed="${!hidden.has(nm)}" style="--c:${color[nm]}"><i></i>${esc(nm)}</button>`).join("");
+  box.innerHTML = `<div class="legend">${legend}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Level of each player over time">${g}${lines}<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--dim)" stroke-dasharray="3 3" visibility="hidden"/></svg><div class="tip" id="tip" hidden></div>`;
+  const svgEl = box.querySelector("svg"), tip = box.querySelector("#tip"), cur = box.querySelector("#cur");
+  svgEl.addEventListener("pointermove", e => {
+    const r = svgEl.getBoundingClientRect(), sx = (e.clientX - r.left) * W / r.width;
+    const p = pts.reduce((a, b) => Math.abs(x(b.t) - sx) < Math.abs(x(a.t) - sx) ? b : a);
+    cur.setAttribute("x1", x(p.t)); cur.setAttribute("x2", x(p.t)); cur.setAttribute("visibility", "visible");
+    const rows = Object.entries(p.p).filter(([k]) => !hidden.has(k)).sort((a, b) => b[1][0] - a[1][0] || b[1][1] - a[1][1]);
+    tip.innerHTML = `${new Date(p.t).toLocaleString("en-GB", { weekday:"short", hour:"2-digit", minute:"2-digit" })}<br>` + rows.map(([k, v]) => `<span style="color:${color[k]}">●</span> ${esc(k)} Lv ${v[0]}`).join("<br>");
+    const br = box.getBoundingClientRect();
+    tip.hidden = false; tip.style.left = `${Math.min(Math.max(90, e.clientX - br.left), box.clientWidth - 90)}px`; tip.style.top = `${e.clientY - br.top - 10}px`;
+  });
+  svgEl.addEventListener("pointerleave", () => { tip.hidden = true; cur.setAttribute("visibility", "hidden"); });
+}
+document.getElementById("chart").addEventListener("click", e => {
+  const b = e.target.closest(".legend button"); if (!b) return;
+  hidden.has(b.dataset.n) ? hidden.delete(b.dataset.n) : hidden.add(b.dataset.n);
+  drawChart(); document.querySelector(`.legend button[data-n="${CSS.escape(b.dataset.n)}"]`)?.focus();
+});
+function drawRecords() {
+  const r = data?.records, el = document.getElementById("records");
+  if (!r || !(r.firsts.length + r.best.length)) { el.innerHTML = `<p class="empty">No records yet. They appear after the next update.</p>`; return; }
+  const when = t => t ? new Date(t).toLocaleString("en-GB", { day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" }) : "before tracking started";
+  let i = 0;
+  el.innerHTML = r.firsts.map(x => `<div class="rec first" style="--i:${i++}"><span class="k">${esc(x.label)}</span><b>${esc(x.who)}</b><small>${when(x.t)}</small></div>`).join("")
+    + r.best.map(x => `<div class="rec best" style="--i:${i++}"><span class="k">${esc(x.label)}</span><b>${esc(x.who)}</b><small>${esc(x.shown)} · since ${when(x.t)}</small></div>`).join("");
+}
+async function loadHist() {
+  try { const r = await fetch(`data/history.json?t=${Date.now()}`); if (r.ok) { HIST = await r.json(); drawChart(); } } catch {}
+}
+setInterval(drawStatus, 30e3);
+
 async function load(first) {
   try {
     const r = await fetch(`data/stats.json?t=${Date.now()}`); if (!r.ok) throw new Error(r.status);
@@ -437,7 +553,7 @@ async function load(first) {
   }
 }
 fetch("avatars/index.json").then(r => r.ok ? r.json() : []).catch(() => []).then(list => { AVATARS = new Set(list); if (data) draw(); });
-load(true); setInterval(load, 5 * 60e3);
+load(true); loadHist(); setInterval(() => { load(); loadHist(); }, 5 * 60e3);
 </script>
 </body>
 </html>

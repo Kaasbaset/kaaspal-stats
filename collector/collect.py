@@ -187,6 +187,60 @@ def feed(previous, players, when):
     return events[:FEED_SIZE]
 
 
+MILESTONES = [10, 20, 30, 40, 50, 60]
+FIRSTS = [("bosses", "First field boss"), ("towers", "First tower boss"), ("dungeons", "First dungeon cleared"),
+          ("lucky", "First Lucky Pal"), ("alphas", "First Alpha Pal tamed"), ("camps", "First enemy camp")]
+
+
+def records_wall(previous, players, when):
+    """Server firsts stay forever once claimed; best-ever values update when beaten."""
+    firsts = {r["id"]: r for r in previous.get("records", {}).get("firsts", [])}
+    known = "records" in previous  # on the first run we cannot know who was really first or when
+    claim = lambda rid, label, who: firsts.setdefault(rid, {"id": rid, "label": label, "who": who, "t": when if known else None})
+    by_level = sorted(players, key=lambda p: (-p["level"], -p["exp"]))
+    for m in MILESTONES:
+        if by_level and by_level[0]["level"] >= m:
+            claim(f"lv{m}", f"First to level {m}", by_level[0]["name"])
+    for key, label in FIRSTS:
+        top = max(players, key=lambda p: p.get(key, 0), default=None)
+        if top and top.get(key, 0) > 0:
+            claim(key, label, top["name"])
+    best = {r["id"]: r for r in previous.get("records", {}).get("best", [])}
+    def beat(rid, label, who, value, shown):
+        if value and (rid not in best or value > best[rid]["value"]):
+            best[rid] = {"id": rid, "label": label, "who": who, "value": value, "shown": shown, "t": when}
+    for p in players:
+        if p["topPals"]:
+            top = p["topPals"][0]
+            beat("palLevel", "Highest level Pal", p["name"], top["level"], f"{top['name']} Lv {top['level']}")
+        if p.get("bestIv"):
+            iv = p["bestIv"]
+            total = iv["hp"] + iv["atk"] + iv["def"]
+            beat("iv", "Best IV Pal", p["name"], total, f"{iv['name']} {total}/300")
+        beat("pals", "Most Pals owned", p["name"], p["pals"], f"{p['pals']} Pals")
+        beat("species", "Biggest Paldeck", p["name"], p.get("species", 0), f"{p.get('species', 0)} species")
+    order = [f"lv{m}" for m in MILESTONES] + [k for k, _ in FIRSTS]
+    return {"firsts": sorted(firsts.values(), key=lambda r: order.index(r["id"]) if r["id"] in order else 99),
+            "best": list(best.values())}
+
+
+HISTORY_MAX = 3000
+
+
+def update_history(path, players, when):
+    """Append a point per run when someone's level or XP changed, or at least once an hour."""
+    h = json.loads(path.read_text("utf-8")) if path.exists() else {"points": []}
+    pts = h["points"]
+    now = {p["name"]: [p["level"], p["exp"]] for p in players}
+    last = pts[-1] if pts else None
+    stale = not last or (datetime.fromisoformat(when) - datetime.fromisoformat(last["t"])).total_seconds() >= 3600
+    if not last or last["p"] != now or stale:
+        if not last or last["t"] != when:
+            pts.append({"t": when, "p": now})
+    h["points"] = pts[-HISTORY_MAX:]
+    path.write_text(json.dumps(h, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+
+
 def server_name(path):
     m = re.search(r'[(,]ServerName="([^"]*)"', Path(path).read_text("utf-8", errors="replace"))
     return m[1] if m else "Palworld server"
@@ -232,6 +286,7 @@ def build(world_dir, ini, previous):
         "day": int(val(clock["GameDateTimeTicks"]) // (864 * 10**9)) + 1,
         "server": server_name(ini), "players": players,
         "feed": feed(previous, players, saved.isoformat(timespec="seconds")),
+        "records": records_wall(previous, players, saved.isoformat(timespec="seconds")),
         "guilds": [{"name": g["name"], "members": sorted(names[u] for u in g["last_online"])} for g in teams if g["last_online"]],
     }
 
@@ -270,6 +325,7 @@ def main():
         world, ini = (a.local, a.ini) if a.local else download(Path(t))
         stats = build(world, ini, previous)
     a.out.parent.mkdir(parents=True, exist_ok=True)
+    update_history(a.out.parent / "history.json", stats["players"], stats["savedAt"])
     a.out.write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(f"day {stats['day']}, {len(stats['players'])} player(s), saved {stats['savedAt']}")
 
