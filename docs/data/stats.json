@@ -1,9 +1,165 @@
 {
- "savedAt": "2026-12-17T08:39:09+00:00",
- "clock": 702512740000,
- "day": 37,
+ "savedAt": "2026-12-17T15:00:39+00:00",
+ "clock": 931412700000,
+ "day": 50,
  "server": "Kaaspal",
  "players": [
+  {
+   "name": "Cheesebeast69",
+   "level": 46,
+   "exp": 1735589,
+   "guild": "Cheesepal",
+   "online": true,
+   "lastSeen": "2026-12-17T15:00:39+00:00",
+   "playtime": 2070,
+   "pals": 90,
+   "topPals": [
+    {
+     "name": "Leaf Momonga",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Daedream",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Weasel Dragon",
+     "level": 44,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Drill Game",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Eikthyrdeer",
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Tanzee",
+     "level": 40,
+     "lucky": false,
+     "alpha": true
+    }
+   ],
+   "caught": 105,
+   "species": 47,
+   "bosses": 6,
+   "technologies": 125
+  },
+  {
+   "name": "Tiffie",
+   "level": 43,
+   "exp": 1220574,
+   "guild": "Cheesepal",
+   "online": false,
+   "lastSeen": "2026-12-17T14:58:58+00:00",
+   "playtime": 330,
+   "pals": 33,
+   "topPals": [
+    {
+     "name": "Hades Bird",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Umihebi",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Bird Dragon Ice",
+     "level": 43,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Flame Buffalo",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "White Moth",
+     "level": 40,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Lamball",
+     "level": 38,
+     "lucky": false,
+     "alpha": false
+    }
+   ],
+   "caught": 36,
+   "species": 31,
+   "bosses": 4,
+   "technologies": 68
+  },
+  {
+   "name": "Faycal",
+   "level": 43,
+   "exp": 1170995,
+   "guild": "Cheesepal",
+   "online": true,
+   "lastSeen": "2026-12-17T15:00:39+00:00",
+   "playtime": 0,
+   "pals": 57,
+   "topPals": [
+    {
+     "name": "Lizard Man Fire",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Gorilla",
+     "level": 42,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Manticore",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Fox Mage",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Volcano Dragon",
+     "level": 42,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Nitewing",
+     "level": 41,
+     "lucky": false,
+     "alpha": false
+    }
+   ],
+   "caught": 62,
+   "species": 43,
+   "bosses": 1,
+   "technologies": 96
+  },
   {
    "name": "KoldFang",
    "level": 42,
@@ -57,58 +213,6 @@
    "technologies": 152
   },
   {
-   "name": "Cheesebeast69",
-   "level": 41,
-   "exp": 934588,
-   "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-17T01:36:44+00:00",
-   "playtime": 2070,
-   "pals": 75,
-   "topPals": [
-    {
-     "name": "Daedream",
-     "level": 38,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Tanzee",
-     "level": 38,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Eikthyrdeer",
-     "level": 38,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Drill Game",
-     "level": 38,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Werewolf",
-     "level": 35,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Lifmunk",
-     "level": 35,
-     "lucky": false,
-     "alpha": false
-    }
-   ],
-   "caught": 87,
-   "species": 42,
-   "bosses": 4,
-   "technologies": 114
-  },
-  {
    "name": "Dracule MiGoat",
    "level": 36,
    "exp": 544422,
@@ -159,110 +263,6 @@
    "species": 43,
    "bosses": 6,
    "technologies": 94
-  },
-  {
-   "name": "Tiffie",
-   "level": 31,
-   "exp": 310265,
-   "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-17T01:10:12+00:00",
-   "playtime": 330,
-   "pals": 24,
-   "topPals": [
-    {
-     "name": "Lamball",
-     "level": 30,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Weasel Dragon",
-     "level": 30,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Teafant",
-     "level": 28,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Lazy Dragon Electric",
-     "level": 28,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Daedream",
-     "level": 26,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Foxparks",
-     "level": 24,
-     "lucky": false,
-     "alpha": false
-    }
-   ],
-   "caught": 30,
-   "species": 26,
-   "bosses": 2,
-   "technologies": 38
-  },
-  {
-   "name": "Faycal",
-   "level": 27,
-   "exp": 212893,
-   "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-17T00:44:35+00:00",
-   "playtime": 0,
-   "pals": 29,
-   "topPals": [
-    {
-     "name": "Monkey Fire",
-     "level": 26,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Lamball",
-     "level": 26,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Foxparks",
-     "level": 25,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Hunter Bat",
-     "level": 25,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Melpaca",
-     "level": 25,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Eikthyrdeer",
-     "level": 25,
-     "lucky": false,
-     "alpha": false
-    }
-   ],
-   "caught": 30,
-   "species": 22,
-   "bosses": 0,
-   "technologies": 86
   }
  ],
  "guilds": [
