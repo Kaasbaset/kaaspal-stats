@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-18T00:00:39+00:00",
- "clock": 1255412770000,
+ "savedAt": "2026-12-18T00:02:09+00:00",
+ "clock": 1256312690000,
  "day": 69,
  "server": "Kaaspal",
  "players": [
@@ -23,6 +23,7 @@
     "alpha": true
    },
    "lucky": 0,
+   "luckyDeck": [],
    "alphas": 19,
    "topPals": [
     {
@@ -164,7 +165,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1014,
-   "crafted": 8299,
+   "crafted": 8363,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -175,10 +176,10 @@
   {
    "name": "Faycal",
    "level": 61,
-   "exp": 7258721,
+   "exp": 7263392,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T00:00:39+00:00",
+   "lastSeen": "2026-12-18T00:02:09+00:00",
    "pals": 78,
    "bestIv": {
     "name": "Female Soldier03",
@@ -191,6 +192,9 @@
     "alpha": true
    },
    "lucky": 1,
+   "luckyDeck": [
+    "FlyingManta"
+   ],
    "alphas": 7,
    "topPals": [
     {
@@ -303,7 +307,7 @@
    "camps": 0,
    "effigies": 10,
    "spheres": 882,
-   "crafted": 7520,
+   "crafted": 7584,
    "areas": 36,
    "fastTravel": 33,
    "notes": 4,
@@ -314,10 +318,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 58,
-   "exp": 5468023,
+   "exp": 5472694,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T00:00:39+00:00",
+   "lastSeen": "2026-12-18T00:02:09+00:00",
    "pals": 81,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -330,6 +334,7 @@
     "alpha": true
    },
    "lucky": 0,
+   "luckyDeck": [],
    "alphas": 18,
    "topPals": [
     {
@@ -456,9 +461,9 @@
    "towers": 1,
    "dungeons": 7,
    "camps": 1,
-   "effigies": 7,
+   "effigies": 2,
    "spheres": 1016,
-   "crafted": 8294,
+   "crafted": 8358,
    "areas": 28,
    "fastTravel": 23,
    "notes": 3,
@@ -469,10 +474,10 @@
   {
    "name": "Tiffie",
    "level": 52,
-   "exp": 3171148,
+   "exp": 3175819,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T00:00:39+00:00",
+   "lastSeen": "2026-12-18T00:02:09+00:00",
    "pals": 46,
    "bestIv": {
     "name": "Chillet",
@@ -485,6 +490,7 @@
     "alpha": true
    },
    "lucky": 0,
+   "luckyDeck": [],
    "alphas": 6,
    "topPals": [
     {
@@ -581,13 +587,13 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1024,
-   "crafted": 8365,
+   "crafted": 8429,
    "areas": 28,
    "fastTravel": 18,
    "notes": 1,
    "npcs": 5,
    "seen": 41,
-   "technologies": 68
+   "technologies": 69
   },
   {
    "name": "KoldFang",
@@ -608,6 +614,9 @@
     "alpha": false
    },
    "lucky": 1,
+   "luckyDeck": [
+    "FluffyBird"
+   ],
    "alphas": 6,
    "topPals": [
     {
@@ -694,7 +703,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 883,
-   "crafted": 7540,
+   "crafted": 7604,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -721,6 +730,7 @@
     "alpha": false
    },
    "lucky": 0,
+   "luckyDeck": [],
    "alphas": 0,
    "topPals": [
     {
@@ -792,7 +802,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 300,
-   "crafted": 3975,
+   "crafted": 4039,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
