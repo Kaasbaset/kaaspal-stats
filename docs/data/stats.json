@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-18T20:30:49+00:00",
- "clock": 1993049950000,
- "day": 108,
+ "savedAt": "2026-12-18T20:45:19+00:00",
+ "clock": 2001749940000,
+ "day": 109,
  "server": "Kaaspal",
  "players": [
   {
@@ -437,8 +437,8 @@
    "level": 62,
    "exp": 8475770,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-18T12:04:34+00:00",
+   "online": true,
+   "lastSeen": "2026-12-18T20:45:19+00:00",
    "pals": 77,
    "bestIv": {
     "name": "Female Soldier03",
@@ -1001,11 +1001,11 @@
   },
   {
    "name": "Drumar",
-   "level": 32,
-   "exp": 377961,
+   "level": 33,
+   "exp": 419451,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T20:30:49+00:00",
+   "lastSeen": "2026-12-18T20:45:19+00:00",
    "pals": 9,
    "bestIv": {
     "name": "Foxparks",
@@ -1096,15 +1096,21 @@
    "effigies": 3,
    "spheres": 152,
    "crafted": 563,
-   "areas": 6,
-   "fastTravel": 3,
+   "areas": 8,
+   "fastTravel": 4,
    "notes": 2,
-   "npcs": 3,
+   "npcs": 4,
    "seen": 7,
    "technologies": 55
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T20:45:19+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 33"
+  },
   {
    "t": "2026-12-18T20:30:49+00:00",
    "who": "Drumar",
@@ -1458,12 +1464,6 @@
    "who": "Cheesebeast69",
    "kind": "dungeons",
    "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-18T16:00:49+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
