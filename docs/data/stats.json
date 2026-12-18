@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-18T16:00:49+00:00",
- "clock": 1831049960000,
- "day": 99,
+ "savedAt": "2026-12-18T16:15:49+00:00",
+ "clock": 1840050000000,
+ "day": 100,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 25548851,
+   "exp": 25800658,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:00:49+00:00",
+   "lastSeen": "2026-12-18T16:15:49+00:00",
    "pals": 219,
    "bestIv": {
     "name": "Chillet",
@@ -29,7 +29,7 @@
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 71,
+     "level": 72,
      "lucky": false,
      "alpha": true
     },
@@ -211,23 +211,23 @@
    "dungeons": 16,
    "camps": 3,
    "effigies": 1,
-   "spheres": 1182,
-   "crafted": 10386,
+   "spheres": 1238,
+   "crafted": 10561,
    "areas": 42,
    "fastTravel": 47,
    "notes": 9,
    "npcs": 31,
    "seen": 119,
-   "technologies": 162
+   "technologies": 166
   },
   {
    "name": "Dracule MiGoat",
    "level": 70,
-   "exp": 18284092,
+   "exp": 18699489,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:00:49+00:00",
-   "pals": 106,
+   "lastSeen": "2026-12-18T16:15:49+00:00",
+   "pals": 107,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -246,32 +246,32 @@
    "alphas": 27,
    "topPals": [
     {
-     "name": "Scorpion Man Electric",
-     "id": "ScorpionMan_Electric",
-     "level": 70,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 69,
+     "level": 70,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 69,
+     "level": 70,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 69,
+     "level": 70,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Scorpion Man Electric",
+     "id": "ScorpionMan_Electric",
+     "level": 70,
+     "lucky": false,
+     "alpha": true
     },
     {
      "name": "Chillet",
@@ -288,7 +288,7 @@
      "alpha": false
     }
    ],
-   "caught": 112,
+   "caught": 113,
    "favCatch": [
     [
      "SheepBall",
@@ -402,10 +402,10 @@
    "dungeons": 11,
    "camps": 2,
    "effigies": 3,
-   "spheres": 1184,
-   "crafted": 10381,
-   "areas": 46,
-   "fastTravel": 39,
+   "spheres": 1240,
+   "crafted": 10556,
+   "areas": 48,
+   "fastTravel": 41,
    "notes": 4,
    "npcs": 22,
    "seen": 91,
@@ -558,8 +558,8 @@
    "dungeons": 4,
    "camps": 0,
    "effigies": 1,
-   "spheres": 1050,
-   "crafted": 9607,
+   "spheres": 1106,
+   "crafted": 9782,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -708,8 +708,8 @@
    "dungeons": 6,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1192,
-   "crafted": 10452,
+   "spheres": 1248,
+   "crafted": 10627,
    "areas": 37,
    "fastTravel": 29,
    "notes": 2,
@@ -836,8 +836,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 3,
-   "spheres": 468,
-   "crafted": 6062,
+   "spheres": 524,
+   "crafted": 6237,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -966,8 +966,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1051,
-   "crafted": 9627,
+   "spheres": 1107,
+   "crafted": 9802,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1418,9 +1418,9 @@
     "id": "palLevel",
     "label": "Highest level Pal",
     "who": "Cheesebeast69",
-    "value": 71,
-    "shown": "Jet Dragon Lv 71",
-    "t": "2026-12-18T12:46:19+00:00"
+    "value": 72,
+    "shown": "Anubis Lv 72",
+    "t": "2026-12-18T16:15:49+00:00"
    },
    {
     "id": "iv",
