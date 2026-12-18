@@ -1,21 +1,21 @@
 {
- "savedAt": "2026-12-18T01:00:39+00:00",
- "clock": 1291412770000,
+ "savedAt": "2026-12-18T01:15:09+00:00",
+ "clock": 1300112700000,
  "day": 71,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 65,
-   "exp": 10877333,
+   "exp": 11328449,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T01:00:39+00:00",
-   "pals": 179,
+   "lastSeen": "2026-12-18T01:15:09+00:00",
+   "pals": 180,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
-    "level": 62,
+    "level": 63,
     "hp": 100,
     "atk": 93,
     "def": 78,
@@ -29,35 +29,35 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 62,
+     "level": 63,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 62,
+     "level": 63,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Mammorest",
      "id": "GrassMammoth",
-     "level": 62,
+     "level": 63,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 62,
+     "level": 63,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 62,
+     "level": 63,
      "lucky": false,
      "alpha": false
     },
@@ -69,7 +69,7 @@
      "alpha": true
     }
    ],
-   "caught": 205,
+   "caught": 206,
    "deck": [
     "Alpaca",
     "Anubis",
@@ -167,13 +167,13 @@
    ],
    "species": 93,
    "bosses": 13,
-   "towers": 2,
+   "towers": 3,
    "dungeons": 13,
    "camps": 2,
    "effigies": 9,
    "spheres": 1115,
-   "crafted": 8678,
-   "areas": 34,
+   "crafted": 8938,
+   "areas": 35,
    "fastTravel": 37,
    "notes": 8,
    "npcs": 20,
@@ -182,12 +182,12 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 62,
-   "exp": 8537160,
+   "level": 63,
+   "exp": 8879326,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T01:00:39+00:00",
-   "pals": 85,
+   "lastSeen": "2026-12-18T01:15:09+00:00",
+   "pals": 87,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -208,35 +208,35 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Vanwyrm",
      "id": "BirdDragon",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": false
     },
@@ -248,7 +248,7 @@
      "alpha": true
     }
    ],
-   "caught": 90,
+   "caught": 92,
    "deck": [
     "Alpaca",
     "Baphomet",
@@ -329,12 +329,12 @@
    ],
    "species": 81,
    "bosses": 20,
-   "towers": 2,
+   "towers": 3,
    "dungeons": 7,
    "camps": 1,
    "effigies": 2,
    "spheres": 1117,
-   "crafted": 8673,
+   "crafted": 8933,
    "areas": 33,
    "fastTravel": 26,
    "notes": 3,
@@ -476,7 +476,7 @@
    "camps": 0,
    "effigies": 10,
    "spheres": 983,
-   "crafted": 7899,
+   "crafted": 8159,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -487,10 +487,10 @@
   {
    "name": "Tiffie",
    "level": 54,
-   "exp": 3762393,
+   "exp": 3781599,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T01:00:39+00:00",
+   "lastSeen": "2026-12-18T01:15:09+00:00",
    "pals": 48,
    "bestIv": {
     "name": "Chillet",
@@ -601,13 +601,13 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1125,
-   "crafted": 8744,
+   "crafted": 9004,
    "areas": 30,
    "fastTravel": 19,
    "notes": 1,
    "npcs": 7,
    "seen": 43,
-   "technologies": 75
+   "technologies": 77
   },
   {
    "name": "KoldFang",
@@ -717,7 +717,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 984,
-   "crafted": 7919,
+   "crafted": 8219,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -816,7 +816,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 401,
-   "crafted": 4354,
+   "crafted": 4614,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -826,6 +826,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T01:15:09+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-18T01:15:09+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 63"
+  },
+  {
+   "t": "2026-12-18T01:15:09+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
   {
    "t": "2026-12-18T01:00:39+00:00",
    "who": "Cheesebeast69",
@@ -1167,24 +1185,6 @@
    "who": "Dracule MiGoat",
    "kind": "level",
    "text": "reached level 54"
-  },
-  {
-   "t": "2026-12-17T22:45:39+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-17T22:45:39+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 3 new species to the Paldeck (74 total)"
-  },
-  {
-   "t": "2026-12-17T22:45:39+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "camps",
-   "text": "conquered an enemy camp"
   }
  ],
  "records": {
@@ -1267,9 +1267,9 @@
     "id": "palLevel",
     "label": "Highest level Pal",
     "who": "Cheesebeast69",
-    "value": 62,
-    "shown": "Leaf Momonga Lv 62",
-    "t": "2026-12-18T01:00:39+00:00"
+    "value": 63,
+    "shown": "Leaf Momonga Lv 63",
+    "t": "2026-12-18T01:15:09+00:00"
    },
    {
     "id": "iv",
@@ -1283,9 +1283,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 179,
-    "shown": "179 Pals",
-    "t": "2026-12-18T01:00:39+00:00"
+    "value": 180,
+    "shown": "180 Pals",
+    "t": "2026-12-18T01:15:09+00:00"
    },
    {
     "id": "species",
