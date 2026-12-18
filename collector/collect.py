@@ -282,7 +282,8 @@ def build(world_dir, ini, previous):
             "guild": team["name"] if team else None, "online": active and recently_saved,
             "lastSeen": datetime.fromtimestamp(saved.timestamp() - max(away, 0), timezone.utc).isoformat(timespec="seconds")
             if away is not None else None,
-"pals": len(owned), "bestIv": best_iv(owned), "lucky": sum(p["lucky"] for p in owned), "alphas": sum(p["alpha"] for p in owned), "topPals": [{k: v for k, v in x.items() if k not in ("hp", "atk", "def")} for x in owned[:6]],
+"pals": len(owned), "bestIv": best_iv(owned), "lucky": sum(p["lucky"] for p in owned),
+            "luckyDeck": sorted({PALDECK[x["id"].lower()] for x in owned if x["lucky"] and x["id"].lower() in PALDECK}), "alphas": sum(p["alpha"] for p in owned), "topPals": [{k: v for k, v in x.items() if k not in ("hp", "atk", "def")} for x in owned[:6]],
             **records(world_dir / "Players" / (uid.replace("-", "").upper() + ".sav"))})
     players.sort(key=lambda p: (-p["level"], -p["exp"], p["name"].lower()))
     return {
