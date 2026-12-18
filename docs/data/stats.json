@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-18T21:45:19+00:00",
- "clock": 2037749940000,
- "day": 110,
+ "savedAt": "2026-12-18T22:01:19+00:00",
+ "clock": 2047350010000,
+ "day": 111,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 78,
-   "exp": 40585453,
+   "exp": 40712462,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T21:45:19+00:00",
-   "pals": 244,
+   "lastSeen": "2026-12-18T22:01:19+00:00",
+   "pals": 240,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -27,7 +27,7 @@
     "Carbunclo",
     "SheepBall"
    ],
-   "alphas": 30,
+   "alphas": 29,
    "topPals": [
     {
      "name": "Anubis",
@@ -228,7 +228,7 @@
    "camps": 3,
    "effigies": 0,
    "spheres": 1535,
-   "crafted": 13496,
+   "crafted": 13764,
    "areas": 46,
    "fastTravel": 52,
    "notes": 10,
@@ -426,7 +426,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1537,
-   "crafted": 13491,
+   "crafted": 13759,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -436,12 +436,12 @@
   },
   {
    "name": "Faycal",
-   "level": 64,
-   "exp": 10446916,
+   "level": 66,
+   "exp": 11873294,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T21:45:19+00:00",
-   "pals": 79,
+   "lastSeen": "2026-12-18T22:01:19+00:00",
+   "pals": 96,
    "bestIv": {
     "name": "Female Soldier03",
     "id": "Female_Soldier03",
@@ -461,35 +461,35 @@
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 61,
+     "level": 62,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 61,
+     "level": 62,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Volcanic Monster",
      "id": "VolcanicMonster",
-     "level": 57,
+     "level": 59,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Amaterasu Wolf",
      "id": "AmaterasuWolf",
-     "level": 57,
+     "level": 59,
      "lucky": false,
      "alpha": false
     },
@@ -501,7 +501,7 @@
      "alpha": false
     }
    ],
-   "caught": 93,
+   "caught": 110,
    "favCatch": [
     [
      "RedArmorBird",
@@ -523,6 +523,7 @@
     "BerryGoat",
     "BirdDragon",
     "Boar",
+    "CaptainPenguin",
     "Carbunclo",
     "CatBat",
     "CatMage",
@@ -536,6 +537,7 @@
     "FairyDragon_Water",
     "FireKirin",
     "FireKirin_Dark",
+    "FlameBambi",
     "FlameBuffalo",
     "FluffyBird",
     "FlyingManta",
@@ -545,6 +547,7 @@
     "GrassMammoth",
     "HawkBird",
     "Hedgehog_Ice",
+    "IceDeer",
     "Kelpie",
     "KendoFrog",
     "KingAlpaca",
@@ -559,8 +562,12 @@
     "LizardMan_Fire",
     "Manticore",
     "Monkey_Fire",
+    "MopBaby",
+    "MopKing",
+    "NaughtyCat",
     "NegativeKoala",
     "NegativeOctopus",
+    "NightFox",
     "Penguin",
     "PinkCat",
     "PinkRabbit",
@@ -575,30 +582,33 @@
     "SmallArmadillo",
     "SweetsSheep",
     "VolcanicMonster",
-    "VolcanoDragon"
+    "VolcanoDragon",
+    "WeaselDragon",
+    "Werewolf_Ice",
+    "WoolFox"
    ],
-   "species": 65,
-   "bosses": 7,
+   "species": 75,
+   "bosses": 8,
    "towers": 1,
    "dungeons": 7,
    "camps": 0,
    "effigies": 1,
    "spheres": 1403,
-   "crafted": 12717,
-   "areas": 42,
-   "fastTravel": 37,
+   "crafted": 12985,
+   "areas": 45,
+   "fastTravel": 41,
    "notes": 5,
    "npcs": 6,
-   "seen": 59,
+   "seen": 69,
    "technologies": 170
   },
   {
    "name": "Tiffie",
    "level": 62,
-   "exp": 8260466,
+   "exp": 8291627,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-18T19:11:07+00:00",
+   "online": true,
+   "lastSeen": "2026-12-18T22:01:19+00:00",
    "pals": 72,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -737,7 +747,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1545,
-   "crafted": 13554,
+   "crafted": 13830,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
@@ -865,7 +875,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 821,
-   "crafted": 9164,
+   "crafted": 9440,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -875,16 +885,16 @@
   },
   {
    "name": "Drumar",
-   "level": 42,
-   "exp": 1091545,
+   "level": 44,
+   "exp": 1303224,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T21:45:19+00:00",
-   "pals": 14,
+   "lastSeen": "2026-12-18T22:01:19+00:00",
+   "pals": 16,
    "bestIv": {
     "name": "Leaf Momonga",
     "id": "LeafMomonga",
-    "level": 41,
+    "level": 43,
     "hp": 67,
     "atk": 95,
     "def": 87,
@@ -905,40 +915,40 @@
     {
      "name": "Lava Girl",
      "id": "LavaGirl",
-     "level": 41,
+     "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Direhowl",
      "id": "Garm",
-     "level": 41,
+     "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Foxparks",
      "id": "Kitsunebi",
-     "level": 41,
+     "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 41,
+     "level": 43,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Samurai Dog",
-     "id": "SamuraiDog",
+     "name": "Wixen",
+     "id": "FoxMage",
      "level": 28,
      "lucky": false,
      "alpha": false
     }
    ],
-   "caught": 14,
+   "caught": 16,
    "favCatch": [
     [
      "SheepBall",
@@ -957,28 +967,30 @@
     "Baphomet",
     "Eagle",
     "ElecCat",
+    "FoxMage",
     "Garm",
     "Kitsunebi",
     "LavaGirl",
     "LeafMomonga",
+    "Monkey",
     "NightFox",
     "Penguin",
     "SamuraiDog",
     "SheepBall"
    ],
-   "species": 11,
+   "species": 13,
    "bosses": 3,
    "towers": 2,
    "dungeons": 0,
    "camps": 1,
    "effigies": 3,
    "spheres": 243,
-   "crafted": 1791,
-   "areas": 10,
-   "fastTravel": 7,
+   "crafted": 2067,
+   "areas": 14,
+   "fastTravel": 8,
    "notes": 3,
    "npcs": 5,
-   "seen": 11,
+   "seen": 13,
    "technologies": 66
   },
   {
@@ -1103,7 +1115,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1404,
-   "crafted": 12737,
+   "crafted": 13005,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1113,6 +1125,36 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T22:01:19+00:00",
+   "who": "Faycal",
+   "kind": "level",
+   "text": "reached level 66"
+  },
+  {
+   "t": "2026-12-18T22:01:19+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-18T22:01:19+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 10 new species to the Paldeck (75 total)"
+  },
+  {
+   "t": "2026-12-18T22:01:19+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 44"
+  },
+  {
+   "t": "2026-12-18T22:01:19+00:00",
+   "who": "Drumar",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (13 total)"
+  },
   {
    "t": "2026-12-18T21:45:19+00:00",
    "who": "Faycal",
@@ -1442,36 +1484,6 @@
    "who": "Drumar",
    "kind": "level",
    "text": "reached level 18"
-  },
-  {
-   "t": "2026-12-18T18:15:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (121 total)"
-  },
-  {
-   "t": "2026-12-18T18:15:19+00:00",
-   "who": "Drumar",
-   "kind": "join",
-   "text": "joined the server"
-  },
-  {
-   "t": "2026-12-18T18:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (120 total)"
-  },
-  {
-   "t": "2026-12-18T17:45:19+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "level",
-   "text": "reached level 74"
-  },
-  {
-   "t": "2026-12-18T17:45:19+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "bosses",
-   "text": "defeated 3 field bosses"
   }
  ],
  "records": {
