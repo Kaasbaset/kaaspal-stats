@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-18T16:30:49+00:00",
- "clock": 1849049760000,
- "day": 100,
+ "savedAt": "2026-12-18T16:45:49+00:00",
+ "clock": 1858050010000,
+ "day": 101,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 26445143,
+   "exp": 26520955,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:30:49+00:00",
-   "pals": 243,
+   "lastSeen": "2026-12-18T16:45:49+00:00",
+   "pals": 256,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -69,11 +69,11 @@
      "alpha": false
     }
    ],
-   "caught": 270,
+   "caught": 283,
    "favCatch": [
     [
      "ElecCat",
-     25
+     38
     ],
     [
      "TentacleTurtle",
@@ -211,23 +211,23 @@
    "dungeons": 16,
    "camps": 3,
    "effigies": 3,
-   "spheres": 1238,
-   "crafted": 10595,
+   "spheres": 1268,
+   "crafted": 10812,
    "areas": 42,
    "fastTravel": 47,
-   "notes": 9,
+   "notes": 10,
    "npcs": 33,
    "seen": 119,
-   "technologies": 166
+   "technologies": 167
   },
   {
    "name": "Dracule MiGoat",
    "level": 71,
-   "exp": 19662299,
+   "exp": 19929581,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:30:49+00:00",
-   "pals": 109,
+   "lastSeen": "2026-12-18T16:45:49+00:00",
+   "pals": 110,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -274,21 +274,21 @@
      "alpha": true
     },
     {
-     "name": "Chillet",
-     "id": "WeaselDragon",
+     "name": "Grizzbolt",
+     "id": "ElecPanda",
      "level": 69,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "Vanwyrm",
-     "id": "BirdDragon",
+     "name": "Chillet",
+     "id": "WeaselDragon",
      "level": 69,
      "lucky": false,
-     "alpha": false
+     "alpha": true
     }
    ],
-   "caught": 115,
+   "caught": 116,
    "favCatch": [
     [
      "SheepBall",
@@ -404,8 +404,8 @@
    "dungeons": 12,
    "camps": 2,
    "effigies": 4,
-   "spheres": 1240,
-   "crafted": 10590,
+   "spheres": 1270,
+   "crafted": 10815,
    "areas": 49,
    "fastTravel": 43,
    "notes": 4,
@@ -560,8 +560,8 @@
    "dungeons": 4,
    "camps": 0,
    "effigies": 1,
-   "spheres": 1106,
-   "crafted": 9816,
+   "spheres": 1136,
+   "crafted": 10041,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -710,8 +710,8 @@
    "dungeons": 6,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1248,
-   "crafted": 10661,
+   "spheres": 1278,
+   "crafted": 10878,
    "areas": 37,
    "fastTravel": 29,
    "notes": 2,
@@ -838,8 +838,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 3,
-   "spheres": 524,
-   "crafted": 6271,
+   "spheres": 554,
+   "crafted": 6488,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -968,8 +968,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1107,
-   "crafted": 9836,
+   "spheres": 1137,
+   "crafted": 10061,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1436,9 +1436,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 243,
-    "shown": "243 Pals",
-    "t": "2026-12-18T16:30:49+00:00"
+    "value": 256,
+    "shown": "256 Pals",
+    "t": "2026-12-18T16:45:49+00:00"
    },
    {
     "id": "species",
