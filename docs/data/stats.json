@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-18T17:01:19+00:00",
- "clock": 1867349810000,
- "day": 101,
+ "savedAt": "2026-12-18T17:15:49+00:00",
+ "clock": 1876050050000,
+ "day": 102,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 26550451,
-   "guild": "Cheesepal",
+   "exp": 27460295,
+   "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:01:19+00:00",
+   "lastSeen": "2026-12-18T17:15:49+00:00",
    "pals": 219,
    "bestIv": {
     "name": "Chillet",
@@ -210,23 +210,23 @@
    "towers": 4,
    "dungeons": 16,
    "camps": 3,
-   "effigies": 3,
+   "effigies": 4,
    "spheres": 1268,
-   "crafted": 11047,
-   "areas": 42,
-   "fastTravel": 47,
+   "crafted": 11264,
+   "areas": 43,
+   "fastTravel": 49,
    "notes": 10,
    "npcs": 33,
    "seen": 119,
-   "technologies": 167
+   "technologies": 169
   },
   {
    "name": "Dracule MiGoat",
-   "level": 71,
-   "exp": 20619485,
-   "guild": "Cheesepal",
+   "level": 72,
+   "exp": 21077329,
+   "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:01:19+00:00",
+   "lastSeen": "2026-12-18T17:15:49+00:00",
    "pals": 111,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -262,7 +262,7 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 70,
+     "level": 71,
      "lucky": false,
      "alpha": false
     },
@@ -403,21 +403,21 @@
    "towers": 4,
    "dungeons": 12,
    "camps": 2,
-   "effigies": 5,
+   "effigies": 2,
    "spheres": 1270,
-   "crafted": 11042,
-   "areas": 50,
-   "fastTravel": 43,
+   "crafted": 11259,
+   "areas": 51,
+   "fastTravel": 44,
    "notes": 4,
    "npcs": 22,
    "seen": 93,
-   "technologies": 125
+   "technologies": 126
   },
   {
    "name": "Faycal",
    "level": 62,
    "exp": 8475770,
-   "guild": "Cheesepal",
+   "guild": "+8",
    "online": false,
    "lastSeen": "2026-12-18T12:04:34+00:00",
    "pals": 77,
@@ -561,7 +561,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1136,
-   "crafted": 10268,
+   "crafted": 10485,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -571,12 +571,12 @@
   },
   {
    "name": "Tiffie",
-   "level": 60,
-   "exp": 6884195,
-   "guild": "Cheesepal",
+   "level": 61,
+   "exp": 7292212,
+   "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:01:19+00:00",
-   "pals": 65,
+   "lastSeen": "2026-12-18T17:15:49+00:00",
+   "pals": 66,
    "bestIv": {
     "name": "Vanwyrm",
     "id": "BirdDragon",
@@ -594,35 +594,35 @@
     {
      "name": "Grass Rabbit Man",
      "id": "GrassRabbitMan",
-     "level": 60,
+     "level": 61,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Ronin Dark",
      "id": "Ronin_Dark",
-     "level": 60,
+     "level": 61,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Helzephyr",
      "id": "HadesBird",
-     "level": 60,
+     "level": 61,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Jormuntide",
      "id": "Umihebi",
-     "level": 60,
+     "level": 61,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
-     "level": 60,
+     "level": 61,
      "lucky": false,
      "alpha": false
     },
@@ -634,7 +634,7 @@
      "alpha": false
     }
    ],
-   "caught": 65,
+   "caught": 66,
    "favCatch": [
     [
      "LavaGirl",
@@ -701,29 +701,30 @@
     "TropicalOstrich",
     "Umihebi",
     "WeaselDragon",
+    "WeaselDragon_Fire",
     "WhiteMoth",
     "WizardOwl"
    ],
-   "species": 54,
+   "species": 55,
    "bosses": 11,
    "towers": 2,
    "dungeons": 6,
    "camps": 1,
-   "effigies": 2,
+   "effigies": 3,
    "spheres": 1278,
-   "crafted": 11113,
+   "crafted": 11330,
    "areas": 37,
    "fastTravel": 29,
    "notes": 2,
    "npcs": 9,
-   "seen": 54,
+   "seen": 55,
    "technologies": 85
   },
   {
    "name": "Bigdollo010",
    "level": 45,
    "exp": 1474296,
-   "guild": "Cheesepal",
+   "guild": "+8",
    "online": false,
    "lastSeen": "2026-12-18T14:36:48+00:00",
    "pals": 35,
@@ -839,7 +840,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 554,
-   "crafted": 6723,
+   "crafted": 6940,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -851,7 +852,7 @@
    "name": "KoldFang",
    "level": 42,
    "exp": 1038842,
-   "guild": "Cheesepal",
+   "guild": "+8",
    "online": false,
    "lastSeen": "2026-12-17T02:37:30+00:00",
    "pals": 43,
@@ -969,7 +970,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1137,
-   "crafted": 10288,
+   "crafted": 10505,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -979,6 +980,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T17:15:49+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 72"
+  },
+  {
+   "t": "2026-12-18T17:15:49+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 61"
+  },
+  {
+   "t": "2026-12-18T17:15:49+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (55 total)"
+  },
   {
    "t": "2026-12-18T17:01:19+00:00",
    "who": "Dracule MiGoat",
@@ -1320,24 +1339,6 @@
    "who": "Bigdollo010",
    "kind": "level",
    "text": "reached level 45"
-  },
-  {
-   "t": "2026-12-18T14:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "level",
-   "text": "reached level 69"
-  },
-  {
-   "t": "2026-12-18T14:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (104 total)"
-  },
-  {
-   "t": "2026-12-18T14:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
   }
  ],
  "records": {
@@ -1452,7 +1453,7 @@
  },
  "guilds": [
   {
-   "name": "Cheesepal",
+   "name": "+8",
    "members": [
     "Bigdollo010",
     "Cheesebeast69",
