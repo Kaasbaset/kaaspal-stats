@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-18T20:15:49+00:00",
- "clock": 1984050040000,
+ "savedAt": "2026-12-18T20:30:49+00:00",
+ "clock": 1993049950000,
  "day": 108,
  "server": "Kaaspal",
  "players": [
@@ -1001,16 +1001,16 @@
   },
   {
    "name": "Drumar",
-   "level": 31,
-   "exp": 329841,
+   "level": 32,
+   "exp": 377961,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T20:15:49+00:00",
+   "lastSeen": "2026-12-18T20:30:49+00:00",
    "pals": 9,
    "bestIv": {
     "name": "Foxparks",
     "id": "Kitsunebi",
-    "level": 30,
+    "level": 31,
     "hp": 57,
     "atk": 71,
     "def": 76,
@@ -1024,21 +1024,21 @@
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 30,
+     "level": 31,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Direhowl",
      "id": "Garm",
-     "level": 30,
+     "level": 31,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Foxparks",
      "id": "Kitsunebi",
-     "level": 30,
+     "level": 31,
      "lucky": false,
      "alpha": false
     },
@@ -1090,21 +1090,33 @@
    ],
    "species": 7,
    "bosses": 2,
-   "towers": 0,
+   "towers": 1,
    "dungeons": 0,
    "camps": 0,
-   "effigies": 2,
+   "effigies": 3,
    "spheres": 152,
    "crafted": 563,
-   "areas": 3,
+   "areas": 6,
    "fastTravel": 3,
-   "notes": 1,
-   "npcs": 2,
+   "notes": 2,
+   "npcs": 3,
    "seen": 7,
    "technologies": 55
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T20:30:49+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 32"
+  },
+  {
+   "t": "2026-12-18T20:30:49+00:00",
+   "who": "Drumar",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
   {
    "t": "2026-12-18T20:09:19+00:00",
    "who": "Drumar",
@@ -1452,18 +1464,6 @@
    "who": "Dracule MiGoat",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T16:00:49+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 5 new species to the Paldeck (96 total)"
-  },
-  {
-   "t": "2026-12-18T16:00:49+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
