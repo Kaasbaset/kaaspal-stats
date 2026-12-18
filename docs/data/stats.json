@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-18T01:30:51+00:00",
- "clock": 1309294680000,
+ "savedAt": "2026-12-18T01:33:51+00:00",
+ "clock": 1311094850000,
  "day": 72,
  "server": "Kaaspal",
  "players": [
@@ -70,6 +70,20 @@
     }
    ],
    "caught": 207,
+   "favCatch": [
+    [
+     "TentacleTurtle",
+     9
+    ],
+    [
+     "SheepBall",
+     8
+    ],
+    [
+     "GrassMammoth",
+     8
+    ]
+   ],
    "deck": [
     "Alpaca",
     "Anubis",
@@ -249,6 +263,20 @@
     }
    ],
    "caught": 94,
+   "favCatch": [
+    [
+     "SheepBall",
+     3
+    ],
+    [
+     "Human",
+     3
+    ],
+    [
+     "VolcanoDragon",
+     3
+    ]
+   ],
    "deck": [
     "Alpaca",
     "Baphomet",
@@ -410,6 +438,20 @@
     }
    ],
    "caught": 91,
+   "favCatch": [
+    [
+     "RedArmorBird",
+     5
+    ],
+    [
+     "SheepBall",
+     3
+    ],
+    [
+     "ChickenPal",
+     3
+    ]
+   ],
    "deck": [
     "Alpaca",
     "AmaterasuWolf",
@@ -550,6 +592,20 @@
     }
    ],
    "caught": 49,
+   "favCatch": [
+    [
+     "SheepBall",
+     3
+    ],
+    [
+     "FlameBuffalo",
+     3
+    ],
+    [
+     "WeaselDragon",
+     2
+    ]
+   ],
    "deck": [
     "Baphomet_Dark",
     "BirdDragon_Ice",
@@ -677,6 +733,20 @@
     }
    ],
    "caught": 42,
+   "favCatch": [
+    [
+     "PlantSlime",
+     4
+    ],
+    [
+     "SheepBall",
+     3
+    ],
+    [
+     "PinkCat",
+     2
+    ]
+   ],
    "deck": [
     "Alpaca",
     "BerryGoat",
@@ -791,6 +861,20 @@
     }
    ],
    "caught": 18,
+   "favCatch": [
+    [
+     "SheepBall",
+     3
+    ],
+    [
+     "PinkCat",
+     1
+    ],
+    [
+     "Kitsunebi",
+     1
+    ]
+   ],
    "deck": [
     "BerryGoat",
     "Deer",
