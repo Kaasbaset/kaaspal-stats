@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-18T16:45:49+00:00",
- "clock": 1858050010000,
+ "savedAt": "2026-12-18T17:01:19+00:00",
+ "clock": 1867349810000,
  "day": 101,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 26520955,
+   "exp": 26550451,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:45:49+00:00",
-   "pals": 256,
+   "lastSeen": "2026-12-18T17:01:19+00:00",
+   "pals": 219,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -69,11 +69,11 @@
      "alpha": false
     }
    ],
-   "caught": 283,
+   "caught": 293,
    "favCatch": [
     [
      "ElecCat",
-     38
+     48
     ],
     [
      "TentacleTurtle",
@@ -212,7 +212,7 @@
    "camps": 3,
    "effigies": 3,
    "spheres": 1268,
-   "crafted": 10812,
+   "crafted": 11047,
    "areas": 42,
    "fastTravel": 47,
    "notes": 10,
@@ -223,11 +223,11 @@
   {
    "name": "Dracule MiGoat",
    "level": 71,
-   "exp": 19929581,
+   "exp": 20619485,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T16:45:49+00:00",
-   "pals": 110,
+   "lastSeen": "2026-12-18T17:01:19+00:00",
+   "pals": 111,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -243,19 +243,19 @@
     "DarkCrow",
     "Werewolf"
    ],
-   "alphas": 28,
+   "alphas": 29,
    "topPals": [
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 70,
+     "level": 71,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 70,
+     "level": 71,
      "lucky": false,
      "alpha": true
     },
@@ -265,6 +265,13 @@
      "level": 70,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Chillet",
+     "id": "WeaselDragon",
+     "level": 70,
+     "lucky": false,
+     "alpha": true
     },
     {
      "name": "Scorpion Man Electric",
@@ -279,16 +286,9 @@
      "level": 69,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Chillet",
-     "id": "WeaselDragon",
-     "level": 69,
-     "lucky": false,
-     "alpha": true
     }
    ],
-   "caught": 116,
+   "caught": 118,
    "favCatch": [
     [
      "SheepBall",
@@ -399,19 +399,19 @@
     "WingGolem"
    ],
    "species": 98,
-   "bosses": 28,
+   "bosses": 29,
    "towers": 4,
    "dungeons": 12,
    "camps": 2,
-   "effigies": 4,
+   "effigies": 5,
    "spheres": 1270,
-   "crafted": 10815,
-   "areas": 49,
+   "crafted": 11042,
+   "areas": 50,
    "fastTravel": 43,
    "notes": 4,
    "npcs": 22,
    "seen": 93,
-   "technologies": 123
+   "technologies": 125
   },
   {
    "name": "Faycal",
@@ -561,7 +561,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1136,
-   "crafted": 10041,
+   "crafted": 10268,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -572,10 +572,10 @@
   {
    "name": "Tiffie",
    "level": 60,
-   "exp": 6871507,
+   "exp": 6884195,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-18T15:38:42+00:00",
+   "online": true,
+   "lastSeen": "2026-12-18T17:01:19+00:00",
    "pals": 65,
    "bestIv": {
     "name": "Vanwyrm",
@@ -711,7 +711,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1278,
-   "crafted": 10878,
+   "crafted": 11113,
    "areas": 37,
    "fastTravel": 29,
    "notes": 2,
@@ -839,7 +839,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 554,
-   "crafted": 6488,
+   "crafted": 6723,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -969,7 +969,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1137,
-   "crafted": 10061,
+   "crafted": 10288,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -979,6 +979,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T17:01:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-18T17:01:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-18T16:30:49+00:00",
    "who": "Dracule MiGoat",
@@ -1326,18 +1338,6 @@
    "who": "Cheesebeast69",
    "kind": "dungeons",
    "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-18T14:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-18T14:00:49+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "level",
-   "text": "reached level 65"
   }
  ],
  "records": {
