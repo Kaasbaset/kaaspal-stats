@@ -1,26 +1,26 @@
 {
- "savedAt": "2026-12-18T17:45:19+00:00",
- "clock": 1893749780000,
+ "savedAt": "2026-12-18T18:00:49+00:00",
+ "clock": 1903050030000,
  "day": 103,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 27509468,
+   "exp": 27581524,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-18T17:32:20+00:00",
-   "pals": 219,
+   "online": true,
+   "lastSeen": "2026-12-18T18:00:49+00:00",
+   "pals": 222,
    "bestIv": {
-    "name": "Chillet",
-    "id": "WeaselDragon",
-    "level": 70,
-    "hp": 100,
-    "atk": 93,
-    "def": 78,
+    "name": "Shark Kid Fire",
+    "id": "SharkKid_Fire",
+    "level": 32,
+    "hp": 81,
+    "atk": 100,
+    "def": 100,
     "lucky": false,
-    "alpha": true
+    "alpha": false
    },
    "lucky": 0,
    "luckyDeck": [],
@@ -69,7 +69,7 @@
      "alpha": false
     }
    ],
-   "caught": 293,
+   "caught": 294,
    "favCatch": [
     [
      "ElecCat",
@@ -192,6 +192,7 @@
     "Serpent",
     "Serpent_Ground",
     "SharkKid",
+    "SharkKid_Fire",
     "SheepBall",
     "SmallYeti",
     "SoldierBee",
@@ -205,28 +206,28 @@
     "WindChimes",
     "WizardOwl"
    ],
-   "species": 119,
+   "species": 120,
    "bosses": 16,
    "towers": 4,
    "dungeons": 16,
    "camps": 3,
    "effigies": 4,
-   "spheres": 1281,
-   "crafted": 11542,
+   "spheres": 1292,
+   "crafted": 11662,
    "areas": 43,
    "fastTravel": 49,
    "notes": 10,
    "npcs": 33,
-   "seen": 119,
+   "seen": 120,
    "technologies": 171
   },
   {
    "name": "Dracule MiGoat",
    "level": 74,
-   "exp": 27086117,
+   "exp": 27331514,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:45:19+00:00",
+   "lastSeen": "2026-12-18T18:00:49+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -409,10 +410,10 @@
    "dungeons": 13,
    "camps": 2,
    "effigies": 2,
-   "spheres": 1283,
-   "crafted": 11537,
-   "areas": 54,
-   "fastTravel": 47,
+   "spheres": 1294,
+   "crafted": 11657,
+   "areas": 55,
+   "fastTravel": 48,
    "notes": 5,
    "npcs": 22,
    "seen": 98,
@@ -565,8 +566,8 @@
    "dungeons": 4,
    "camps": 0,
    "effigies": 1,
-   "spheres": 1149,
-   "crafted": 10763,
+   "spheres": 1160,
+   "crafted": 10883,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -577,10 +578,10 @@
   {
    "name": "Tiffie",
    "level": 61,
-   "exp": 7672295,
+   "exp": 7709131,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:45:19+00:00",
+   "lastSeen": "2026-12-18T18:00:49+00:00",
    "pals": 66,
    "bestIv": {
     "name": "Vanwyrm",
@@ -716,14 +717,14 @@
    "dungeons": 6,
    "camps": 2,
    "effigies": 3,
-   "spheres": 1291,
-   "crafted": 11608,
+   "spheres": 1302,
+   "crafted": 11728,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
    "npcs": 9,
    "seen": 55,
-   "technologies": 86
+   "technologies": 92
   },
   {
    "name": "Bigdollo010",
@@ -844,8 +845,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 3,
-   "spheres": 567,
-   "crafted": 7218,
+   "spheres": 578,
+   "crafted": 7338,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -974,8 +975,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1150,
-   "crafted": 10783,
+   "spheres": 1161,
+   "crafted": 10903,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -985,6 +986,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T18:00:49+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (120 total)"
+  },
   {
    "t": "2026-12-18T17:45:19+00:00",
    "who": "Dracule MiGoat",
@@ -1338,12 +1345,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 4 new species to the Paldeck (108 total)"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
@@ -1450,9 +1451,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 119,
-    "shown": "119 species",
-    "t": "2026-12-18T16:00:49+00:00"
+    "value": 120,
+    "shown": "120 species",
+    "t": "2026-12-18T18:00:49+00:00"
    }
   ]
  },
