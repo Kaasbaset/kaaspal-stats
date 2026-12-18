@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-18T23:30:49+00:00",
- "clock": 2101050010000,
+ "savedAt": "2026-12-18T23:45:49+00:00",
+ "clock": 2110049930000,
  "day": 114,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T23:30:49+00:00",
-   "pals": 249,
+   "lastSeen": "2026-12-18T23:45:49+00:00",
+   "pals": 252,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -73,7 +73,7 @@
      "alpha": true
     }
    ],
-   "caught": 376,
+   "caught": 379,
    "favCatch": [
     [
      "FlameBambi",
@@ -219,24 +219,25 @@
     "WeaselDragon",
     "Werewolf",
     "WhiteMoth",
+    "WhiteTiger",
     "WindChimes",
     "WizardOwl",
     "WoolFox",
     "Yeti"
    ],
-   "species": 134,
+   "species": 135,
    "bosses": 23,
    "towers": 4,
    "dungeons": 19,
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 15978,
+   "crafted": 16250,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
    "npcs": 34,
-   "seen": 134,
+   "seen": 135,
    "technologies": 178
   },
   {
@@ -429,7 +430,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 15973,
+   "crafted": 16245,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -439,12 +440,12 @@
   },
   {
    "name": "Faycal",
-   "level": 70,
-   "exp": 17308209,
+   "level": 71,
+   "exp": 20499841,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T23:30:49+00:00",
-   "pals": 107,
+   "lastSeen": "2026-12-18T23:45:49+00:00",
+   "pals": 108,
    "bestIv": {
     "name": "Female Soldier03",
     "id": "Female_Soldier03",
@@ -460,52 +461,52 @@
     "FlyingManta",
     "ThunderDog"
    ],
-   "alphas": 12,
+   "alphas": 13,
    "topPals": [
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 68,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
-     "level": 68,
+     "level": 70,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 68,
+     "level": 70,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Were Wolf Ice",
      "id": "WereWolf_Ice",
-     "level": 68,
+     "level": 70,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Amaterasu Wolf",
-     "id": "AmaterasuWolf",
-     "level": 67,
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 69,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Thunder Fluffy Bird",
-     "id": "ThunderFluffyBird",
-     "level": 67,
+     "name": "Anubis",
+     "id": "Anubis",
+     "level": 69,
      "lucky": false,
-     "alpha": false
+     "alpha": true
+    },
+    {
+     "name": "Ghost Dragon",
+     "id": "GhostDragon",
+     "level": 69,
+     "lucky": false,
+     "alpha": true
     }
    ],
-   "caught": 121,
+   "caught": 122,
    "favCatch": [
     [
      "RedArmorBird",
@@ -548,6 +549,7 @@
     "FlyingManta",
     "FoxMage",
     "Ganesha",
+    "GhostDragon",
     "Gorilla",
     "GrassGolem",
     "GrassMammoth",
@@ -600,19 +602,19 @@
     "Werewolf_Ice",
     "WoolFox"
    ],
-   "species": 84,
-   "bosses": 11,
+   "species": 85,
+   "bosses": 13,
    "towers": 2,
    "dungeons": 7,
    "camps": 0,
-   "effigies": 2,
+   "effigies": 3,
    "spheres": 1456,
-   "crafted": 15199,
+   "crafted": 15471,
    "areas": 47,
    "fastTravel": 46,
    "notes": 5,
    "npcs": 6,
-   "seen": 78,
+   "seen": 79,
    "technologies": 186
   },
   {
@@ -763,7 +765,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 16044,
+   "crafted": 16316,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -875,7 +877,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 4281,
+   "crafted": 4553,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1003,7 +1005,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 11654,
+   "crafted": 11926,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1133,7 +1135,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 15219,
+   "crafted": 15491,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1143,6 +1145,36 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T23:45:49+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (135 total)"
+  },
+  {
+   "t": "2026-12-18T23:45:49+00:00",
+   "who": "Faycal",
+   "kind": "level",
+   "text": "reached level 71"
+  },
+  {
+   "t": "2026-12-18T23:45:49+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 2 field bosses"
+  },
+  {
+   "t": "2026-12-18T23:45:49+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (85 total)"
+  },
+  {
+   "t": "2026-12-18T23:45:49+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-18T23:30:49+00:00",
    "who": "Cheesebeast69",
@@ -1472,36 +1504,6 @@
    "who": "Cheesebeast69",
    "kind": "level",
    "text": "reached level 78"
-  },
-  {
-   "t": "2026-12-18T21:15:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-18T21:15:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (132 total)"
-  },
-  {
-   "t": "2026-12-18T21:15:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-18T21:15:49+00:00",
-   "who": "Faycal",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-18T21:15:49+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 39"
   }
  ],
  "records": {
@@ -1608,9 +1610,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 134,
-    "shown": "134 species",
-    "t": "2026-12-18T23:30:49+00:00"
+    "value": 135,
+    "shown": "135 species",
+    "t": "2026-12-18T23:45:49+00:00"
    }
   ]
  },
