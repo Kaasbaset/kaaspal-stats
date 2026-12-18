@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-18T11:45:19+00:00",
- "clock": 1677749860000,
- "day": 91,
+ "savedAt": "2026-12-18T12:01:19+00:00",
+ "clock": 1687349860000,
+ "day": 92,
  "server": "Kaaspal",
  "players": [
   {
@@ -186,7 +186,7 @@
    "camps": 2,
    "effigies": 9,
    "spheres": 1116,
-   "crafted": 9118,
+   "crafted": 9172,
    "areas": 35,
    "fastTravel": 37,
    "notes": 8,
@@ -362,7 +362,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1118,
-   "crafted": 9113,
+   "crafted": 9167,
    "areas": 33,
    "fastTravel": 26,
    "notes": 3,
@@ -373,10 +373,10 @@
   {
    "name": "Faycal",
    "level": 62,
-   "exp": 8436119,
+   "exp": 8468896,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-18T11:45:19+00:00",
+   "lastSeen": "2026-12-18T12:01:19+00:00",
    "pals": 77,
    "bestIv": {
     "name": "Female Soldier03",
@@ -394,13 +394,6 @@
    ],
    "alphas": 7,
    "topPals": [
-    {
-     "name": "King Bahamut",
-     "id": "KingBahamut",
-     "level": 58,
-     "lucky": false,
-     "alpha": false
-    },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
@@ -433,6 +426,13 @@
      "name": "Amaterasu Wolf",
      "id": "AmaterasuWolf",
      "level": 53,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Blazehowl",
+     "id": "Manticore",
+     "level": 50,
      "lucky": false,
      "alpha": false
     }
@@ -518,21 +518,21 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 984,
-   "crafted": 8339,
+   "crafted": 8393,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
    "npcs": 6,
    "seen": 57,
-   "technologies": 163
+   "technologies": 165
   },
   {
    "name": "Tiffie",
    "level": 54,
-   "exp": 3785642,
+   "exp": 3791370,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-18T01:22:32+00:00",
+   "online": true,
+   "lastSeen": "2026-12-18T12:01:19+00:00",
    "pals": 49,
    "bestIv": {
     "name": "Chillet",
@@ -657,7 +657,7 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1126,
-   "crafted": 9184,
+   "crafted": 9238,
    "areas": 30,
    "fastTravel": 19,
    "notes": 1,
@@ -787,7 +787,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 985,
-   "crafted": 8359,
+   "crafted": 8413,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -900,7 +900,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 402,
-   "crafted": 4794,
+   "crafted": 4848,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
