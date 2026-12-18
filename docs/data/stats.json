@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-18T19:45:19+00:00",
- "clock": 1965750030000,
- "day": 106,
+ "savedAt": "2026-12-18T20:01:19+00:00",
+ "clock": 1975350020000,
+ "day": 107,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,8 +9,8 @@
    "level": 77,
    "exp": 36852672,
    "guild": "+8",
-   "online": true,
-   "lastSeen": "2026-12-18T19:45:19+00:00",
+   "online": false,
+   "lastSeen": "2026-12-18T19:45:27+00:00",
    "pals": 239,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -226,7 +226,7 @@
    "camps": 3,
    "effigies": 6,
    "spheres": 1444,
-   "crafted": 12209,
+   "crafted": 12231,
    "areas": 46,
    "fastTravel": 52,
    "notes": 10,
@@ -424,7 +424,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1446,
-   "crafted": 12204,
+   "crafted": 12226,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -580,7 +580,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1312,
-   "crafted": 11432,
+   "crafted": 11452,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -733,7 +733,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1454,
-   "crafted": 12275,
+   "crafted": 12297,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
@@ -861,7 +861,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 730,
-   "crafted": 7885,
+   "crafted": 7907,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -991,7 +991,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1313,
-   "crafted": 11452,
+   "crafted": 11472,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1001,19 +1001,19 @@
   },
   {
    "name": "Drumar",
-   "level": 29,
-   "exp": 255614,
+   "level": 30,
+   "exp": 308088,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T19:45:19+00:00",
-   "pals": 8,
+   "lastSeen": "2026-12-18T20:01:19+00:00",
+   "pals": 9,
    "bestIv": {
-    "name": "Incineram",
-    "id": "Baphomet",
-    "level": 27,
-    "hp": 63,
-    "atk": 62,
-    "def": 43,
+    "name": "Foxparks",
+    "id": "Kitsunebi",
+    "level": 30,
+    "hp": 57,
+    "atk": 71,
+    "def": 76,
     "lucky": false,
     "alpha": false
    },
@@ -1021,6 +1021,27 @@
    "luckyDeck": [],
    "alphas": 0,
    "topPals": [
+    {
+     "name": "Incineram",
+     "id": "Baphomet",
+     "level": 30,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Direhowl",
+     "id": "Garm",
+     "level": 30,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Foxparks",
+     "id": "Kitsunebi",
+     "level": 30,
+     "lucky": false,
+     "alpha": false
+    },
     {
      "name": "Samurai Dog",
      "id": "SamuraiDog",
@@ -1036,35 +1057,14 @@
      "alpha": false
     },
     {
-     "name": "Incineram",
-     "id": "Baphomet",
-     "level": 27,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Direhowl",
-     "id": "Garm",
-     "level": 27,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Sparkit",
      "id": "ElecCat",
      "level": 27,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Lamball",
-     "id": "Sheepball",
-     "level": 14,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 8,
+   "caught": 9,
    "favCatch": [
     [
      "SheepBall",
@@ -1083,27 +1083,46 @@
     "Baphomet",
     "ElecCat",
     "Garm",
+    "Kitsunebi",
     "Penguin",
     "SamuraiDog",
     "SheepBall"
    ],
-   "species": 6,
-   "bosses": 1,
+   "species": 7,
+   "bosses": 2,
    "towers": 0,
    "dungeons": 0,
    "camps": 0,
-   "effigies": 1,
+   "effigies": 2,
    "spheres": 152,
-   "crafted": 512,
+   "crafted": 534,
    "areas": 3,
    "fastTravel": 3,
    "notes": 1,
    "npcs": 2,
-   "seen": 6,
-   "technologies": 43
+   "seen": 7,
+   "technologies": 53
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T20:01:19+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 30"
+  },
+  {
+   "t": "2026-12-18T20:01:19+00:00",
+   "who": "Drumar",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-18T20:01:19+00:00",
+   "who": "Drumar",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (7 total)"
+  },
   {
    "t": "2026-12-18T19:45:19+00:00",
    "who": "Drumar",
@@ -1445,24 +1464,6 @@
    "who": "Cheesebeast69",
    "kind": "level",
    "text": "reached level 72"
-  },
-  {
-   "t": "2026-12-18T15:42:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-18T15:42:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (116 total)"
-  },
-  {
-   "t": "2026-12-18T15:42:49+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "level",
-   "text": "reached level 70"
   }
  ],
  "records": {
