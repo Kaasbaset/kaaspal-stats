@@ -259,6 +259,12 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 .mon.lucky{border-color:#ffd84a;background:linear-gradient(180deg,rgb(255 216 74/.16),var(--surface))}
 .mon.lucky .shiny{margin:0 auto 4px}.mon.lucky .shiny img{margin:0}
 @media(prefers-reduced-motion:reduce){.shiny::before,.shiny .sweep::after,.shiny .st{animation:none}.shiny .st{opacity:1;transform:none}}
+
+.rec.lvcard{grid-row:span 2}
+.lvcard ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.lvcard li{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}
+.lvcard .lvn{grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 .95rem Fredoka,sans-serif}
+.lvcard li b{font-size:1rem;margin:0}.lvcard li small{font-size:.75rem}
 </style>
 </head>
 <body>
@@ -594,7 +600,10 @@ function drawRecords() {
   if (!r || !(r.firsts.length + r.best.length)) { el.innerHTML = `<p class="empty">No records yet. They appear after the next update.</p>`; return; }
   const when = t => t ? new Date(t).toLocaleString("en-GB", { day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" }) : "before tracking started";
   let i = 0;
-  el.innerHTML = r.firsts.map(x => `<div class="rec first" style="--i:${i++}"><span class="k">${esc(x.label)}</span><b>${esc(x.who)}</b><small>${when(x.t)}</small></div>`).join("")
+  const lv = r.firsts.filter(x => /^lv\d+$/.test(x.id)), rest = r.firsts.filter(x => !/^lv\d+$/.test(x.id));
+  const lvCard = lv.length ? `<div class="rec first lvcard" style="--i:${i++}"><span class="k">First to hit level</span><ul>${lv.map(x =>
+    `<li><span class="lvn">${x.id.slice(2)}</span><b>${esc(x.who)}</b><small>${when(x.t)}</small></li>`).join("")}</ul></div>` : "";
+  el.innerHTML = lvCard + rest.map(x => `<div class="rec first" style="--i:${i++}"><span class="k">${esc(x.label)}</span><b>${esc(x.who)}</b><small>${when(x.t)}</small></div>`).join("")
     + r.best.map(x => `<div class="rec best" style="--i:${i++}"><span class="k">${esc(x.label)}</span><b>${esc(x.who)}</b><small>${esc(x.shown)} · since ${when(x.t)}</small></div>`).join("");
 }
 async function loadHist() {
