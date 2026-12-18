@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-18T17:30:49+00:00",
- "clock": 1885049820000,
- "day": 102,
+ "savedAt": "2026-12-18T17:45:19+00:00",
+ "clock": 1893749780000,
+ "day": 103,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 27505333,
+   "exp": 27509468,
    "guild": "+8",
-   "online": true,
-   "lastSeen": "2026-12-18T17:30:49+00:00",
+   "online": false,
+   "lastSeen": "2026-12-18T17:32:20+00:00",
    "pals": 219,
    "bestIv": {
     "name": "Chillet",
@@ -211,8 +211,8 @@
    "dungeons": 16,
    "camps": 3,
    "effigies": 4,
-   "spheres": 1268,
-   "crafted": 11511,
+   "spheres": 1281,
+   "crafted": 11542,
    "areas": 43,
    "fastTravel": 49,
    "notes": 10,
@@ -222,12 +222,12 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 73,
-   "exp": 23503136,
+   "level": 74,
+   "exp": 27086117,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:30:49+00:00",
-   "pals": 114,
+   "lastSeen": "2026-12-18T17:45:19+00:00",
+   "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -243,35 +243,42 @@
     "DarkCrow",
     "Werewolf"
    ],
-   "alphas": 29,
+   "alphas": 31,
    "topPals": [
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 72,
+     "level": 74,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 72,
+     "level": 74,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 72,
+     "level": 74,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Suzaku",
      "id": "Suzaku",
-     "level": 71,
+     "level": 73,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Poseidon Orca",
+     "id": "PoseidonOrca",
+     "level": 72,
+     "lucky": false,
+     "alpha": true
     },
     {
      "name": "Chillet",
@@ -279,16 +286,9 @@
      "level": 70,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Scorpion Man Electric",
-     "id": "ScorpionMan_Electric",
-     "level": 70,
-     "lucky": false,
-     "alpha": true
     }
    ],
-   "caught": 121,
+   "caught": 123,
    "favCatch": [
     [
      "SheepBall",
@@ -356,6 +356,8 @@
     "LavaGirl",
     "LazyDragon",
     "LeafMomonga",
+    "LilyQueen",
+    "LilyQueen_Dark",
     "LittleBriarRose",
     "LizardMan",
     "LizardMan_Fire",
@@ -401,19 +403,19 @@
     "WindChimes",
     "WingGolem"
    ],
-   "species": 101,
-   "bosses": 30,
+   "species": 103,
+   "bosses": 33,
    "towers": 4,
-   "dungeons": 12,
+   "dungeons": 13,
    "camps": 2,
    "effigies": 2,
-   "spheres": 1270,
-   "crafted": 11506,
-   "areas": 53,
-   "fastTravel": 46,
+   "spheres": 1283,
+   "crafted": 11537,
+   "areas": 54,
+   "fastTravel": 47,
    "notes": 5,
    "npcs": 22,
-   "seen": 96,
+   "seen": 98,
    "technologies": 126
   },
   {
@@ -563,8 +565,8 @@
    "dungeons": 4,
    "camps": 0,
    "effigies": 1,
-   "spheres": 1136,
-   "crafted": 10732,
+   "spheres": 1149,
+   "crafted": 10763,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -575,10 +577,10 @@
   {
    "name": "Tiffie",
    "level": 61,
-   "exp": 7643750,
+   "exp": 7672295,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T17:30:49+00:00",
+   "lastSeen": "2026-12-18T17:45:19+00:00",
    "pals": 66,
    "bestIv": {
     "name": "Vanwyrm",
@@ -714,14 +716,14 @@
    "dungeons": 6,
    "camps": 2,
    "effigies": 3,
-   "spheres": 1278,
-   "crafted": 11577,
+   "spheres": 1291,
+   "crafted": 11608,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
    "npcs": 9,
    "seen": 55,
-   "technologies": 85
+   "technologies": 86
   },
   {
    "name": "Bigdollo010",
@@ -842,8 +844,8 @@
    "dungeons": 1,
    "camps": 1,
    "effigies": 3,
-   "spheres": 554,
-   "crafted": 7187,
+   "spheres": 567,
+   "crafted": 7218,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -972,8 +974,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1137,
-   "crafted": 10752,
+   "spheres": 1150,
+   "crafted": 10783,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -983,6 +985,36 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T17:45:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 74"
+  },
+  {
+   "t": "2026-12-18T17:45:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated 3 field bosses"
+  },
+  {
+   "t": "2026-12-18T17:45:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (103 total)"
+  },
+  {
+   "t": "2026-12-18T17:45:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
+  {
+   "t": "2026-12-18T17:45:19+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-18T17:30:49+00:00",
    "who": "Dracule MiGoat",
@@ -1312,36 +1344,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Tiffie",
-   "kind": "level",
-   "text": "reached level 59"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Tiffie",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (53 total)"
-  },
-  {
-   "t": "2026-12-18T14:15:19+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "level",
-   "text": "reached level 66"
-  },
-  {
-   "t": "2026-12-18T14:15:19+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (83 total)"
   }
  ],
  "records": {
@@ -1423,10 +1425,10 @@
    {
     "id": "palLevel",
     "label": "Highest level Pal",
-    "who": "Cheesebeast69",
-    "value": 72,
-    "shown": "Anubis Lv 72",
-    "t": "2026-12-18T16:15:49+00:00"
+    "who": "Dracule MiGoat",
+    "value": 74,
+    "shown": "Leaf Momonga Lv 74",
+    "t": "2026-12-18T17:45:19+00:00"
    },
    {
     "id": "iv",
