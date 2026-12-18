@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-17T23:56:09+00:00",
- "clock": 1252712630000,
+ "savedAt": "2026-12-18T00:00:39+00:00",
+ "clock": 1255412770000,
  "day": 69,
  "server": "Kaaspal",
  "players": [
@@ -164,7 +164,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1014,
-   "crafted": 8239,
+   "crafted": 8299,
    "areas": 29,
    "fastTravel": 30,
    "notes": 7,
@@ -175,10 +175,10 @@
   {
    "name": "Faycal",
    "level": 61,
-   "exp": 7199858,
+   "exp": 7258721,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:56:09+00:00",
+   "lastSeen": "2026-12-18T00:00:39+00:00",
    "pals": 78,
    "bestIv": {
     "name": "Female Soldier03",
@@ -303,7 +303,7 @@
    "camps": 0,
    "effigies": 10,
    "spheres": 882,
-   "crafted": 7460,
+   "crafted": 7520,
    "areas": 36,
    "fastTravel": 33,
    "notes": 4,
@@ -314,11 +314,11 @@
   {
    "name": "Dracule MiGoat",
    "level": 58,
-   "exp": 5434828,
+   "exp": 5468023,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:56:09+00:00",
-   "pals": 80,
+   "lastSeen": "2026-12-18T00:00:39+00:00",
+   "pals": 81,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -368,11 +368,11 @@
      "alpha": true
     },
     {
-     "name": "Volcanic Monster",
-     "id": "VolcanicMonster",
+     "name": "Ronin Dark",
+     "id": "Ronin_Dark",
      "level": 56,
      "lucky": false,
-     "alpha": true
+     "alpha": false
     }
    ],
    "caught": 86,
@@ -458,7 +458,7 @@
    "camps": 1,
    "effigies": 7,
    "spheres": 1016,
-   "crafted": 8234,
+   "crafted": 8294,
    "areas": 28,
    "fastTravel": 23,
    "notes": 3,
@@ -469,11 +469,11 @@
   {
    "name": "Tiffie",
    "level": 52,
-   "exp": 3154180,
+   "exp": 3171148,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-17T23:56:09+00:00",
-   "pals": 48,
+   "lastSeen": "2026-12-18T00:00:39+00:00",
+   "pals": 46,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -488,13 +488,6 @@
    "alphas": 6,
    "topPals": [
     {
-     "name": "Ronin Dark",
-     "id": "Ronin_Dark",
-     "level": 56,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Sumo Dog",
      "id": "SumoDog",
      "level": 54,
@@ -505,6 +498,13 @@
      "name": "Ronin Dark",
      "id": "Ronin_Dark",
      "level": 53,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Arsox",
+     "id": "FlameBuffalo",
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
@@ -581,7 +581,7 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1024,
-   "crafted": 8305,
+   "crafted": 8365,
    "areas": 28,
    "fastTravel": 18,
    "notes": 1,
@@ -694,7 +694,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 883,
-   "crafted": 7480,
+   "crafted": 7540,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -792,7 +792,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 300,
-   "crafted": 3915,
+   "crafted": 3975,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
