@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-18T20:01:19+00:00",
- "clock": 1975350020000,
+ "savedAt": "2026-12-18T20:09:19+00:00",
+ "clock": 1980150020000,
  "day": 107,
  "server": "Kaaspal",
  "players": [
@@ -226,7 +226,7 @@
    "camps": 3,
    "effigies": 6,
    "spheres": 1444,
-   "crafted": 12231,
+   "crafted": 12259,
    "areas": 46,
    "fastTravel": 52,
    "notes": 10,
@@ -424,7 +424,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1446,
-   "crafted": 12226,
+   "crafted": 12254,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -580,7 +580,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1312,
-   "crafted": 11452,
+   "crafted": 11480,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -733,7 +733,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1454,
-   "crafted": 12297,
+   "crafted": 12325,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
@@ -861,7 +861,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 730,
-   "crafted": 7907,
+   "crafted": 7935,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -991,7 +991,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1313,
-   "crafted": 11472,
+   "crafted": 11500,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1001,11 +1001,11 @@
   },
   {
    "name": "Drumar",
-   "level": 30,
-   "exp": 308088,
+   "level": 31,
+   "exp": 329022,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T20:01:19+00:00",
+   "lastSeen": "2026-12-18T20:09:19+00:00",
    "pals": 9,
    "bestIv": {
     "name": "Foxparks",
@@ -1095,7 +1095,7 @@
    "camps": 0,
    "effigies": 2,
    "spheres": 152,
-   "crafted": 534,
+   "crafted": 562,
    "areas": 3,
    "fastTravel": 3,
    "notes": 1,
@@ -1105,6 +1105,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T20:09:19+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 31"
+  },
   {
    "t": "2026-12-18T20:01:19+00:00",
    "who": "Drumar",
@@ -1458,12 +1464,6 @@
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-18T15:42:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "level",
-   "text": "reached level 72"
   }
  ],
  "records": {
