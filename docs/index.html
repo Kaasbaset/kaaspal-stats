@@ -265,6 +265,22 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 .lvcard li{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}
 .lvcard .lvn{grid-row:span 2;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 .95rem Fredoka,sans-serif}
 .lvcard li b{font-size:1rem;margin:0}.lvcard li small{font-size:.75rem}
+
+.facts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:14px;background:linear-gradient(120deg,rgb(255 182 39/.18),var(--surface) 60%);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px;min-height:76px}
+.facts .lab{flex:none;font:700 .8rem Fredoka,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-ink);background:var(--accent);border-radius:999px;padding:4px 10px}
+.fact-body{flex:1 1 260px;display:flex;align-items:center;gap:12px;min-width:0}
+.fact-body.in{animation:factin .45s var(--ease) both}
+@keyframes factin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fact-body p{margin:0;font-weight:700;line-height:1.4}
+.fact-body b{color:var(--grass)}
+.fact-pic{width:48px;height:48px;border-radius:50%;background:var(--surface-2);flex:none}
+.fact-ic{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--surface-2);color:var(--accent);flex:none}.fact-ic svg{width:26px;height:26px}
+.fact-nav{flex:none;display:flex;align-items:center;gap:4px}
+.fact-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 1.1rem Fredoka,sans-serif;cursor:pointer}
+.fact-nav button:hover{border-color:var(--accent)}
+.fact-count{font-size:.75rem;font-weight:800;color:var(--dim);min-width:42px;text-align:center}
+@media(max-width:600px){.facts .lab{order:0}.fact-nav{order:1;margin-left:auto}.fact-body{order:2;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.fact-body.in{animation:none}}
 </style>
 </head>
 <body>
@@ -287,6 +303,8 @@ footer{margin:56px 0 40px;color:var(--dim);font-size:.9rem}
 <main class="wrap" id="board">
   <div class="overview" id="overview" aria-label="World overview"></div>
   <div class="statusbar" id="statusbar" aria-live="polite"></div>
+  <div class="facts" id="facts" hidden><span class="lab">Did you know?</span><div class="fact-body" aria-live="polite"></div>
+    <div class="fact-nav"><button type="button" data-step="-1" aria-label="Previous fact">‹</button><span class="fact-count"></span><button type="button" data-step="1" aria-label="Next fact">›</button></div></div>
 
   <div class="layout">
   <section aria-labelledby="lb">
@@ -491,7 +509,7 @@ function draw() {
   document.getElementById("status").textContent = online ? `${online} online now` : "Nobody online";
   document.getElementById("dot").classList.toggle("off", !online);
   document.getElementById("updated").textContent = `Day ${n(data.day)} · world saved ${ago(data.savedAt)}`;
-  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds(); drawStatus(); drawRecords(); drawChart(); drawDeck();
+  drawOverview(); drawTabs(); drawBoard(); drawFeed(); drawGuilds(); drawStatus(); drawRecords(); drawChart(); drawDeck(); drawFacts();
 }
 
 document.getElementById("tabs").addEventListener("click", e => {
@@ -659,8 +677,78 @@ document.addEventListener("click", e => {
   const deck = document.getElementById("deck"); deck.classList.remove("flash"); void deck.offsetWidth; deck.classList.add("flash");
 });
 async function loadDeck() {
-  try { const r = await fetch("data/paldeck.json"); if (r.ok) { DECK = await r.json(); drawDeck(); } } catch {}
+  try { const r = await fetch("data/paldeck.json"); if (r.ok) { DECK = await r.json(); drawDeck(); drawFacts(); } } catch {}
 }
+
+// ---- Did you know? fun facts ----
+let factIdx = 0, factTimer = null, factPaused = false;
+const deckName = id => (DECK || []).find(d => d.id.toLowerCase() === String(id).toLowerCase())?.name || id;
+function buildFacts() {
+  if (!data) return [];
+  const P = data.players, sum = k => P.reduce((a, p) => a + (p[k] || 0), 0);
+  const top = k => [...P].sort((a, b) => (b[k] || 0) - (a[k] || 0))[0];
+  const F = [], add = (text, pal) => F.push({ text, pal });
+  const B = s => `<b>${s}</b>`;
+  add(`Together you have caught ${B(n(sum("caught")))} Pals.`);
+  if (sum("spheres")) add(`The server has crafted ${B(n(sum("spheres")))} Pal Spheres so far.`);
+  if (sum("crafted")) add(`Everyone together has crafted ${B(n(sum("crafted")))} items.`);
+  add(`Together you own ${B(n(sum("pals")))} Pals. That's a lot of mouths to feed.`);
+  if (sum("bosses")) add(`${B(n(sum("bosses")))} field bosses have fallen on this server.`);
+  if (sum("alphas")) add(`The server owns ${B(n(sum("alphas")))} Alpha Pals.`);
+  add(`All players together have earned ${B(n(sum("exp")))} XP.`);
+  add(`This world has seen ${B(n(data.day))} sunrises.`);
+  if (DECK) {
+    const all = new Set(P.flatMap(p => p.deck || []));
+    add(`Together the server has caught ${B(all.size)} of the ${DECK.length} Pals in the Paldeck. ${B(DECK.length - all.size)} nobody has caught yet.`);
+    const solo = DECK.filter(d => P.filter(p => (p.deck || []).includes(d.id)).length === 1);
+    const pick = solo[Math.floor(Math.random() * solo.length)];
+    if (pick) { const who = P.find(p => (p.deck || []).includes(pick.id)); add(`${B(esc(who.name))} is the only one who has caught ${B(esc(pick.name))}.`, pick.id); }
+  }
+  for (const p of P) {
+    const f = (p.favCatch || [])[0];
+    if (f && f[1] >= 5) add(`${B(esc(p.name))} has caught ${B(n(f[1]))} ${esc(deckName(f[0]))}. Maybe a little obsessed?`, f[0]);
+  }
+  const favs = {};
+  for (const p of P) for (const [id, c] of p.favCatch || []) favs[id] = (favs[id] || 0) + c;
+  const most = Object.entries(favs).sort((a, b) => b[1] - a[1])[0];
+  if (most) add(`The most caught Pal on the server is ${B(esc(deckName(most[0])))}, with at least ${B(n(most[1]))} catches.`, most[0]);
+  const t = top("spheres"); if (t?.spheres) add(`${B(esc(t.name))} crafted ${B(n(t.spheres))} Pal Spheres on their own.`);
+  const a = top("areas"); if (a?.areas) add(`${B(esc(a.name))} is the explorer: ${B(a.areas)} areas discovered.`);
+  const tech = top("technologies"); if (tech?.technologies) add(`${B(esc(tech.name))} has unlocked ${B(tech.technologies)} technologies.`);
+  const pals = top("pals"); if (pals?.pals) add(`${B(esc(pals.name))} owns ${B(pals.pals)} Pals all by themselves.`);
+  const strong = P.flatMap(p => (p.topPals || []).map(x => ({ ...x, who: p.name }))).sort((a, b) => b.level - a.level)[0];
+  if (strong) add(`The strongest Pal on the server is ${B(esc(strong.who))}'s ${B(esc(strong.name))} at level ${B(strong.level)}.`, strong.id);
+  const iv = P.filter(p => p.bestIv).map(p => ({ ...p.bestIv, who: p.name, t: p.bestIv.hp + p.bestIv.atk + p.bestIv.def })).sort((a, b) => b.t - a.t)[0];
+  if (iv) add(`The best-bred Pal is ${B(esc(iv.who))}'s ${B(esc(iv.name))} with ${B(iv.t)}/300 talent points.`, iv.id);
+  if (sum("lucky")) add(`Only ${B(sum("lucky"))} Lucky Pal${sum("lucky") === 1 ? " has" : "s have"} been found on the whole server.`);
+  const gap = [...P].sort((a, b) => b.level - a.level);
+  if (gap.length > 1) add(`${B(gap[0].level - gap.at(-1).level)} levels separate ${B(esc(gap[0].name))} and ${B(esc(gap.at(-1).name))}.`);
+  for (let i = F.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [F[i], F[j]] = [F[j], F[i]]; }
+  return F;
+}
+let FACTS = [];
+function showFact(dir = 0) {
+  const box = document.getElementById("facts"); if (!box || !FACTS.length) return;
+  factIdx = (factIdx + dir + FACTS.length) % FACTS.length;
+  const f = FACTS[factIdx], body = box.querySelector(".fact-body");
+  body.classList.remove("in"); void body.offsetWidth;
+  body.innerHTML = `${f.pal ? palPic(f.pal, "fact-pic") : `<span class="fact-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>`}<p>${f.text}</p>`;
+  body.classList.add("in");
+  box.querySelector(".fact-count").textContent = `${factIdx + 1} / ${FACTS.length}`;
+}
+function drawFacts() {
+  const box = document.getElementById("facts"); if (!box) return;
+  FACTS = buildFacts(); factIdx = 0;
+  if (!FACTS.length) { box.hidden = true; return; }
+  box.hidden = false; showFact(0);
+  clearInterval(factTimer);
+  factTimer = setInterval(() => { if (!factPaused && !document.hidden) showFact(1); }, 8000);
+}
+document.getElementById("facts").addEventListener("click", e => {
+  const b = e.target.closest("[data-step]"); if (b) showFact(+b.dataset.step);
+});
+for (const ev of ["mouseenter", "focusin"]) document.getElementById("facts").addEventListener(ev, () => factPaused = true);
+for (const ev of ["mouseleave", "focusout"]) document.getElementById("facts").addEventListener(ev, () => factPaused = false);
 
 async function load(first) {
   try {

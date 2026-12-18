@@ -132,6 +132,7 @@ def records(path):
     crafted = count("CraftItemCount")
     return {
         "caught": sum(caught.values()),
+        "favCatch": [[PALDECK.get(k.lower(), k), n] for k, n in sorted(caught.items(), key=lambda kv: -kv[1])[:3] if n],
         "deck": sorted(PALDECK[k.lower()] for k, n in caught.items() if n and k.lower() in PALDECK),
         "species": sum(1 for n in caught.values() if n),
         "bosses": sum(1 for e in entries("NormalBossDefeatFlag") if val(e["value"])),
