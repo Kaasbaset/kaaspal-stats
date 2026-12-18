@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-18T01:15:09+00:00",
- "clock": 1300112700000,
- "day": 71,
+ "savedAt": "2026-12-18T01:30:51+00:00",
+ "clock": 1309294680000,
+ "day": 72,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 65,
-   "exp": 11328449,
+   "exp": 11578972,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-18T01:15:09+00:00",
-   "pals": 180,
+   "online": false,
+   "lastSeen": "2026-12-18T01:23:36+00:00",
+   "pals": 181,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -69,7 +69,7 @@
      "alpha": true
     }
    ],
-   "caught": 206,
+   "caught": 207,
    "deck": [
     "Alpaca",
     "Anubis",
@@ -172,7 +172,7 @@
    "camps": 2,
    "effigies": 9,
    "spheres": 1115,
-   "crafted": 8938,
+   "crafted": 8994,
    "areas": 35,
    "fastTravel": 37,
    "notes": 8,
@@ -183,11 +183,11 @@
   {
    "name": "Dracule MiGoat",
    "level": 63,
-   "exp": 8879326,
+   "exp": 8913415,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-18T01:15:09+00:00",
-   "pals": 87,
+   "online": false,
+   "lastSeen": "2026-12-18T01:22:23+00:00",
+   "pals": 88,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -248,7 +248,7 @@
      "alpha": true
     }
    ],
-   "caught": 92,
+   "caught": 94,
    "deck": [
     "Alpaca",
     "Baphomet",
@@ -334,7 +334,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1117,
-   "crafted": 8933,
+   "crafted": 8989,
    "areas": 33,
    "fastTravel": 26,
    "notes": 3,
@@ -348,7 +348,7 @@
    "exp": 8191738,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-18T00:29:51+00:00",
+   "lastSeen": "2026-12-18T00:30:15+00:00",
    "pals": 79,
    "bestIv": {
     "name": "Female Soldier03",
@@ -476,7 +476,7 @@
    "camps": 0,
    "effigies": 10,
    "spheres": 983,
-   "crafted": 8159,
+   "crafted": 8215,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -487,11 +487,11 @@
   {
    "name": "Tiffie",
    "level": 54,
-   "exp": 3781599,
+   "exp": 3785642,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-18T01:15:09+00:00",
-   "pals": 48,
+   "online": false,
+   "lastSeen": "2026-12-18T01:22:09+00:00",
+   "pals": 49,
    "bestIv": {
     "name": "Chillet",
     "id": "WeaselDragon",
@@ -601,7 +601,7 @@
    "camps": 1,
    "effigies": 1,
    "spheres": 1125,
-   "crafted": 9004,
+   "crafted": 9060,
    "areas": 30,
    "fastTravel": 19,
    "notes": 1,
@@ -615,7 +615,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:36:44+00:00",
+   "lastSeen": "2026-12-17T02:37:07+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -717,7 +717,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 984,
-   "crafted": 8219,
+   "crafted": 8235,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -728,10 +728,10 @@
   {
    "name": "Bigdollo010",
    "level": 34,
-   "exp": 484262,
+   "exp": 435477,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T21:06:41+00:00",
+   "lastSeen": "2026-12-17T21:07:05+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Lamball",
@@ -816,7 +816,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 401,
-   "crafted": 4614,
+   "crafted": 4670,
    "areas": 9,
    "fastTravel": 10,
    "notes": 2,
@@ -1283,9 +1283,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 180,
-    "shown": "180 Pals",
-    "t": "2026-12-18T01:15:09+00:00"
+    "value": 181,
+    "shown": "181 Pals",
+    "t": "2026-12-18T01:30:51+00:00"
    },
    {
     "id": "species",
