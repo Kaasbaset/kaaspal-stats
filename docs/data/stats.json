@@ -1,17 +1,17 @@
 {
- "savedAt": "2026-12-18T18:15:19+00:00",
- "clock": 1911749800000,
+ "savedAt": "2026-12-18T18:30:49+00:00",
+ "clock": 1921050030000,
  "day": 104,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
-   "level": 74,
-   "exp": 27854018,
+   "level": 75,
+   "exp": 28546633,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T18:15:19+00:00",
-   "pals": 222,
+   "lastSeen": "2026-12-18T18:30:48+00:00",
+   "pals": 226,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -34,6 +34,13 @@
      "alpha": true
     },
     {
+     "name": "Leaf Momonga",
+     "id": "LeafMomonga",
+     "level": 71,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
      "level": 71,
@@ -46,13 +53,6 @@
      "level": 71,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Leaf Momonga",
-     "id": "LeafMomonga",
-     "level": 70,
-     "lucky": false,
-     "alpha": false
     },
     {
      "name": "Chillet",
@@ -69,7 +69,7 @@
      "alpha": false
     }
    ],
-   "caught": 296,
+   "caught": 300,
    "favCatch": [
     [
      "ElecCat",
@@ -147,9 +147,11 @@
     "Hedgehog",
     "Hedgehog_Ice",
     "HerculesBeetle",
+    "IceCrocodile",
     "IceDeer",
     "IceFox",
     "IceNarwhal",
+    "IceSeal",
     "JellyfishFairy",
     "JetDragon",
     "Kelpie",
@@ -158,6 +160,7 @@
     "KingBahamut",
     "Kirin",
     "Kitsunebi",
+    "Kitsunebi_Ice",
     "LavaGirl",
     "LazyCatfish",
     "LazyDragon",
@@ -202,24 +205,25 @@
     "TentacleTurtle",
     "ThunderBird",
     "VioletFairy",
+    "VolcanicMonster_Ice",
     "WeaselDragon",
     "Werewolf",
     "WindChimes",
     "WizardOwl"
    ],
-   "species": 121,
+   "species": 125,
    "bosses": 16,
    "towers": 4,
    "dungeons": 16,
    "camps": 3,
    "effigies": 4,
    "spheres": 1292,
-   "crafted": 11697,
+   "crafted": 11764,
    "areas": 43,
-   "fastTravel": 49,
+   "fastTravel": 50,
    "notes": 10,
    "npcs": 33,
-   "seen": 121,
+   "seen": 125,
    "technologies": 172
   },
   {
@@ -412,7 +416,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1294,
-   "crafted": 11692,
+   "crafted": 11759,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -568,7 +572,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1160,
-   "crafted": 10918,
+   "crafted": 10985,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -579,10 +583,10 @@
   {
    "name": "Tiffie",
    "level": 61,
-   "exp": 7738548,
+   "exp": 7776929,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T18:15:19+00:00",
+   "lastSeen": "2026-12-18T18:30:48+00:00",
    "pals": 66,
    "bestIv": {
     "name": "Vanwyrm",
@@ -620,13 +624,6 @@
      "alpha": false
     },
     {
-     "name": "Jormuntide",
-     "id": "Umihebi",
-     "level": 61,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
      "level": 61,
@@ -636,6 +633,13 @@
     {
      "name": "Arsox",
      "id": "FlameBuffalo",
+     "level": 54,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Vanwyrm Cryst",
+     "id": "BirdDragon_Ice",
      "level": 54,
      "lucky": false,
      "alpha": false
@@ -719,13 +723,13 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1302,
-   "crafted": 11763,
+   "crafted": 11827,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
    "npcs": 9,
    "seen": 55,
-   "technologies": 92
+   "technologies": 93
   },
   {
    "name": "Bigdollo010",
@@ -847,7 +851,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 578,
-   "crafted": 7373,
+   "crafted": 7437,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -977,7 +981,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1161,
-   "crafted": 10938,
+   "crafted": 11005,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -987,11 +991,11 @@
   },
   {
    "name": "Drumar",
-   "level": 2,
-   "exp": 150,
+   "level": 18,
+   "exp": 42858,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T18:15:19+00:00",
+   "lastSeen": "2026-12-18T18:30:48+00:00",
    "pals": 0,
    "bestIv": null,
    "lucky": 0,
@@ -1008,16 +1012,34 @@
    "camps": 0,
    "effigies": 0,
    "spheres": 0,
-   "crafted": 0,
+   "crafted": 64,
    "areas": 1,
    "fastTravel": 0,
    "notes": 0,
    "npcs": 1,
    "seen": 0,
-   "technologies": 5
+   "technologies": 14
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T18:30:49+00:00",
+   "who": "Cheesebeast69",
+   "kind": "level",
+   "text": "reached level 75"
+  },
+  {
+   "t": "2026-12-18T18:30:49+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 4 new species to the Paldeck (125 total)"
+  },
+  {
+   "t": "2026-12-18T18:30:49+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 18"
+  },
   {
    "t": "2026-12-18T18:15:19+00:00",
    "who": "Cheesebeast69",
@@ -1359,24 +1381,6 @@
    "who": "Tiffie",
    "kind": "level",
    "text": "reached level 60"
-  },
-  {
-   "t": "2026-12-18T14:45:49+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated 2 field bosses"
-  },
-  {
-   "t": "2026-12-18T14:45:49+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (29 total)"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "level",
-   "text": "reached level 70"
   }
  ],
  "records": {
@@ -1483,9 +1487,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 121,
-    "shown": "121 species",
-    "t": "2026-12-18T18:15:19+00:00"
+    "value": 125,
+    "shown": "125 species",
+    "t": "2026-12-18T18:30:49+00:00"
    }
   ]
  },
