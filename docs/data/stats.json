@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-18T20:09:19+00:00",
- "clock": 1980150020000,
- "day": 107,
+ "savedAt": "2026-12-18T20:15:49+00:00",
+ "clock": 1984050040000,
+ "day": 108,
  "server": "Kaaspal",
  "players": [
   {
@@ -226,7 +226,7 @@
    "camps": 3,
    "effigies": 6,
    "spheres": 1444,
-   "crafted": 12259,
+   "crafted": 12260,
    "areas": 46,
    "fastTravel": 52,
    "notes": 10,
@@ -424,7 +424,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1446,
-   "crafted": 12254,
+   "crafted": 12255,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -580,7 +580,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1312,
-   "crafted": 11480,
+   "crafted": 11481,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -733,7 +733,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1454,
-   "crafted": 12325,
+   "crafted": 12326,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
@@ -861,7 +861,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 730,
-   "crafted": 7935,
+   "crafted": 7936,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -991,7 +991,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1313,
-   "crafted": 11500,
+   "crafted": 11501,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1002,10 +1002,10 @@
   {
    "name": "Drumar",
    "level": 31,
-   "exp": 329022,
+   "exp": 329841,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T20:09:19+00:00",
+   "lastSeen": "2026-12-18T20:15:49+00:00",
    "pals": 9,
    "bestIv": {
     "name": "Foxparks",
@@ -1095,13 +1095,13 @@
    "camps": 0,
    "effigies": 2,
    "spheres": 152,
-   "crafted": 562,
+   "crafted": 563,
    "areas": 3,
    "fastTravel": 3,
    "notes": 1,
    "npcs": 2,
    "seen": 7,
-   "technologies": 53
+   "technologies": 55
   }
  ],
  "feed": [
