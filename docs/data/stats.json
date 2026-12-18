@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-18T18:00:49+00:00",
- "clock": 1903050030000,
- "day": 103,
+ "savedAt": "2026-12-18T18:15:19+00:00",
+ "clock": 1911749800000,
+ "day": 104,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 74,
-   "exp": 27581524,
+   "exp": 27854018,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T18:00:49+00:00",
+   "lastSeen": "2026-12-18T18:15:19+00:00",
    "pals": 222,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -69,7 +69,7 @@
      "alpha": false
     }
    ],
-   "caught": 294,
+   "caught": 296,
    "favCatch": [
     [
      "ElecCat",
@@ -102,6 +102,7 @@
     "Carbunclo",
     "CatBat",
     "CatMage",
+    "ChickenPal",
     "ClioneTwins",
     "CloverFairy",
     "ColorfulBird",
@@ -206,28 +207,28 @@
     "WindChimes",
     "WizardOwl"
    ],
-   "species": 120,
+   "species": 121,
    "bosses": 16,
    "towers": 4,
    "dungeons": 16,
    "camps": 3,
    "effigies": 4,
    "spheres": 1292,
-   "crafted": 11662,
+   "crafted": 11697,
    "areas": 43,
    "fastTravel": 49,
    "notes": 10,
    "npcs": 33,
-   "seen": 120,
-   "technologies": 171
+   "seen": 121,
+   "technologies": 172
   },
   {
    "name": "Dracule MiGoat",
    "level": 74,
-   "exp": 27331514,
+   "exp": 27810198,
    "guild": "+8",
-   "online": true,
-   "lastSeen": "2026-12-18T18:00:49+00:00",
+   "online": false,
+   "lastSeen": "2026-12-18T18:12:55+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -411,9 +412,9 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1294,
-   "crafted": 11657,
-   "areas": 55,
-   "fastTravel": 48,
+   "crafted": 11692,
+   "areas": 56,
+   "fastTravel": 49,
    "notes": 5,
    "npcs": 22,
    "seen": 98,
@@ -567,7 +568,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1160,
-   "crafted": 10883,
+   "crafted": 10918,
    "areas": 36,
    "fastTravel": 33,
    "notes": 5,
@@ -578,10 +579,10 @@
   {
    "name": "Tiffie",
    "level": 61,
-   "exp": 7709131,
+   "exp": 7738548,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-18T18:00:49+00:00",
+   "lastSeen": "2026-12-18T18:15:19+00:00",
    "pals": 66,
    "bestIv": {
     "name": "Vanwyrm",
@@ -718,7 +719,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1302,
-   "crafted": 11728,
+   "crafted": 11763,
    "areas": 37,
    "fastTravel": 29,
    "notes": 3,
@@ -846,7 +847,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 578,
-   "crafted": 7338,
+   "crafted": 7373,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -976,16 +977,59 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1161,
-   "crafted": 10903,
+   "crafted": 10938,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
    "npcs": 11,
    "seen": 31,
    "technologies": 152
+  },
+  {
+   "name": "Drumar",
+   "level": 2,
+   "exp": 150,
+   "guild": "+8",
+   "online": true,
+   "lastSeen": "2026-12-18T18:15:19+00:00",
+   "pals": 0,
+   "bestIv": null,
+   "lucky": 0,
+   "luckyDeck": [],
+   "alphas": 0,
+   "topPals": [],
+   "caught": 0,
+   "favCatch": [],
+   "deck": [],
+   "species": 0,
+   "bosses": 0,
+   "towers": 0,
+   "dungeons": 0,
+   "camps": 0,
+   "effigies": 0,
+   "spheres": 0,
+   "crafted": 0,
+   "areas": 1,
+   "fastTravel": 0,
+   "notes": 0,
+   "npcs": 1,
+   "seen": 0,
+   "technologies": 5
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-18T18:15:19+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (121 total)"
+  },
+  {
+   "t": "2026-12-18T18:15:19+00:00",
+   "who": "Drumar",
+   "kind": "join",
+   "text": "joined the server"
+  },
   {
    "t": "2026-12-18T18:00:49+00:00",
    "who": "Cheesebeast69",
@@ -1333,18 +1377,6 @@
    "who": "Cheesebeast69",
    "kind": "level",
    "text": "reached level 70"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T14:30:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (108 total)"
   }
  ],
  "records": {
@@ -1451,9 +1483,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 120,
-    "shown": "120 species",
-    "t": "2026-12-18T18:00:49+00:00"
+    "value": 121,
+    "shown": "121 species",
+    "t": "2026-12-18T18:15:19+00:00"
    }
   ]
  },
@@ -1464,6 +1496,7 @@
     "Bigdollo010",
     "Cheesebeast69",
     "Dracule MiGoat",
+    "Drumar",
     "Faycal",
     "KoldFang",
     "Tiffie"
