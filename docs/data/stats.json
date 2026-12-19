@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T17:45:44+00:00",
- "clock": 2757762830000,
- "day": 148,
+ "savedAt": "2026-12-19T18:00:44+00:00",
+ "clock": 2766762790000,
+ "day": 149,
  "server": "Kaaspal",
  "players": [
   {
@@ -649,11 +649,11 @@
   {
    "name": "Tiffie",
    "level": 68,
-   "exp": 15227287,
+   "exp": 15603168,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T17:45:44+00:00",
-   "pals": 92,
+   "lastSeen": "2026-12-19T18:00:44+00:00",
+   "pals": 93,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -711,7 +711,7 @@
      "alpha": true
     }
    ],
-   "caught": 91,
+   "caught": 92,
    "favCatch": [
     [
      "Umihebi_Fire",
@@ -785,9 +785,10 @@
     "WeaselDragon_Fire",
     "WhiteMoth",
     "WhiteMoth_Neutral",
+    "WindChimes",
     "WizardOwl"
    ],
-   "species": 60,
+   "species": 61,
    "bosses": 12,
    "towers": 3,
    "dungeons": 7,
@@ -796,10 +797,10 @@
    "spheres": 1598,
    "crafted": 24741,
    "areas": 52,
-   "fastTravel": 38,
+   "fastTravel": 39,
    "notes": 4,
    "npcs": 9,
-   "seen": 60,
+   "seen": 61,
    "technologies": 94
   },
   {
@@ -1184,6 +1185,12 @@
  ],
  "feed": [
   {
+   "t": "2026-12-19T18:00:44+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (61 total)"
+  },
+  {
    "t": "2026-12-19T15:30:44+00:00",
    "who": "Bigdollo010",
    "kind": "level",
@@ -1536,12 +1543,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T10:00:44+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 80"
   }
  ],
  "records": {
