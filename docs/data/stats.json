@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T09:30:44+00:00",
- "clock": 2460762680000,
+ "savedAt": "2026-12-19T09:45:44+00:00",
+ "clock": 2469762960000,
  "day": 133,
  "server": "Kaaspal",
  "players": [
@@ -236,7 +236,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 20572,
+   "crafted": 20580,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
@@ -247,10 +247,10 @@
   {
    "name": "Faycal",
    "level": 77,
-   "exp": 35673231,
+   "exp": 36239131,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T09:30:44+00:00",
+   "lastSeen": "2026-12-19T09:45:44+00:00",
    "pals": 111,
    "bestIv": {
     "name": "Female Soldier03",
@@ -273,7 +273,7 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     },
@@ -301,14 +301,14 @@
     {
      "name": "Jet Dragon",
      "id": "JetDragon",
-     "level": 73,
+     "level": 74,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Octopus Girl Neutral",
      "id": "OctopusGirl_Neutral",
-     "level": 73,
+     "level": 74,
      "lucky": true,
      "alpha": true
     }
@@ -419,13 +419,13 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1456,
-   "crafted": 19793,
+   "crafted": 19801,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
    "npcs": 6,
    "seen": 82,
-   "technologies": 189
+   "technologies": 190
   },
   {
    "name": "Dracule MiGoat",
@@ -617,7 +617,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 20567,
+   "crafted": 20575,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -627,11 +627,11 @@
   },
   {
    "name": "Tiffie",
-   "level": 63,
-   "exp": 9579944,
+   "level": 64,
+   "exp": 9931374,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-18T23:28:48+00:00",
+   "online": true,
+   "lastSeen": "2026-12-19T09:45:44+00:00",
    "pals": 89,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -769,11 +769,11 @@
    "species": 60,
    "bosses": 11,
    "towers": 2,
-   "dungeons": 6,
+   "dungeons": 7,
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 20638,
+   "crafted": 20646,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -885,7 +885,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 8875,
+   "crafted": 8883,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1013,7 +1013,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 16248,
+   "crafted": 16256,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1143,7 +1143,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 19813,
+   "crafted": 19821,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1153,6 +1153,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T09:45:44+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 64"
+  },
+  {
+   "t": "2026-12-19T09:45:44+00:00",
+   "who": "Tiffie",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-19T02:00:49+00:00",
    "who": "Cheesebeast69",
@@ -1500,18 +1512,6 @@
    "who": "Faycal",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (77 total)"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
