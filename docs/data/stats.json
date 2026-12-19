@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T09:45:44+00:00",
- "clock": 2469762960000,
- "day": 133,
+ "savedAt": "2026-12-19T10:00:44+00:00",
+ "clock": 2478762900000,
+ "day": 134,
  "server": "Kaaspal",
  "players": [
   {
@@ -236,7 +236,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 20580,
+   "crafted": 20685,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
@@ -246,12 +246,12 @@
   },
   {
    "name": "Faycal",
-   "level": 77,
-   "exp": 36239131,
+   "level": 80,
+   "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T09:45:44+00:00",
-   "pals": 111,
+   "lastSeen": "2026-12-19T10:00:44+00:00",
+   "pals": 113,
    "bestIv": {
     "name": "Female Soldier03",
     "id": "Female_Soldier03",
@@ -262,33 +262,48 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 3,
+   "lucky": 4,
    "luckyDeck": [
     "FlyingManta",
     "OctopusGirl_Neutral",
+    "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 16,
+   "alphas": 17,
    "topPals": [
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 76,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 75,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 75,
+     "level": 78,
      "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Jet Dragon",
+     "id": "JetDragon",
+     "level": 77,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Octopus Girl Neutral",
+     "id": "OctopusGirl_Neutral",
+     "level": 77,
+     "lucky": true,
      "alpha": true
     },
     {
@@ -297,23 +312,9 @@
      "level": 74,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
-     "level": 74,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Octopus Girl Neutral",
-     "id": "OctopusGirl_Neutral",
-     "level": 74,
-     "lucky": true,
-     "alpha": true
     }
    ],
-   "caught": 125,
+   "caught": 127,
    "favCatch": [
     [
      "RedArmorBird",
@@ -394,6 +395,7 @@
     "QueenBee",
     "RaijinDaughter",
     "RedArmorBird",
+    "RedFlowerBird",
     "Ronin",
     "SamuraiDog",
     "ScorpionMan",
@@ -401,6 +403,7 @@
     "SheepBall",
     "SkyDragon",
     "SmallArmadillo",
+    "Suzaku_Water",
     "SweetsSheep",
     "ThunderDog",
     "ThunderFluffyBird",
@@ -412,19 +415,19 @@
     "Werewolf_Ice",
     "WoolFox"
    ],
-   "species": 88,
+   "species": 90,
    "bosses": 19,
    "towers": 2,
    "dungeons": 8,
    "camps": 0,
-   "effigies": 5,
+   "effigies": 6,
    "spheres": 1456,
-   "crafted": 19801,
+   "crafted": 19906,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
    "npcs": 6,
-   "seen": 82,
+   "seen": 84,
    "technologies": 190
   },
   {
@@ -617,7 +620,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 20575,
+   "crafted": 20680,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -628,10 +631,10 @@
   {
    "name": "Tiffie",
    "level": 64,
-   "exp": 9931374,
+   "exp": 10154273,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T09:45:44+00:00",
+   "lastSeen": "2026-12-19T10:00:44+00:00",
    "pals": 89,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -648,18 +651,18 @@
    "alphas": 10,
    "topPals": [
     {
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 64,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Grass Rabbit Man",
      "id": "GrassRabbitMan",
      "level": 63,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Helzephyr",
-     "id": "HadesBird",
-     "level": 63,
-     "lucky": false,
-     "alpha": false
     },
     {
      "name": "Umihebi Fire",
@@ -773,9 +776,9 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 20646,
-   "areas": 44,
-   "fastTravel": 32,
+   "crafted": 20751,
+   "areas": 48,
+   "fastTravel": 35,
    "notes": 3,
    "npcs": 9,
    "seen": 60,
@@ -885,7 +888,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 8883,
+   "crafted": 8988,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1013,7 +1016,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 16256,
+   "crafted": 16361,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1143,7 +1146,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 19821,
+   "crafted": 19926,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1153,6 +1156,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T10:00:44+00:00",
+   "who": "Faycal",
+   "kind": "level",
+   "text": "reached level 80"
+  },
+  {
+   "t": "2026-12-19T10:00:44+00:00",
+   "who": "Faycal",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-19T10:00:44+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (90 total)"
+  },
+  {
+   "t": "2026-12-19T10:00:44+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-19T09:45:44+00:00",
    "who": "Tiffie",
@@ -1488,30 +1515,6 @@
    "who": "Cheesebeast69",
    "kind": "level",
    "text": "reached level 79"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "bosses",
-   "text": "defeated 4 field bosses"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 67"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Faycal",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
