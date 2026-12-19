@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T02:00:49+00:00",
- "clock": 2191050000000,
+ "savedAt": "2026-12-19T02:15:19+00:00",
+ "clock": 2199750000000,
  "day": 119,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T02:00:49+00:00",
-   "pals": 246,
+   "lastSeen": "2026-12-19T02:15:19+00:00",
+   "pals": 250,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -74,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 390,
+   "caught": 394,
    "favCatch": [
     [
      "FlameBambi",
@@ -86,7 +86,7 @@
     ],
     [
      "Umihebi_Fire",
-     13
+     17
     ]
    ],
    "deck": [
@@ -236,13 +236,13 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 19942,
+   "crafted": 20289,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
    "npcs": 34,
    "seen": 138,
-   "technologies": 182
+   "technologies": 183
   },
   {
    "name": "Faycal",
@@ -419,7 +419,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1456,
-   "crafted": 19163,
+   "crafted": 19510,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -617,7 +617,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 19937,
+   "crafted": 20284,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -773,7 +773,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 20008,
+   "crafted": 20355,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -885,7 +885,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 8245,
+   "crafted": 8592,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1013,7 +1013,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 15618,
+   "crafted": 15965,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1143,7 +1143,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 19183,
+   "crafted": 19530,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
