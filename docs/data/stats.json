@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T18:00:44+00:00",
- "clock": 2766762790000,
+ "savedAt": "2026-12-19T18:15:44+00:00",
+ "clock": 2775762870000,
  "day": 149,
  "server": "Kaaspal",
  "players": [
@@ -648,12 +648,12 @@
   },
   {
    "name": "Tiffie",
-   "level": 68,
-   "exp": 15603168,
+   "level": 69,
+   "exp": 15970259,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T18:00:44+00:00",
-   "pals": 93,
+   "lastSeen": "2026-12-19T18:15:44+00:00",
+   "pals": 94,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -697,21 +697,21 @@
      "alpha": false
     },
     {
-     "name": "Helzephyr",
-     "id": "HadesBird",
+     "name": "Ronin Dark",
+     "id": "Ronin_Dark",
      "level": 67,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Grass Rabbit Man",
-     "id": "GrassRabbitMan",
-     "level": 66,
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 67,
      "lucky": false,
-     "alpha": true
+     "alpha": false
     }
    ],
-   "caught": 92,
+   "caught": 93,
    "favCatch": [
     [
      "Umihebi_Fire",
@@ -769,6 +769,7 @@
     "Penguin",
     "PinkCat",
     "PlantSlime",
+    "RedArmorBird",
     "Ronin",
     "Ronin_Dark",
     "SamuraiDog",
@@ -788,7 +789,7 @@
     "WindChimes",
     "WizardOwl"
    ],
-   "species": 61,
+   "species": 62,
    "bosses": 12,
    "towers": 3,
    "dungeons": 7,
@@ -796,12 +797,12 @@
    "effigies": 3,
    "spheres": 1598,
    "crafted": 24741,
-   "areas": 52,
+   "areas": 53,
    "fastTravel": 39,
    "notes": 4,
    "npcs": 9,
-   "seen": 61,
-   "technologies": 94
+   "seen": 62,
+   "technologies": 96
   },
   {
    "name": "Drumar",
@@ -1185,6 +1186,18 @@
  ],
  "feed": [
   {
+   "t": "2026-12-19T18:15:44+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 69"
+  },
+  {
+   "t": "2026-12-19T18:15:44+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (62 total)"
+  },
+  {
    "t": "2026-12-19T18:00:44+00:00",
    "who": "Tiffie",
    "kind": "species",
@@ -1531,18 +1544,6 @@
    "who": "Tiffie",
    "kind": "level",
    "text": "reached level 65"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-19T10:15:14+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
