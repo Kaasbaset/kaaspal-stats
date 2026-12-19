@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T13:45:14+00:00",
- "clock": 2613462860000,
+ "savedAt": "2026-12-19T14:00:44+00:00",
+ "clock": 2622762780000,
  "day": 141,
  "server": "Kaaspal",
  "players": [
@@ -248,7 +248,7 @@
    "camps": 4,
    "effigies": 3,
    "spheres": 1588,
-   "crafted": 24139,
+   "crafted": 24201,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
@@ -437,7 +437,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 23360,
+   "crafted": 23422,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -638,7 +638,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 24134,
+   "crafted": 24196,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -794,7 +794,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 24205,
+   "crafted": 24267,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -906,7 +906,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 296,
-   "crafted": 12442,
+   "crafted": 12504,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -916,12 +916,12 @@
   },
   {
    "name": "Bigdollo010",
-   "level": 52,
-   "exp": 3166814,
+   "level": 53,
+   "exp": 3264832,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T13:45:14+00:00",
-   "pals": 42,
+   "lastSeen": "2026-12-19T14:00:44+00:00",
+   "pals": 44,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
@@ -981,7 +981,7 @@
      "alpha": false
     }
    ],
-   "caught": 42,
+   "caught": 44,
    "favCatch": [
     [
      "SheepBall",
@@ -1021,28 +1021,30 @@
     "NightFox",
     "PinkCat",
     "PinkLizard",
+    "RedArmorBird",
     "SakuraSaurus",
     "Serpent",
     "SharkKid_Fire",
     "SheepBall",
     "SweetsSheep",
     "ThunderBird",
+    "VolcanoDragon",
     "WeaselDragon",
     "WingGolem"
    ],
-   "species": 32,
+   "species": 34,
    "bosses": 7,
    "towers": 2,
    "dungeons": 3,
    "camps": 1,
    "effigies": 5,
    "spheres": 874,
-   "crafted": 19815,
-   "areas": 20,
-   "fastTravel": 22,
+   "crafted": 19877,
+   "areas": 22,
+   "fastTravel": 24,
    "notes": 5,
-   "npcs": 9,
-   "seen": 32,
+   "npcs": 10,
+   "seen": 34,
    "technologies": 25
   },
   {
@@ -1167,7 +1169,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 23380,
+   "crafted": 23442,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1177,6 +1179,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T14:00:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "level",
+   "text": "reached level 53"
+  },
+  {
+   "t": "2026-12-19T14:00:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (34 total)"
+  },
   {
    "t": "2026-12-19T13:45:14+00:00",
    "who": "Cheesebeast69",
@@ -1524,18 +1538,6 @@
    "who": "Tiffie",
    "kind": "dungeons",
    "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-19T02:00:49+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T01:45:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (138 total)"
   }
  ],
  "records": {
