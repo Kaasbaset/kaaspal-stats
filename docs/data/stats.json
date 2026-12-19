@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T21:30:44+00:00",
- "clock": 2893062800000,
- "day": 155,
+ "savedAt": "2026-12-19T21:45:14+00:00",
+ "clock": 2901462780000,
+ "day": 156,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T13:37:48+00:00",
+   "lastSeen": "2026-12-19T13:38:18+00:00",
    "pals": 257,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -262,7 +262,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T12:01:54+00:00",
+   "lastSeen": "2026-12-19T12:02:24+00:00",
    "pals": 113,
    "bestIv": {
     "name": "Female Soldier03",
@@ -451,7 +451,7 @@
    "exp": 29597280,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T12:12:26+00:00",
+   "lastSeen": "2026-12-19T12:12:56+00:00",
    "pals": 119,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -652,7 +652,7 @@
    "exp": 17158769,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T18:22:17+00:00",
+   "lastSeen": "2026-12-19T18:22:47+00:00",
    "pals": 94,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -810,7 +810,7 @@
    "exp": 4538550,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T13:35:47+00:00",
+   "lastSeen": "2026-12-19T13:36:17+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -922,7 +922,7 @@
    "exp": 3615812,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T15:31:44+00:00",
+   "lastSeen": "2026-12-19T15:32:14+00:00",
    "pals": 53,
    "bestIv": {
     "name": "Wing Golem",
@@ -1059,7 +1059,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:37:24+00:00",
+   "lastSeen": "2026-12-17T02:37:54+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
