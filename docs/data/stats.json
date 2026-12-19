@@ -1,16 +1,16 @@
 {
- "savedAt": "2026-12-19T12:15:14+00:00",
- "clock": 2559462850000,
- "day": 138,
+ "savedAt": "2026-12-19T12:30:44+00:00",
+ "clock": 2568762790000,
+ "day": 139,
  "server": "Kaaspal",
  "players": [
   {
    "name": "Cheesebeast69",
    "level": 80,
    "exp": 45859908,
-   "guild": "+8",
-   "online": true,
-   "lastSeen": "2026-12-19T12:15:14+00:00",
+   "guild": "Cheesepal",
+   "online": false,
+   "lastSeen": "2026-12-19T12:28:50+00:00",
    "pals": 262,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -247,9 +247,9 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1588,
-   "crafted": 21567,
-   "areas": 52,
-   "fastTravel": 60,
+   "crafted": 21673,
+   "areas": 54,
+   "fastTravel": 61,
    "notes": 10,
    "npcs": 35,
    "seen": 149,
@@ -259,7 +259,7 @@
    "name": "Faycal",
    "level": 80,
    "exp": 45859908,
-   "guild": "+8",
+   "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-19T12:02:24+00:00",
    "pals": 113,
@@ -436,7 +436,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 20788,
+   "crafted": 20894,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -448,7 +448,7 @@
    "name": "Dracule MiGoat",
    "level": 75,
    "exp": 29597280,
-   "guild": "+8",
+   "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-19T12:12:56+00:00",
    "pals": 119,
@@ -637,7 +637,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 21562,
+   "crafted": 21668,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -649,7 +649,7 @@
    "name": "Tiffie",
    "level": 68,
    "exp": 15224704,
-   "guild": "+8",
+   "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-19T11:43:32+00:00",
    "pals": 92,
@@ -793,7 +793,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 21629,
+   "crafted": 21739,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -803,16 +803,16 @@
   },
   {
    "name": "Drumar",
-   "level": 52,
-   "exp": 3020724,
-   "guild": "+8",
+   "level": 53,
+   "exp": 3329763,
+   "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T12:15:14+00:00",
+   "lastSeen": "2026-12-19T12:30:44+00:00",
    "pals": 12,
    "bestIv": {
     "name": "Leaf Momonga",
     "id": "LeafMomonga",
-    "level": 51,
+    "level": 52,
     "hp": 67,
     "atk": 95,
     "def": 87,
@@ -833,21 +833,21 @@
     {
      "name": "Direhowl",
      "id": "Garm",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
@@ -905,22 +905,22 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 9866,
-   "areas": 23,
-   "fastTravel": 14,
+   "crafted": 9976,
+   "areas": 24,
+   "fastTravel": 15,
    "notes": 3,
-   "npcs": 13,
+   "npcs": 15,
    "seen": 15,
    "technologies": 86
   },
   {
    "name": "Bigdollo010",
-   "level": 45,
-   "exp": 1509806,
-   "guild": "+8",
+   "level": 46,
+   "exp": 1701588,
+   "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T12:15:14+00:00",
-   "pals": 35,
+   "lastSeen": "2026-12-19T12:30:44+00:00",
+   "pals": 36,
    "bestIv": {
     "name": "Lamball",
     "id": "Sheepball",
@@ -940,14 +940,21 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 43,
+     "level": 44,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Sakura Saurus",
+     "id": "SakuraSaurus",
+     "level": 44,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Thunder Bird",
      "id": "ThunderBird",
-     "level": 43,
+     "level": 44,
      "lucky": false,
      "alpha": false
     },
@@ -959,9 +966,9 @@
      "alpha": false
     },
     {
-     "name": "Sakura Saurus",
-     "id": "SakuraSaurus",
-     "level": 41,
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 42,
      "lucky": false,
      "alpha": false
     },
@@ -971,16 +978,9 @@
      "level": 40,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Helzephyr",
-     "id": "HadesBird",
-     "level": 39,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 35,
+   "caught": 36,
    "favCatch": [
     [
      "SheepBall",
@@ -991,7 +991,7 @@
      3
     ],
     [
-     "SharkKid_Fire",
+     "FairyDragon",
      2
     ]
    ],
@@ -1031,11 +1031,11 @@
    "towers": 1,
    "dungeons": 1,
    "camps": 1,
-   "effigies": 3,
+   "effigies": 4,
    "spheres": 874,
-   "crafted": 17239,
-   "areas": 17,
-   "fastTravel": 20,
+   "crafted": 17349,
+   "areas": 19,
+   "fastTravel": 21,
    "notes": 5,
    "npcs": 9,
    "seen": 29,
@@ -1045,7 +1045,7 @@
    "name": "KoldFang",
    "level": 42,
    "exp": 1038842,
-   "guild": "+8",
+   "guild": "Cheesepal",
    "online": false,
    "lastSeen": "2026-12-17T02:37:54+00:00",
    "pals": 43,
@@ -1163,7 +1163,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 20808,
+   "crafted": 20914,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1173,6 +1173,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T12:30:44+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 53"
+  },
+  {
+   "t": "2026-12-19T12:30:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "level",
+   "text": "reached level 46"
+  },
   {
    "t": "2026-12-19T12:15:14+00:00",
    "who": "Dracule MiGoat",
@@ -1520,18 +1532,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-18T23:46:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (135 total)"
-  },
-  {
-   "t": "2026-12-18T23:46:19+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 71"
   }
  ],
  "records": {
@@ -1646,7 +1646,7 @@
  },
  "guilds": [
   {
-   "name": "+8",
+   "name": "Cheesepal",
    "members": [
     "Bigdollo010",
     "Cheesebeast69",
