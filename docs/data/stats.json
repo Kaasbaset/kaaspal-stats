@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T00:15:19+00:00",
- "clock": 2127749940000,
- "day": 115,
+ "savedAt": "2026-12-19T00:30:49+00:00",
+ "clock": 2137049960000,
+ "day": 116,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T00:15:19+00:00",
+   "lastSeen": "2026-12-19T00:30:49+00:00",
    "pals": 247,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -38,6 +38,13 @@
      "alpha": true
     },
     {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 75,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
      "level": 74,
@@ -54,13 +61,6 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 74,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
      "level": 74,
      "lucky": false,
      "alpha": false
@@ -233,21 +233,21 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 16937,
+   "crafted": 17645,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
    "npcs": 34,
    "seen": 136,
-   "technologies": 178
+   "technologies": 179
   },
   {
    "name": "Faycal",
-   "level": 75,
-   "exp": 30075381,
+   "level": 76,
+   "exp": 32326849,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T00:15:19+00:00",
+   "lastSeen": "2026-12-19T00:30:49+00:00",
    "pals": 111,
    "bestIv": {
     "name": "Female Soldier03",
@@ -270,6 +270,13 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
+     "level": 75,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
      "level": 74,
      "lucky": false,
      "alpha": false
@@ -282,16 +289,9 @@
      "alpha": false
     },
     {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
-     "level": 73,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 73,
+     "level": 74,
      "lucky": false,
      "alpha": true
     },
@@ -303,11 +303,11 @@
      "alpha": true
     },
     {
-     "name": "Were Wolf Ice",
-     "id": "WereWolf_Ice",
-     "level": 70,
+     "name": "Jet Dragon",
+     "id": "JetDragon",
+     "level": 72,
      "lucky": false,
-     "alpha": false
+     "alpha": true
     }
    ],
    "caught": 125,
@@ -410,15 +410,15 @@
     "WoolFox"
    ],
    "species": 88,
-   "bosses": 16,
+   "bosses": 17,
    "towers": 2,
    "dungeons": 7,
    "camps": 0,
-   "effigies": 3,
+   "effigies": 5,
    "spheres": 1456,
-   "crafted": 16158,
-   "areas": 48,
-   "fastTravel": 47,
+   "crafted": 16866,
+   "areas": 51,
+   "fastTravel": 48,
    "notes": 6,
    "npcs": 6,
    "seen": 82,
@@ -614,7 +614,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 16932,
+   "crafted": 17640,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -770,7 +770,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 17003,
+   "crafted": 17711,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -882,7 +882,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 5240,
+   "crafted": 5948,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1010,7 +1010,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 12613,
+   "crafted": 13321,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1140,7 +1140,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 16178,
+   "crafted": 16886,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1150,6 +1150,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T00:30:49+00:00",
+   "who": "Faycal",
+   "kind": "level",
+   "text": "reached level 76"
+  },
+  {
+   "t": "2026-12-19T00:30:49+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
   {
    "t": "2026-12-19T00:15:19+00:00",
    "who": "Faycal",
@@ -1497,18 +1509,6 @@
    "who": "Drumar",
    "kind": "level",
    "text": "reached level 44"
-  },
-  {
-   "t": "2026-12-18T22:01:19+00:00",
-   "who": "Drumar",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (13 total)"
-  },
-  {
-   "t": "2026-12-18T21:45:19+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated 3 field bosses"
   }
  ],
  "records": {
