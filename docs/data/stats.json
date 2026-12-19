@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T10:15:14+00:00",
- "clock": 2487462830000,
- "day": 134,
+ "savedAt": "2026-12-19T10:30:44+00:00",
+ "clock": 2496762790000,
+ "day": 135,
  "server": "Kaaspal",
  "players": [
   {
@@ -236,7 +236,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 20724,
+   "crafted": 20766,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
@@ -250,7 +250,7 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T10:15:14+00:00",
+   "lastSeen": "2026-12-19T10:30:44+00:00",
    "pals": 114,
    "bestIv": {
     "name": "Female Soldier03",
@@ -420,9 +420,9 @@
    "towers": 2,
    "dungeons": 8,
    "camps": 0,
-   "effigies": 6,
+   "effigies": 1,
    "spheres": 1456,
-   "crafted": 19945,
+   "crafted": 19987,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -620,7 +620,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 20719,
+   "crafted": 20761,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -631,11 +631,11 @@
   {
    "name": "Tiffie",
    "level": 64,
-   "exp": 10525998,
+   "exp": 10581297,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T10:15:14+00:00",
-   "pals": 90,
+   "lastSeen": "2026-12-19T10:30:44+00:00",
+   "pals": 91,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -693,15 +693,15 @@
      "alpha": false
     }
    ],
-   "caught": 89,
+   "caught": 91,
    "favCatch": [
+    [
+     "Umihebi_Fire",
+     11
+    ],
     [
      "ChickenPal",
      10
-    ],
-    [
-     "Umihebi_Fire",
-     9
     ],
     [
      "LavaGirl",
@@ -776,7 +776,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 20790,
+   "crafted": 20832,
    "areas": 50,
    "fastTravel": 37,
    "notes": 4,
@@ -888,7 +888,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 9027,
+   "crafted": 9069,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1016,7 +1016,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 16400,
+   "crafted": 16442,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1146,7 +1146,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 19965,
+   "crafted": 20007,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
