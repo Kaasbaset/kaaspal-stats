@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T11:15:44+00:00",
- "clock": 2523762960000,
- "day": 136,
+ "savedAt": "2026-12-19T11:31:14+00:00",
+ "clock": 2533062780000,
+ "day": 137,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T11:15:44+00:00",
+   "lastSeen": "2026-12-19T11:31:14+00:00",
    "pals": 261,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -34,35 +34,35 @@
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 78,
+     "level": 79,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
@@ -247,8 +247,8 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1588,
-   "crafted": 21098,
-   "areas": 51,
+   "crafted": 21140,
+   "areas": 52,
    "fastTravel": 58,
    "notes": 10,
    "npcs": 35,
@@ -435,7 +435,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 20319,
+   "crafted": 20361,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -633,7 +633,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 21093,
+   "crafted": 21135,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -643,11 +643,11 @@
   },
   {
    "name": "Tiffie",
-   "level": 67,
-   "exp": 14136413,
+   "level": 68,
+   "exp": 15086353,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T11:15:44+00:00",
+   "lastSeen": "2026-12-19T11:31:14+00:00",
    "pals": 92,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -664,6 +664,20 @@
    "alphas": 10,
    "topPals": [
     {
+     "name": "Ronin Dark",
+     "id": "Ronin_Dark",
+     "level": 68,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Umihebi Fire",
+     "id": "Umihebi_Fire",
+     "level": 68,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Anubis",
      "id": "Anubis",
      "level": 68,
@@ -671,22 +685,15 @@
      "alpha": true
     },
     {
-     "name": "Ronin Dark",
-     "id": "Ronin_Dark",
-     "level": 67,
+     "name": "Umihebi Fire",
+     "id": "Umihebi_Fire",
+     "level": 68,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Umihebi Fire",
-     "id": "Umihebi_Fire",
-     "level": 67,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Umihebi Fire",
-     "id": "Umihebi_Fire",
+     "name": "Helzephyr",
+     "id": "HadesBird",
      "level": 67,
      "lucky": false,
      "alpha": false
@@ -697,13 +704,6 @@
      "level": 66,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Ronin Dark",
-     "id": "Ronin_Dark",
-     "level": 66,
-     "lucky": false,
-     "alpha": false
     }
    ],
    "caught": 91,
@@ -789,7 +789,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 21164,
+   "crafted": 21206,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -800,10 +800,10 @@
   {
    "name": "Drumar",
    "level": 49,
-   "exp": 2170321,
+   "exp": 2256441,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T11:15:44+00:00",
+   "lastSeen": "2026-12-19T11:31:14+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -841,6 +841,13 @@
      "alpha": false
     },
     {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 45,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
      "level": 45,
@@ -850,13 +857,6 @@
     {
      "name": "Lava Girl",
      "id": "LavaGirl",
-     "level": 44,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Foxparks",
-     "id": "Kitsunebi",
      "level": 44,
      "lucky": false,
      "alpha": false
@@ -901,13 +901,13 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 9401,
+   "crafted": 9443,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
-   "npcs": 6,
+   "npcs": 7,
    "seen": 15,
-   "technologies": 85
+   "technologies": 86
   },
   {
    "name": "Bigdollo010",
@@ -1029,7 +1029,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 16774,
+   "crafted": 16816,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1159,7 +1159,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 20339,
+   "crafted": 20381,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1169,6 +1169,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T11:31:14+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 68"
+  },
   {
    "t": "2026-12-19T11:15:44+00:00",
    "who": "Cheesebeast69",
@@ -1522,12 +1528,6 @@
    "who": "Drumar",
    "kind": "level",
    "text": "reached level 48"
-  },
-  {
-   "t": "2026-12-18T23:15:19+00:00",
-   "who": "Drumar",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (15 total)"
   }
  ],
  "records": {
