@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T14:15:44+00:00",
- "clock": 2631762910000,
+ "savedAt": "2026-12-19T14:30:44+00:00",
+ "clock": 2640762800000,
  "day": 142,
  "server": "Kaaspal",
  "players": [
@@ -248,7 +248,7 @@
    "camps": 4,
    "effigies": 3,
    "spheres": 1588,
-   "crafted": 24227,
+   "crafted": 24271,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
@@ -437,7 +437,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 23448,
+   "crafted": 23492,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -638,7 +638,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 24222,
+   "crafted": 24266,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -794,7 +794,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 24293,
+   "crafted": 24337,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -906,7 +906,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 296,
-   "crafted": 12530,
+   "crafted": 12574,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -917,11 +917,11 @@
   {
    "name": "Bigdollo010",
    "level": 53,
-   "exp": 3280263,
+   "exp": 3296753,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T14:15:44+00:00",
-   "pals": 46,
+   "lastSeen": "2026-12-19T14:30:44+00:00",
+   "pals": 48,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
@@ -981,7 +981,7 @@
      "alpha": false
     }
    ],
-   "caught": 46,
+   "caught": 48,
    "favCatch": [
     [
      "SheepBall",
@@ -992,8 +992,8 @@
      3
     ],
     [
-     "FairyDragon",
-     2
+     "RedArmorBird",
+     3
     ]
    ],
    "deck": [
@@ -1040,7 +1040,7 @@
    "camps": 1,
    "effigies": 5,
    "spheres": 874,
-   "crafted": 19903,
+   "crafted": 19947,
    "areas": 22,
    "fastTravel": 24,
    "notes": 5,
@@ -1170,7 +1170,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 23468,
+   "crafted": 23512,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
