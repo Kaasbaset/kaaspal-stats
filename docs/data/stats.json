@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T12:30:44+00:00",
- "clock": 2568762790000,
+ "savedAt": "2026-12-19T12:45:14+00:00",
+ "clock": 2577462900000,
  "day": 139,
  "server": "Kaaspal",
  "players": [
@@ -247,7 +247,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1588,
-   "crafted": 21673,
+   "crafted": 21866,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
@@ -436,7 +436,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 20894,
+   "crafted": 21087,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -637,7 +637,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 21668,
+   "crafted": 21861,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -793,7 +793,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 21739,
+   "crafted": 21932,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -804,10 +804,10 @@
   {
    "name": "Drumar",
    "level": 53,
-   "exp": 3329763,
+   "exp": 3430863,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T12:30:44+00:00",
+   "lastSeen": "2026-12-19T12:45:14+00:00",
    "pals": 12,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -905,7 +905,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 9976,
+   "crafted": 10169,
    "areas": 24,
    "fastTravel": 15,
    "notes": 3,
@@ -915,12 +915,12 @@
   },
   {
    "name": "Bigdollo010",
-   "level": 46,
-   "exp": 1701588,
+   "level": 49,
+   "exp": 2279774,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T12:30:44+00:00",
-   "pals": 36,
+   "lastSeen": "2026-12-19T12:45:14+00:00",
+   "pals": 38,
    "bestIv": {
     "name": "Lamball",
     "id": "Sheepball",
@@ -935,28 +935,42 @@
    "luckyDeck": [
     "NightFox"
    ],
-   "alphas": 1,
+   "alphas": 2,
    "topPals": [
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 44,
+     "level": 48,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Sakura Saurus",
      "id": "SakuraSaurus",
-     "level": 44,
+     "level": 48,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Thunder Bird",
      "id": "ThunderBird",
-     "level": 44,
+     "level": 48,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 48,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Nox",
+     "id": "NightFox",
+     "level": 48,
+     "lucky": true,
+     "alpha": true
     },
     {
      "name": "Foxparks",
@@ -964,23 +978,9 @@
      "level": 42,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Helzephyr",
-     "id": "HadesBird",
-     "level": 42,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Chillet",
-     "id": "WeaselDragon",
-     "level": 40,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 36,
+   "caught": 38,
    "favCatch": [
     [
      "SheepBall",
@@ -1015,6 +1015,7 @@
     "LazyCatfish",
     "LazyDragon_Electric",
     "LittleBriarRose",
+    "Manticore",
     "NightFox",
     "PinkCat",
     "PinkLizard",
@@ -1026,19 +1027,19 @@
     "ThunderBird",
     "WeaselDragon"
    ],
-   "species": 29,
-   "bosses": 4,
-   "towers": 1,
-   "dungeons": 1,
+   "species": 30,
+   "bosses": 6,
+   "towers": 2,
+   "dungeons": 2,
    "camps": 1,
    "effigies": 4,
    "spheres": 874,
-   "crafted": 17349,
+   "crafted": 17542,
    "areas": 19,
    "fastTravel": 21,
    "notes": 5,
    "npcs": 9,
-   "seen": 29,
+   "seen": 30,
    "technologies": 22
   },
   {
@@ -1163,7 +1164,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 20914,
+   "crafted": 21107,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1173,6 +1174,42 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "level",
+   "text": "reached level 49"
+  },
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "bosses",
+   "text": "defeated 2 field bosses"
+  },
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (30 total)"
+  },
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
+  {
+   "t": "2026-12-19T12:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-19T12:30:44+00:00",
    "who": "Drumar",
@@ -1496,42 +1533,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (136 total)"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 74"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Faycal",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (87 total)"
-  },
-  {
-   "t": "2026-12-19T00:01:19+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
