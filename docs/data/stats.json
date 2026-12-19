@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T01:00:49+00:00",
- "clock": 2155049890000,
- "day": 116,
+ "savedAt": "2026-12-19T01:15:19+00:00",
+ "clock": 2163749970000,
+ "day": 117,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T01:00:49+00:00",
-   "pals": 240,
+   "lastSeen": "2026-12-19T01:15:19+00:00",
+   "pals": 242,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -39,30 +39,30 @@
      "alpha": true
     },
     {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
-     "level": 75,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 74,
+     "level": 75,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 74,
+     "level": 75,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 74,
+     "level": 75,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 75,
      "lucky": false,
      "alpha": false
     },
@@ -74,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 382,
+   "caught": 384,
    "favCatch": [
     [
      "FlameBambi",
@@ -147,6 +147,7 @@
     "GhostBlackCat",
     "Gorilla",
     "GrassMammoth",
+    "GrassMammoth_Ice",
     "GrassMinotaur",
     "GrassPanda_Electric",
     "GrassRabbitMan",
@@ -227,19 +228,19 @@
     "WoolFox",
     "Yeti"
    ],
-   "species": 136,
+   "species": 137,
    "bosses": 23,
    "towers": 4,
-   "dungeons": 19,
+   "dungeons": 20,
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 18903,
+   "crafted": 19537,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
    "npcs": 34,
-   "seen": 136,
+   "seen": 137,
    "technologies": 179
   },
   {
@@ -417,7 +418,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1456,
-   "crafted": 18124,
+   "crafted": 18758,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -615,7 +616,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 18898,
+   "crafted": 19532,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -771,7 +772,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 18969,
+   "crafted": 19603,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -883,7 +884,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 7206,
+   "crafted": 7840,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1011,7 +1012,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 14579,
+   "crafted": 15213,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1141,7 +1142,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 18144,
+   "crafted": 18778,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1151,6 +1152,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T01:15:19+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (137 total)"
+  },
+  {
+   "t": "2026-12-19T01:15:19+00:00",
+   "who": "Cheesebeast69",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-19T00:45:19+00:00",
    "who": "Cheesebeast69",
@@ -1498,18 +1511,6 @@
    "who": "Tiffie",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 45"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Drumar",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
   }
  ],
  "records": {
@@ -1616,9 +1617,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 136,
-    "shown": "136 species",
-    "t": "2026-12-19T00:01:19+00:00"
+    "value": 137,
+    "shown": "137 species",
+    "t": "2026-12-19T01:15:19+00:00"
    }
   ]
  },
