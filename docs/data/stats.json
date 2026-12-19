@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T14:00:44+00:00",
- "clock": 2622762780000,
- "day": 141,
+ "savedAt": "2026-12-19T14:15:44+00:00",
+ "clock": 2631762910000,
+ "day": 142,
  "server": "Kaaspal",
  "players": [
   {
@@ -248,7 +248,7 @@
    "camps": 4,
    "effigies": 3,
    "spheres": 1588,
-   "crafted": 24201,
+   "crafted": 24227,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
@@ -437,7 +437,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 23422,
+   "crafted": 23448,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -638,7 +638,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 24196,
+   "crafted": 24222,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -794,7 +794,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 24267,
+   "crafted": 24293,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -906,7 +906,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 296,
-   "crafted": 12504,
+   "crafted": 12530,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -917,11 +917,11 @@
   {
    "name": "Bigdollo010",
    "level": 53,
-   "exp": 3264832,
+   "exp": 3280263,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T14:00:44+00:00",
-   "pals": 44,
+   "lastSeen": "2026-12-19T14:15:44+00:00",
+   "pals": 46,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
@@ -936,7 +936,7 @@
    "luckyDeck": [
     "NightFox"
    ],
-   "alphas": 3,
+   "alphas": 5,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -981,7 +981,7 @@
      "alpha": false
     }
    ],
-   "caught": 44,
+   "caught": 46,
    "favCatch": [
     [
      "SheepBall",
@@ -1028,24 +1028,25 @@
     "SheepBall",
     "SweetsSheep",
     "ThunderBird",
+    "VolcanicMonster",
     "VolcanoDragon",
     "WeaselDragon",
     "WingGolem"
    ],
-   "species": 34,
+   "species": 35,
    "bosses": 7,
    "towers": 2,
    "dungeons": 3,
    "camps": 1,
    "effigies": 5,
    "spheres": 874,
-   "crafted": 19877,
+   "crafted": 19903,
    "areas": 22,
    "fastTravel": 24,
    "notes": 5,
    "npcs": 10,
-   "seen": 34,
-   "technologies": 25
+   "seen": 35,
+   "technologies": 26
   },
   {
    "name": "KoldFang",
@@ -1169,7 +1170,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 23442,
+   "crafted": 23468,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1179,6 +1180,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T14:15:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (35 total)"
+  },
+  {
+   "t": "2026-12-19T14:15:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-19T14:00:44+00:00",
    "who": "Bigdollo010",
@@ -1526,18 +1539,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T09:45:44+00:00",
-   "who": "Tiffie",
-   "kind": "level",
-   "text": "reached level 64"
-  },
-  {
-   "t": "2026-12-19T09:45:44+00:00",
-   "who": "Tiffie",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
   }
  ],
  "records": {
