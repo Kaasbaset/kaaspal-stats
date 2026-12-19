@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T00:30:49+00:00",
- "clock": 2137049960000,
+ "savedAt": "2026-12-19T00:45:19+00:00",
+ "clock": 2146050020000,
  "day": 116,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T00:30:49+00:00",
-   "pals": 247,
+   "lastSeen": "2026-12-19T00:45:19+00:00",
+   "pals": 239,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -22,13 +22,14 @@
     "lucky": false,
     "alpha": false
    },
-   "lucky": 3,
+   "lucky": 4,
    "luckyDeck": [
     "Carbunclo",
+    "ChickenPal",
     "Hedgehog",
     "SheepBall"
    ],
-   "alphas": 30,
+   "alphas": 29,
    "topPals": [
     {
      "name": "Anubis",
@@ -73,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 380,
+   "caught": 381,
    "favCatch": [
     [
      "FlameBambi",
@@ -233,7 +234,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 17645,
+   "crafted": 18161,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
@@ -243,11 +244,11 @@
   },
   {
    "name": "Faycal",
-   "level": 76,
-   "exp": 32326849,
+   "level": 77,
+   "exp": 35664195,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T00:30:49+00:00",
+   "lastSeen": "2026-12-19T00:45:19+00:00",
    "pals": 111,
    "bestIv": {
     "name": "Female Soldier03",
@@ -277,9 +278,16 @@
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 74,
+     "level": 75,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Anubis",
+     "id": "Anubis",
+     "level": 75,
+     "lucky": false,
+     "alpha": true
     },
     {
      "name": "Leaf Momonga",
@@ -289,24 +297,17 @@
      "alpha": false
     },
     {
-     "name": "Anubis",
-     "id": "Anubis",
-     "level": 74,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Weasel Dragon Fire",
-     "id": "WeaselDragon_Fire",
+     "name": "Jet Dragon",
+     "id": "JetDragon",
      "level": 73,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
-     "level": 72,
-     "lucky": false,
+     "name": "Octopus Girl Neutral",
+     "id": "OctopusGirl_Neutral",
+     "level": 73,
+     "lucky": true,
      "alpha": true
     }
    ],
@@ -410,19 +411,19 @@
     "WoolFox"
    ],
    "species": 88,
-   "bosses": 17,
+   "bosses": 19,
    "towers": 2,
-   "dungeons": 7,
+   "dungeons": 8,
    "camps": 0,
    "effigies": 5,
    "spheres": 1456,
-   "crafted": 16866,
+   "crafted": 17382,
    "areas": 51,
-   "fastTravel": 48,
-   "notes": 6,
+   "fastTravel": 49,
+   "notes": 7,
    "npcs": 6,
    "seen": 82,
-   "technologies": 186
+   "technologies": 188
   },
   {
    "name": "Dracule MiGoat",
@@ -430,7 +431,7 @@
    "exp": 27810198,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T18:12:55+00:00",
+   "lastSeen": "2026-12-18T18:12:25+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -614,7 +615,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 17640,
+   "crafted": 18156,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -628,7 +629,7 @@
    "exp": 9579944,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T23:28:24+00:00",
+   "lastSeen": "2026-12-18T23:27:54+00:00",
    "pals": 89,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -770,7 +771,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 17711,
+   "crafted": 18227,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -784,7 +785,7 @@
    "exp": 2236215,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T23:29:08+00:00",
+   "lastSeen": "2026-12-18T23:28:38+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -882,7 +883,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 5948,
+   "crafted": 6464,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -896,7 +897,7 @@
    "exp": 1474296,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T14:36:48+00:00",
+   "lastSeen": "2026-12-18T14:36:18+00:00",
    "pals": 35,
    "bestIv": {
     "name": "Lamball",
@@ -1010,7 +1011,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 13321,
+   "crafted": 13837,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1024,7 +1025,7 @@
    "exp": 1038842,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-17T02:37:30+00:00",
+   "lastSeen": "2026-12-17T02:37:00+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1140,7 +1141,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 16886,
+   "crafted": 17402,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1150,6 +1151,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T00:45:19+00:00",
+   "who": "Cheesebeast69",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-19T00:45:19+00:00",
+   "who": "Faycal",
+   "kind": "level",
+   "text": "reached level 77"
+  },
+  {
+   "t": "2026-12-19T00:45:19+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 2 field bosses"
+  },
+  {
+   "t": "2026-12-19T00:45:19+00:00",
+   "who": "Faycal",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-19T00:30:49+00:00",
    "who": "Faycal",
@@ -1485,30 +1510,6 @@
    "who": "Drumar",
    "kind": "dungeons",
    "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-18T22:01:19+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 66"
-  },
-  {
-   "t": "2026-12-18T22:01:19+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T22:01:19+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 10 new species to the Paldeck (75 total)"
-  },
-  {
-   "t": "2026-12-18T22:01:19+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 44"
   }
  ],
  "records": {
