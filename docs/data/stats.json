@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T11:31:14+00:00",
- "clock": 2533062780000,
+ "savedAt": "2026-12-19T11:45:44+00:00",
+ "clock": 2541762880000,
  "day": 137,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T11:31:14+00:00",
+   "lastSeen": "2026-12-19T11:45:44+00:00",
    "pals": 261,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -247,21 +247,21 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1588,
-   "crafted": 21140,
+   "crafted": 21291,
    "areas": 52,
-   "fastTravel": 58,
+   "fastTravel": 59,
    "notes": 10,
    "npcs": 35,
    "seen": 149,
-   "technologies": 185
+   "technologies": 186
   },
   {
    "name": "Faycal",
    "level": 80,
    "exp": 45859908,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-19T11:12:29+00:00",
+   "online": true,
+   "lastSeen": "2026-12-19T11:45:44+00:00",
    "pals": 112,
    "bestIv": {
     "name": "Female Soldier03",
@@ -435,7 +435,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 20361,
+   "crafted": 20512,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -445,11 +445,11 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 74,
-   "exp": 27810198,
+   "level": 75,
+   "exp": 28132470,
    "guild": "+8",
-   "online": false,
-   "lastSeen": "2026-12-18T18:13:18+00:00",
+   "online": true,
+   "lastSeen": "2026-12-19T11:45:44+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -627,15 +627,15 @@
     "WingGolem"
    ],
    "species": 103,
-   "bosses": 33,
+   "bosses": 34,
    "towers": 4,
    "dungeons": 13,
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 21135,
+   "crafted": 21286,
    "areas": 56,
-   "fastTravel": 49,
+   "fastTravel": 50,
    "notes": 5,
    "npcs": 22,
    "seen": 98,
@@ -644,10 +644,10 @@
   {
    "name": "Tiffie",
    "level": 68,
-   "exp": 15086353,
+   "exp": 15224704,
    "guild": "+8",
-   "online": true,
-   "lastSeen": "2026-12-19T11:31:14+00:00",
+   "online": false,
+   "lastSeen": "2026-12-19T11:43:32+00:00",
    "pals": 92,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -789,7 +789,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 21206,
+   "crafted": 21357,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -799,11 +799,11 @@
   },
   {
    "name": "Drumar",
-   "level": 49,
-   "exp": 2256441,
+   "level": 50,
+   "exp": 2405403,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T11:31:14+00:00",
+   "lastSeen": "2026-12-19T11:45:44+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -843,14 +843,14 @@
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 45,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
-     "level": 45,
+     "level": 47,
      "lucky": false,
      "alpha": false
     },
@@ -901,8 +901,8 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 9443,
-   "areas": 18,
+   "crafted": 9594,
+   "areas": 19,
    "fastTravel": 12,
    "notes": 3,
    "npcs": 7,
@@ -1029,7 +1029,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 16816,
+   "crafted": 16967,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1159,7 +1159,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 20381,
+   "crafted": 20532,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1169,6 +1169,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T11:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 75"
+  },
+  {
+   "t": "2026-12-19T11:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-19T11:45:44+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 50"
+  },
   {
    "t": "2026-12-19T11:31:14+00:00",
    "who": "Tiffie",
@@ -1510,24 +1528,6 @@
    "who": "Faycal",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-18T23:15:19+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (83 total)"
-  },
-  {
-   "t": "2026-12-18T23:15:19+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-18T23:15:19+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 48"
   }
  ],
  "records": {
