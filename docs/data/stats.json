@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T15:15:44+00:00",
- "clock": 2667762930000,
+ "savedAt": "2026-12-19T15:30:44+00:00",
+ "clock": 2676762780000,
  "day": 144,
  "server": "Kaaspal",
  "players": [
@@ -248,7 +248,7 @@
    "camps": 4,
    "effigies": 3,
    "spheres": 1588,
-   "crafted": 24415,
+   "crafted": 24460,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
@@ -437,7 +437,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 23636,
+   "crafted": 23681,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -638,7 +638,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 24410,
+   "crafted": 24455,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -794,7 +794,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 24481,
+   "crafted": 24526,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -906,7 +906,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 296,
-   "crafted": 12718,
+   "crafted": 12763,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -916,16 +916,16 @@
   },
   {
    "name": "Bigdollo010",
-   "level": 53,
-   "exp": 3365796,
+   "level": 54,
+   "exp": 3615142,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T15:15:44+00:00",
-   "pals": 50,
+   "lastSeen": "2026-12-19T15:30:44+00:00",
+   "pals": 53,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
-    "level": 46,
+    "level": 48,
     "hp": 96,
     "atk": 86,
     "def": 95,
@@ -941,14 +941,14 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Thunder Bird",
      "id": "ThunderBird",
-     "level": 51,
+     "level": 52,
      "lucky": false,
      "alpha": false
     },
@@ -967,28 +967,28 @@
      "alpha": true
     },
     {
+     "name": "Chillet",
+     "id": "WeaselDragon",
+     "level": 49,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Sakura Saurus",
      "id": "SakuraSaurus",
      "level": 48,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Chillet",
-     "id": "WeaselDragon",
-     "level": 48,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 50,
+   "caught": 53,
    "favCatch": [
     [
-     "SheepBall",
-     3
+     "Deer",
+     4
     ],
     [
-     "Deer",
+     "SheepBall",
      3
     ],
     [
@@ -1011,6 +1011,7 @@
     "GrassMammoth_Ice",
     "HadesBird",
     "HawkBird",
+    "IceFox",
     "KingBahamut",
     "Kitsunebi",
     "LavaGirl",
@@ -1035,20 +1036,20 @@
     "WeaselDragon",
     "WingGolem"
    ],
-   "species": 37,
+   "species": 38,
    "bosses": 7,
    "towers": 2,
    "dungeons": 3,
    "camps": 1,
-   "effigies": 5,
+   "effigies": 6,
    "spheres": 874,
-   "crafted": 20091,
-   "areas": 23,
-   "fastTravel": 24,
+   "crafted": 20136,
+   "areas": 24,
+   "fastTravel": 26,
    "notes": 5,
    "npcs": 10,
-   "seen": 37,
-   "technologies": 27
+   "seen": 38,
+   "technologies": 28
   },
   {
    "name": "KoldFang",
@@ -1172,7 +1173,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 23656,
+   "crafted": 23701,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1182,6 +1183,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T15:30:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "level",
+   "text": "reached level 54"
+  },
+  {
+   "t": "2026-12-19T15:30:44+00:00",
+   "who": "Bigdollo010",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (38 total)"
+  },
   {
    "t": "2026-12-19T15:00:44+00:00",
    "who": "Bigdollo010",
@@ -1529,18 +1542,6 @@
    "who": "Faycal",
    "kind": "level",
    "text": "reached level 80"
-  },
-  {
-   "t": "2026-12-19T10:00:44+00:00",
-   "who": "Faycal",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-19T10:00:44+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (90 total)"
   }
  ],
  "records": {
