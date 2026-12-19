@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T01:45:19+00:00",
- "clock": 2181750020000,
- "day": 118,
+ "savedAt": "2026-12-19T02:00:49+00:00",
+ "clock": 2191050000000,
+ "day": 119,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "+8",
    "online": true,
-   "lastSeen": "2026-12-19T01:45:19+00:00",
-   "pals": 242,
+   "lastSeen": "2026-12-19T02:00:49+00:00",
+   "pals": 246,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -29,12 +29,12 @@
     "Hedgehog",
     "SheepBall"
    ],
-   "alphas": 29,
+   "alphas": 30,
    "topPals": [
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": true
     },
@@ -74,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 386,
+   "caught": 390,
    "favCatch": [
     [
      "FlameBambi",
@@ -85,8 +85,8 @@
      48
     ],
     [
-     "SheepBall",
-     9
+     "Umihebi_Fire",
+     13
     ]
    ],
    "deck": [
@@ -236,13 +236,13 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1588,
-   "crafted": 19801,
+   "crafted": 19942,
    "areas": 46,
    "fastTravel": 55,
    "notes": 10,
    "npcs": 34,
    "seen": 138,
-   "technologies": 181
+   "technologies": 182
   },
   {
    "name": "Faycal",
@@ -419,7 +419,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1456,
-   "crafted": 19022,
+   "crafted": 19163,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -617,7 +617,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 19796,
+   "crafted": 19937,
    "areas": 56,
    "fastTravel": 49,
    "notes": 5,
@@ -773,7 +773,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 19867,
+   "crafted": 20008,
    "areas": 44,
    "fastTravel": 32,
    "notes": 3,
@@ -885,7 +885,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 296,
-   "crafted": 8104,
+   "crafted": 8245,
    "areas": 18,
    "fastTravel": 12,
    "notes": 3,
@@ -1013,7 +1013,7 @@
    "camps": 1,
    "effigies": 3,
    "spheres": 874,
-   "crafted": 15477,
+   "crafted": 15618,
    "areas": 17,
    "fastTravel": 20,
    "notes": 5,
@@ -1143,7 +1143,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 19042,
+   "crafted": 19183,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1153,6 +1153,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T02:00:49+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-19T01:45:19+00:00",
    "who": "Cheesebeast69",
@@ -1506,12 +1512,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-18T22:15:49+00:00",
-   "who": "Tiffie",
-   "kind": "level",
-   "text": "reached level 63"
   }
  ],
  "records": {
@@ -1594,9 +1594,9 @@
     "id": "palLevel",
     "label": "Highest level Pal",
     "who": "Cheesebeast69",
-    "value": 77,
-    "shown": "Anubis Lv 77",
-    "t": "2026-12-18T23:30:49+00:00"
+    "value": 78,
+    "shown": "Anubis Lv 78",
+    "t": "2026-12-19T02:00:49+00:00"
    },
    {
     "id": "iv",
