@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T13:30:44+00:00",
- "clock": 2604762810000,
- "day": 140,
+ "savedAt": "2026-12-19T13:45:14+00:00",
+ "clock": 2613462860000,
+ "day": 141,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-19T13:30:44+00:00",
-   "pals": 256,
+   "online": false,
+   "lastSeen": "2026-12-19T13:38:18+00:00",
+   "pals": 257,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -74,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 406,
+   "caught": 407,
    "favCatch": [
     [
      "FlameBambi",
@@ -138,6 +138,7 @@
     "FireKirin",
     "FlameBambi",
     "FlameBuffalo",
+    "FlowerDinosaur",
     "FlowerDinosaur_Electric",
     "FlowerDoll",
     "FlowerRabbit",
@@ -240,19 +241,19 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 149,
+   "species": 150,
    "bosses": 26,
    "towers": 4,
    "dungeons": 22,
    "camps": 4,
-   "effigies": 1,
+   "effigies": 3,
    "spheres": 1588,
-   "crafted": 23136,
+   "crafted": 24139,
    "areas": 54,
    "fastTravel": 61,
    "notes": 10,
    "npcs": 35,
-   "seen": 149,
+   "seen": 150,
    "technologies": 190
   },
   {
@@ -436,7 +437,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 1456,
-   "crafted": 22357,
+   "crafted": 23360,
    "areas": 51,
    "fastTravel": 49,
    "notes": 7,
@@ -637,7 +638,7 @@
    "camps": 2,
    "effigies": 2,
    "spheres": 1590,
-   "crafted": 23131,
+   "crafted": 24134,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -793,7 +794,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1598,
-   "crafted": 23202,
+   "crafted": 24205,
    "areas": 52,
    "fastTravel": 38,
    "notes": 4,
@@ -804,15 +805,15 @@
   {
    "name": "Drumar",
    "level": 56,
-   "exp": 4503703,
+   "exp": 4538550,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-19T13:30:44+00:00",
+   "online": false,
+   "lastSeen": "2026-12-19T13:36:17+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
     "id": "LeafMomonga",
-    "level": 55,
+    "level": 56,
     "hp": 67,
     "atk": 95,
     "def": 87,
@@ -833,14 +834,14 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 55,
+     "level": 56,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 55,
+     "level": 56,
      "lucky": false,
      "alpha": false
     },
@@ -905,9 +906,9 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 296,
-   "crafted": 11439,
+   "crafted": 12442,
    "areas": 27,
-   "fastTravel": 16,
+   "fastTravel": 17,
    "notes": 3,
    "npcs": 18,
    "seen": 15,
@@ -915,16 +916,16 @@
   },
   {
    "name": "Bigdollo010",
-   "level": 51,
-   "exp": 2679655,
+   "level": 52,
+   "exp": 3166814,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T13:30:44+00:00",
-   "pals": 40,
+   "lastSeen": "2026-12-19T13:45:14+00:00",
+   "pals": 42,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
-    "level": 37,
+    "level": 45,
     "hp": 96,
     "atk": 86,
     "def": 95,
@@ -940,21 +941,21 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 50,
+     "level": 51,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Thunder Bird",
      "id": "ThunderBird",
-     "level": 50,
+     "level": 51,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Helzephyr",
      "id": "HadesBird",
-     "level": 50,
+     "level": 51,
      "lucky": false,
      "alpha": false
     },
@@ -975,12 +976,12 @@
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 43,
+     "level": 47,
      "lucky": false,
      "alpha": false
     }
    ],
-   "caught": 40,
+   "caught": 42,
    "favCatch": [
     [
      "SheepBall",
@@ -1016,6 +1017,7 @@
     "LazyDragon_Electric",
     "LittleBriarRose",
     "Manticore",
+    "Manticore_Dark",
     "NightFox",
     "PinkCat",
     "PinkLizard",
@@ -1028,19 +1030,19 @@
     "WeaselDragon",
     "WingGolem"
    ],
-   "species": 31,
-   "bosses": 6,
+   "species": 32,
+   "bosses": 7,
    "towers": 2,
-   "dungeons": 2,
+   "dungeons": 3,
    "camps": 1,
-   "effigies": 4,
+   "effigies": 5,
    "spheres": 874,
-   "crafted": 18812,
-   "areas": 19,
-   "fastTravel": 21,
+   "crafted": 19815,
+   "areas": 20,
+   "fastTravel": 22,
    "notes": 5,
    "npcs": 9,
-   "seen": 31,
+   "seen": 32,
    "technologies": 25
   },
   {
@@ -1165,7 +1167,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1457,
-   "crafted": 22377,
+   "crafted": 23380,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1175,6 +1177,36 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T13:45:14+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (150 total)"
+  },
+  {
+   "t": "2026-12-19T13:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "level",
+   "text": "reached level 52"
+  },
+  {
+   "t": "2026-12-19T13:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-19T13:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (32 total)"
+  },
+  {
+   "t": "2026-12-19T13:45:14+00:00",
+   "who": "Bigdollo010",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-19T13:30:44+00:00",
    "who": "Cheesebeast69",
@@ -1504,36 +1536,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (138 total)"
-  },
-  {
-   "t": "2026-12-19T01:45:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-19T01:15:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (137 total)"
-  },
-  {
-   "t": "2026-12-19T01:15:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-19T00:45:19+00:00",
-   "who": "Cheesebeast69",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-19T00:45:19+00:00",
-   "who": "Faycal",
-   "kind": "level",
-   "text": "reached level 77"
   }
  ],
  "records": {
@@ -1640,9 +1642,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 149,
-    "shown": "149 species",
-    "t": "2026-12-19T11:15:44+00:00"
+    "value": 150,
+    "shown": "150 species",
+    "t": "2026-12-19T13:45:14+00:00"
    }
   ]
  },
