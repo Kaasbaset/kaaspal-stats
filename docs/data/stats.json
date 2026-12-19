@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T05:00:49+00:00",
- "clock": 2299050040000,
- "day": 124,
+ "savedAt": "2026-12-19T05:15:44+00:00",
+ "clock": 2307762730000,
+ "day": 125,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-19T02:19:57+00:00",
+   "lastSeen": "2026-12-19T02:20:21+00:00",
    "pals": 250,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -250,7 +250,7 @@
    "exp": 35673211,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-19T00:46:35+00:00",
+   "lastSeen": "2026-12-19T00:46:59+00:00",
    "pals": 111,
    "bestIv": {
     "name": "Female Soldier03",
@@ -433,7 +433,7 @@
    "exp": 27810198,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T18:12:55+00:00",
+   "lastSeen": "2026-12-18T18:13:18+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -631,7 +631,7 @@
    "exp": 9579944,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T23:28:24+00:00",
+   "lastSeen": "2026-12-18T23:28:48+00:00",
    "pals": 89,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -784,10 +784,10 @@
   {
    "name": "Drumar",
    "level": 49,
-   "exp": 2236215,
+   "exp": 2147151,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T23:29:08+00:00",
+   "lastSeen": "2026-12-18T23:29:32+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -899,7 +899,7 @@
    "exp": 1474296,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-18T14:36:48+00:00",
+   "lastSeen": "2026-12-18T14:37:12+00:00",
    "pals": 35,
    "bestIv": {
     "name": "Lamball",
@@ -1027,7 +1027,7 @@
    "exp": 1038842,
    "guild": "+8",
    "online": false,
-   "lastSeen": "2026-12-17T02:37:30+00:00",
+   "lastSeen": "2026-12-17T02:37:54+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
