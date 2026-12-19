@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T23:15:44+00:00",
- "clock": 2955762820000,
+ "savedAt": "2026-12-19T23:30:44+00:00",
+ "clock": 2964762940000,
  "day": 159,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T23:15:44+00:00",
+   "lastSeen": "2026-12-19T23:30:44+00:00",
    "pals": 257,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -39,6 +39,13 @@
      "alpha": true
     },
     {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 79,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
      "level": 78,
@@ -55,13 +62,6 @@
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 78,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
      "level": 78,
      "lucky": false,
      "alpha": false
@@ -243,17 +243,17 @@
     "Yeti_Grass"
    ],
    "species": 151,
-   "bosses": 26,
+   "bosses": 27,
    "towers": 4,
-   "dungeons": 22,
+   "dungeons": 23,
    "camps": 4,
    "effigies": 4,
    "spheres": 1593,
-   "crafted": 24925,
-   "areas": 57,
-   "fastTravel": 62,
+   "crafted": 25034,
+   "areas": 58,
+   "fastTravel": 65,
    "notes": 12,
-   "npcs": 35,
+   "npcs": 36,
    "seen": 151,
    "technologies": 196
   },
@@ -262,8 +262,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-19T12:02:24+00:00",
+   "online": true,
+   "lastSeen": "2026-12-19T23:30:44+00:00",
    "pals": 113,
    "bestIv": {
     "name": "Female Soldier03",
@@ -320,9 +320,9 @@
      "alpha": true
     },
     {
-     "name": "Leaf Momonga",
-     "id": "LeafMomonga",
-     "level": 74,
+     "name": "Katress",
+     "id": "CatMage",
+     "level": 75,
      "lucky": false,
      "alpha": false
     }
@@ -432,14 +432,14 @@
     "WoolFox"
    ],
    "species": 93,
-   "bosses": 22,
+   "bosses": 23,
    "towers": 2,
    "dungeons": 8,
    "camps": 0,
-   "effigies": 1,
+   "effigies": 2,
    "spheres": 1461,
-   "crafted": 24146,
-   "areas": 51,
+   "crafted": 24255,
+   "areas": 52,
    "fastTravel": 49,
    "notes": 7,
    "npcs": 6,
@@ -449,10 +449,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 75,
-   "exp": 29597280,
+   "exp": 29856808,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-19T12:12:56+00:00",
+   "online": true,
+   "lastSeen": "2026-12-19T23:30:44+00:00",
    "pals": 119,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -633,13 +633,13 @@
     "WingGolem"
    ],
    "species": 106,
-   "bosses": 34,
+   "bosses": 35,
    "towers": 4,
    "dungeons": 13,
    "camps": 2,
-   "effigies": 2,
+   "effigies": 3,
    "spheres": 1595,
-   "crafted": 24920,
+   "crafted": 25029,
    "areas": 56,
    "fastTravel": 50,
    "notes": 5,
@@ -797,7 +797,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 24991,
+   "crafted": 25100,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -909,7 +909,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 13228,
+   "crafted": 13337,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1046,7 +1046,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 20601,
+   "crafted": 20710,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1176,7 +1176,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 24166,
+   "crafted": 24275,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1186,6 +1186,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-19T23:30:44+00:00",
+   "who": "Cheesebeast69",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-19T23:30:44+00:00",
+   "who": "Cheesebeast69",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
+  {
+   "t": "2026-12-19T23:30:44+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-19T23:30:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
   {
    "t": "2026-12-19T22:45:14+00:00",
    "who": "Cheesebeast69",
@@ -1521,30 +1545,6 @@
    "who": "Cheesebeast69",
    "kind": "bosses",
    "text": "defeated 2 field bosses"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (142 total)"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated 3 field bosses"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (92 total)"
   }
  ],
  "records": {
