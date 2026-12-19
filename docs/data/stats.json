@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-19T22:30:44+00:00",
- "clock": 2928762830000,
- "day": 157,
+ "savedAt": "2026-12-19T22:45:14+00:00",
+ "clock": 2937462820000,
+ "day": 158,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-19T13:38:18+00:00",
-   "pals": 257,
+   "online": true,
+   "lastSeen": "2026-12-19T22:45:14+00:00",
+   "pals": 258,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -29,7 +29,7 @@
     "Hedgehog",
     "SheepBall"
    ],
-   "alphas": 33,
+   "alphas": 34,
    "topPals": [
     {
      "name": "Anubis",
@@ -74,7 +74,7 @@
      "alpha": true
     }
    ],
-   "caught": 407,
+   "caught": 408,
    "favCatch": [
     [
      "FlameBambi",
@@ -232,6 +232,7 @@
     "VolcanicMonster_Ice",
     "WeaselDragon",
     "Werewolf",
+    "WhiteAlienDragon",
     "WhiteDeer",
     "WhiteMoth",
     "WhiteTiger",
@@ -241,7 +242,7 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 150,
+   "species": 151,
    "bosses": 26,
    "towers": 4,
    "dungeons": 22,
@@ -253,7 +254,7 @@
    "fastTravel": 61,
    "notes": 10,
    "npcs": 35,
-   "seen": 150,
+   "seen": 151,
    "technologies": 190
   },
   {
@@ -1186,6 +1187,18 @@
  ],
  "feed": [
   {
+   "t": "2026-12-19T22:45:14+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (151 total)"
+  },
+  {
+   "t": "2026-12-19T22:45:14+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
    "t": "2026-12-19T18:15:44+00:00",
    "who": "Tiffie",
    "kind": "level",
@@ -1532,18 +1545,6 @@
    "who": "Faycal",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (92 total)"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T10:45:44+00:00",
-   "who": "Tiffie",
-   "kind": "level",
-   "text": "reached level 65"
   }
  ],
  "records": {
@@ -1650,9 +1651,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 150,
-    "shown": "150 species",
-    "t": "2026-12-19T13:45:14+00:00"
+    "value": 151,
+    "shown": "151 species",
+    "t": "2026-12-19T22:45:14+00:00"
    }
   ]
  },
