@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-19T23:45:14+00:00",
- "clock": 2973462870000,
+ "savedAt": "2026-12-20T00:01:14+00:00",
+ "clock": 2983062880000,
  "day": 160,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T23:45:14+00:00",
+   "lastSeen": "2026-12-20T00:01:14+00:00",
    "pals": 257,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -245,13 +245,13 @@
    "species": 151,
    "bosses": 27,
    "towers": 4,
-   "dungeons": 24,
+   "dungeons": 25,
    "camps": 4,
    "effigies": 4,
    "spheres": 1593,
-   "crafted": 25140,
+   "crafted": 25240,
    "areas": 58,
-   "fastTravel": 65,
+   "fastTravel": 67,
    "notes": 12,
    "npcs": 36,
    "seen": 151,
@@ -263,7 +263,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T23:45:14+00:00",
+   "lastSeen": "2026-12-20T00:01:14+00:00",
    "pals": 113,
    "bestIv": {
     "name": "Female Soldier03",
@@ -438,7 +438,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 24361,
+   "crafted": 24461,
    "areas": 53,
    "fastTravel": 51,
    "notes": 7,
@@ -448,11 +448,11 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 75,
-   "exp": 30126999,
+   "level": 76,
+   "exp": 32360844,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-19T23:45:14+00:00",
+   "lastSeen": "2026-12-20T00:01:14+00:00",
    "pals": 121,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -636,12 +636,12 @@
    "species": 107,
    "bosses": 35,
    "towers": 4,
-   "dungeons": 13,
+   "dungeons": 14,
    "camps": 2,
    "effigies": 3,
    "spheres": 1595,
-   "crafted": 25135,
-   "areas": 56,
+   "crafted": 25235,
+   "areas": 57,
    "fastTravel": 50,
    "notes": 5,
    "npcs": 22,
@@ -798,7 +798,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 25206,
+   "crafted": 25306,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -910,7 +910,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 13443,
+   "crafted": 13543,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1047,7 +1047,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 20816,
+   "crafted": 20916,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1177,7 +1177,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 24381,
+   "crafted": 24481,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1187,6 +1187,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T00:01:14+00:00",
+   "who": "Cheesebeast69",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
+  {
+   "t": "2026-12-20T00:01:14+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 76"
+  },
+  {
+   "t": "2026-12-20T00:01:14+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
   {
    "t": "2026-12-19T23:45:14+00:00",
    "who": "Cheesebeast69",
@@ -1525,24 +1543,6 @@
   },
   {
    "t": "2026-12-19T11:15:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T11:00:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 6 new species to the Paldeck (148 total)"
-  },
-  {
-   "t": "2026-12-19T11:00:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-19T11:00:44+00:00",
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
