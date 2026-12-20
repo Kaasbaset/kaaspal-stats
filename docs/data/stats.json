@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T11:30:37+00:00",
- "clock": 3396467630000,
+ "savedAt": "2026-12-20T11:45:38+00:00",
+ "clock": 3405467690000,
  "day": 182,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T11:30:37+00:00",
-   "pals": 250,
+   "lastSeen": "2026-12-20T11:45:38+00:00",
+   "pals": 253,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -74,7 +74,7 @@
      "alpha": false
     }
    ],
-   "caught": 413,
+   "caught": 416,
    "favCatch": [
     [
      "FlameBambi",
@@ -126,6 +126,7 @@
     "DarkScorpion",
     "Deer",
     "Deer_Ground",
+    "DomeArmorDragon",
     "DreamDemon",
     "DrillGame",
     "Eagle",
@@ -245,28 +246,28 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 154,
+   "species": 155,
    "bosses": 29,
    "towers": 7,
    "dungeons": 26,
    "camps": 5,
-   "effigies": 8,
+   "effigies": 1,
    "spheres": 1593,
-   "crafted": 29302,
+   "crafted": 29368,
    "areas": 65,
    "fastTravel": 72,
    "notes": 12,
    "npcs": 42,
-   "seen": 154,
-   "technologies": 205
+   "seen": 155,
+   "technologies": 232
   },
   {
    "name": "Dracule MiGoat",
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-20T03:01:12+00:00",
+   "online": true,
+   "lastSeen": "2026-12-20T11:45:38+00:00",
    "pals": 133,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -463,7 +464,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1595,
-   "crafted": 29297,
+   "crafted": 29363,
    "areas": 61,
    "fastTravel": 56,
    "notes": 7,
@@ -477,7 +478,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T00:49:07+00:00",
+   "lastSeen": "2026-12-20T00:49:08+00:00",
    "pals": 114,
    "bestIv": {
     "name": "Female Soldier03",
@@ -653,7 +654,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 28523,
+   "crafted": 28589,
    "areas": 54,
    "fastTravel": 53,
    "notes": 7,
@@ -663,11 +664,11 @@
   },
   {
    "name": "Tiffie",
-   "level": 69,
-   "exp": 17158769,
+   "level": 70,
+   "exp": 17503906,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-19T18:23:10+00:00",
+   "online": true,
+   "lastSeen": "2026-12-20T11:45:38+00:00",
    "pals": 94,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -811,7 +812,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 29368,
+   "crafted": 29434,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -825,7 +826,7 @@
    "exp": 4538550,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T13:36:39+00:00",
+   "lastSeen": "2026-12-19T13:36:40+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -923,7 +924,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 17605,
+   "crafted": 17671,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -937,7 +938,7 @@
    "exp": 3615812,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-19T15:32:36+00:00",
+   "lastSeen": "2026-12-19T15:32:37+00:00",
    "pals": 53,
    "bestIv": {
     "name": "Wing Golem",
@@ -1060,7 +1061,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 24978,
+   "crafted": 25044,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1074,7 +1075,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:38:16+00:00",
+   "lastSeen": "2026-12-17T02:38:17+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1190,7 +1191,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 28543,
+   "crafted": 28609,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1200,6 +1201,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T11:45:38+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (155 total)"
+  },
+  {
+   "t": "2026-12-20T11:45:38+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 70"
+  },
   {
    "t": "2026-12-20T03:01:14+00:00",
    "who": "Dracule MiGoat",
@@ -1547,18 +1560,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (150 total)"
-  },
-  {
-   "t": "2026-12-19T13:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 52"
-  },
-  {
-   "t": "2026-12-19T13:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
@@ -1665,9 +1666,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 154,
-    "shown": "154 species",
-    "t": "2026-12-20T02:45:44+00:00"
+    "value": 155,
+    "shown": "155 species",
+    "t": "2026-12-20T11:45:38+00:00"
    }
   ]
  },
