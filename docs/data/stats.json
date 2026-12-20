@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T00:30:44+00:00",
- "clock": 3000762880000,
+ "savedAt": "2026-12-20T00:45:44+00:00",
+ "clock": 3009762930000,
  "day": 161,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T00:30:44+00:00",
+   "lastSeen": "2026-12-20T00:45:44+00:00",
    "pals": 258,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -29,7 +29,7 @@
     "Hedgehog",
     "SheepBall"
    ],
-   "alphas": 35,
+   "alphas": 34,
    "topPals": [
     {
      "name": "Ragnahawk",
@@ -74,7 +74,7 @@
      "alpha": false
     }
    ],
-   "caught": 409,
+   "caught": 410,
    "favCatch": [
     [
      "FlameBambi",
@@ -250,13 +250,13 @@
    "camps": 4,
    "effigies": 4,
    "spheres": 1593,
-   "crafted": 26434,
+   "crafted": 26529,
    "areas": 60,
    "fastTravel": 68,
    "notes": 12,
    "npcs": 36,
    "seen": 152,
-   "technologies": 196
+   "technologies": 199
   },
   {
    "name": "Faycal",
@@ -264,7 +264,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T00:30:44+00:00",
+   "lastSeen": "2026-12-20T00:45:44+00:00",
    "pals": 114,
    "bestIv": {
     "name": "Female Soldier03",
@@ -440,21 +440,21 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 25655,
+   "crafted": 25750,
    "areas": 54,
    "fastTravel": 52,
    "notes": 7,
    "npcs": 7,
    "seen": 88,
-   "technologies": 201
+   "technologies": 202
   },
   {
    "name": "Dracule MiGoat",
    "level": 77,
-   "exp": 36361591,
+   "exp": 36437401,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T00:30:44+00:00",
+   "lastSeen": "2026-12-20T00:45:44+00:00",
    "pals": 124,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -645,13 +645,13 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1595,
-   "crafted": 26429,
+   "crafted": 26524,
    "areas": 57,
    "fastTravel": 50,
    "notes": 5,
    "npcs": 22,
    "seen": 104,
-   "technologies": 133
+   "technologies": 134
   },
   {
    "name": "Tiffie",
@@ -803,7 +803,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 26500,
+   "crafted": 26595,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -915,7 +915,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 14736,
+   "crafted": 14832,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1052,7 +1052,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 22109,
+   "crafted": 22205,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1182,7 +1182,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 25675,
+   "crafted": 25770,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
