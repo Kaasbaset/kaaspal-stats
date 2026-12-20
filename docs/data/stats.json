@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T18:31:08+00:00",
- "clock": 3648767720000,
+ "savedAt": "2026-12-20T18:45:38+00:00",
+ "clock": 3657467680000,
  "day": 195,
  "server": "Kaaspal",
  "players": [
@@ -255,8 +255,8 @@
    "dungeons": 27,
    "camps": 5,
    "effigies": 2,
-   "spheres": 1599,
-   "crafted": 38286,
+   "spheres": 1600,
+   "crafted": 39090,
    "areas": 72,
    "fastTravel": 77,
    "notes": 13,
@@ -469,8 +469,8 @@
    "dungeons": 14,
    "camps": 4,
    "effigies": 1,
-   "spheres": 1601,
-   "crafted": 38281,
+   "spheres": 1602,
+   "crafted": 39085,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -484,7 +484,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:31:08+00:00",
+   "lastSeen": "2026-12-20T18:45:38+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -661,8 +661,8 @@
    "dungeons": 9,
    "camps": 0,
    "effigies": 3,
-   "spheres": 1467,
-   "crafted": 37507,
+   "spheres": 1468,
+   "crafted": 38311,
    "areas": 55,
    "fastTravel": 53,
    "notes": 7,
@@ -825,8 +825,8 @@
    "dungeons": 7,
    "camps": 2,
    "effigies": 3,
-   "spheres": 1609,
-   "crafted": 38352,
+   "spheres": 1610,
+   "crafted": 39156,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -964,8 +964,8 @@
    "dungeons": 4,
    "camps": 2,
    "effigies": 7,
-   "spheres": 885,
-   "crafted": 33962,
+   "spheres": 886,
+   "crafted": 34766,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -975,11 +975,11 @@
   },
   {
    "name": "Drumar",
-   "level": 59,
-   "exp": 6339804,
+   "level": 60,
+   "exp": 6655863,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:31:08+00:00",
+   "lastSeen": "2026-12-20T18:45:38+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -998,7 +998,7 @@
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 59,
+     "level": 60,
      "lucky": false,
      "alpha": false
     },
@@ -1033,7 +1033,7 @@
     {
      "name": "Direhowl",
      "id": "Garm",
-     "level": 54,
+     "level": 55,
      "lucky": false,
      "alpha": false
     }
@@ -1071,19 +1071,19 @@
     "VolcanoDragon"
    ],
    "species": 15,
-   "bosses": 6,
+   "bosses": 7,
    "towers": 5,
    "dungeons": 1,
    "camps": 1,
    "effigies": 4,
-   "spheres": 307,
-   "crafted": 26589,
+   "spheres": 308,
+   "crafted": 27393,
    "areas": 27,
    "fastTravel": 18,
    "notes": 3,
    "npcs": 18,
    "seen": 15,
-   "technologies": 93
+   "technologies": 105
   },
   {
    "name": "KoldFang",
@@ -1206,8 +1206,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 1468,
-   "crafted": 37527,
+   "spheres": 1469,
+   "crafted": 38331,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1217,6 +1217,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T18:45:38+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 60"
+  },
+  {
+   "t": "2026-12-20T18:45:38+00:00",
+   "who": "Drumar",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
   {
    "t": "2026-12-20T18:31:08+00:00",
    "who": "Drumar",
@@ -1564,18 +1576,6 @@
    "who": "Dracule MiGoat",
    "kind": "level",
    "text": "reached level 79"
-  },
-  {
-   "t": "2026-12-20T01:45:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-20T01:45:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (112 total)"
   }
  ],
  "records": {
