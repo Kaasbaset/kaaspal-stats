@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T01:15:14+00:00",
- "clock": 3027462930000,
- "day": 162,
+ "savedAt": "2026-12-20T01:30:44+00:00",
+ "clock": 3036762920000,
+ "day": 163,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T01:15:14+00:00",
+   "lastSeen": "2026-12-20T01:30:44+00:00",
    "pals": 254,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -32,6 +32,20 @@
    "alphas": 34,
    "topPals": [
     {
+     "name": "Leaf Momonga",
+     "id": "LeafMomonga",
+     "level": 80,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "King Bahamut",
+     "id": "KingBahamut",
+     "level": 80,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
      "level": 80,
@@ -46,20 +60,6 @@
      "alpha": true
     },
     {
-     "name": "Leaf Momonga",
-     "id": "LeafMomonga",
-     "level": 79,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "King Bahamut",
-     "id": "KingBahamut",
-     "level": 79,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Chillet",
      "id": "WeaselDragon",
      "level": 78,
@@ -69,7 +69,7 @@
     {
      "name": "Blue Dragon",
      "id": "BlueDragon",
-     "level": 72,
+     "level": 74,
      "lucky": false,
      "alpha": false
     }
@@ -245,16 +245,16 @@
    ],
    "species": 152,
    "bosses": 29,
-   "towers": 4,
+   "towers": 5,
    "dungeons": 26,
    "camps": 4,
-   "effigies": 4,
+   "effigies": 8,
    "spheres": 1593,
-   "crafted": 26832,
-   "areas": 61,
-   "fastTravel": 69,
+   "crafted": 26900,
+   "areas": 64,
+   "fastTravel": 71,
    "notes": 12,
-   "npcs": 38,
+   "npcs": 40,
    "seen": 152,
    "technologies": 200
   },
@@ -440,7 +440,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 26053,
+   "crafted": 26121,
    "areas": 54,
    "fastTravel": 53,
    "notes": 7,
@@ -450,11 +450,11 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 77,
-   "exp": 37038585,
+   "level": 78,
+   "exp": 39195236,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T01:15:14+00:00",
+   "lastSeen": "2026-12-20T01:30:44+00:00",
    "pals": 125,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -477,9 +477,37 @@
     {
      "name": "Wing Golem",
      "id": "WingGolem",
+     "level": 77,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Suzaku",
+     "id": "Suzaku",
+     "level": 76,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "White Shield Dragon",
+     "id": "WhiteShieldDragon",
      "level": 76,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Anubis",
+     "id": "Anubis",
+     "level": 76,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Ghost Anglerfish Fire",
+     "id": "GhostAnglerfish_Fire",
+     "level": 76,
+     "lucky": false,
+     "alpha": false
     },
     {
      "name": "Leaf Momonga",
@@ -487,34 +515,6 @@
      "level": 75,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "King Bahamut",
-     "id": "KingBahamut",
-     "level": 75,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Suzaku",
-     "id": "Suzaku",
-     "level": 75,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "White Shield Dragon",
-     "id": "WhiteShieldDragon",
-     "level": 73,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Anubis",
-     "id": "Anubis",
-     "level": 73,
-     "lucky": false,
-     "alpha": true
     }
    ],
    "caught": 132,
@@ -641,16 +641,16 @@
    ],
    "species": 110,
    "bosses": 36,
-   "towers": 4,
+   "towers": 5,
    "dungeons": 14,
    "camps": 2,
-   "effigies": 3,
+   "effigies": 4,
    "spheres": 1595,
-   "crafted": 26827,
+   "crafted": 26895,
    "areas": 59,
    "fastTravel": 51,
-   "notes": 5,
-   "npcs": 25,
+   "notes": 6,
+   "npcs": 27,
    "seen": 105,
    "technologies": 135
   },
@@ -804,7 +804,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 26898,
+   "crafted": 26966,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -916,7 +916,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 15135,
+   "crafted": 15203,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1053,7 +1053,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 22508,
+   "crafted": 22576,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1183,7 +1183,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 26075,
+   "crafted": 26141,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1193,6 +1193,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T01:30:44+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-20T01:30:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 78"
+  },
+  {
+   "t": "2026-12-20T01:30:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
   {
    "t": "2026-12-20T01:15:14+00:00",
    "who": "Dracule MiGoat",
@@ -1534,24 +1552,6 @@
    "who": "Drumar",
    "kind": "level",
    "text": "reached level 53"
-  },
-  {
-   "t": "2026-12-19T12:30:44+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 46"
-  },
-  {
-   "t": "2026-12-19T12:15:14+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (106 total)"
-  },
-  {
-   "t": "2026-12-19T12:15:14+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
