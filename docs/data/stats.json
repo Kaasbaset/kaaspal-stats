@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T01:30:44+00:00",
- "clock": 3036762920000,
+ "savedAt": "2026-12-20T01:45:44+00:00",
+ "clock": 3045762860000,
  "day": 163,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T01:30:44+00:00",
+   "lastSeen": "2026-12-20T01:45:44+00:00",
    "pals": 254,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -69,7 +69,7 @@
     {
      "name": "Blue Dragon",
      "id": "BlueDragon",
-     "level": 74,
+     "level": 76,
      "lucky": false,
      "alpha": false
     }
@@ -245,16 +245,16 @@
    ],
    "species": 152,
    "bosses": 29,
-   "towers": 5,
+   "towers": 6,
    "dungeons": 26,
-   "camps": 4,
+   "camps": 5,
    "effigies": 8,
    "spheres": 1593,
-   "crafted": 26900,
-   "areas": 64,
+   "crafted": 26962,
+   "areas": 65,
    "fastTravel": 71,
    "notes": 12,
-   "npcs": 40,
+   "npcs": 41,
    "seen": 152,
    "technologies": 200
   },
@@ -440,7 +440,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 26121,
+   "crafted": 26183,
    "areas": 54,
    "fastTravel": 53,
    "notes": 7,
@@ -450,12 +450,12 @@
   },
   {
    "name": "Dracule MiGoat",
-   "level": 78,
-   "exp": 39195236,
+   "level": 79,
+   "exp": 42107813,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T01:30:44+00:00",
-   "pals": 125,
+   "lastSeen": "2026-12-20T01:45:44+00:00",
+   "pals": 127,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -477,35 +477,35 @@
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Suzaku",
      "id": "Suzaku",
-     "level": 76,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "White Shield Dragon",
      "id": "WhiteShieldDragon",
-     "level": 76,
+     "level": 78,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 76,
+     "level": 78,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Ghost Anglerfish Fire",
      "id": "GhostAnglerfish_Fire",
-     "level": 76,
+     "level": 78,
      "lucky": false,
      "alpha": false
     },
@@ -517,7 +517,7 @@
      "alpha": false
     }
    ],
-   "caught": 132,
+   "caught": 134,
    "favCatch": [
     [
      "SheepBall",
@@ -578,6 +578,7 @@
     "GrassMammoth",
     "GrassMinotaur",
     "GrassPanda",
+    "GuardianDog",
     "HawkBird",
     "Hedgehog",
     "Hedgehog_Ice",
@@ -598,6 +599,7 @@
     "LizardMan_Fire",
     "Manticore_Dark",
     "Monkey_Fire",
+    "Mutant",
     "NegativeKoala",
     "NegativeOctopus",
     "NightBlueHorse",
@@ -639,19 +641,19 @@
     "WindChimes",
     "WingGolem"
    ],
-   "species": 110,
+   "species": 112,
    "bosses": 36,
-   "towers": 5,
+   "towers": 6,
    "dungeons": 14,
-   "camps": 2,
+   "camps": 3,
    "effigies": 4,
    "spheres": 1595,
-   "crafted": 26895,
+   "crafted": 26957,
    "areas": 59,
    "fastTravel": 51,
    "notes": 6,
    "npcs": 27,
-   "seen": 105,
+   "seen": 107,
    "technologies": 135
   },
   {
@@ -804,7 +806,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 26966,
+   "crafted": 27028,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -916,7 +918,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 15203,
+   "crafted": 15265,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1053,7 +1055,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 22576,
+   "crafted": 22638,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1183,7 +1185,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 26141,
+   "crafted": 26203,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1193,6 +1195,42 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Cheesebeast69",
+   "kind": "camps",
+   "text": "conquered an enemy camp"
+  },
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "level",
+   "text": "reached level 79"
+  },
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (112 total)"
+  },
+  {
+   "t": "2026-12-20T01:45:44+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "camps",
+   "text": "conquered an enemy camp"
+  },
   {
    "t": "2026-12-20T01:30:44+00:00",
    "who": "Cheesebeast69",
@@ -1516,42 +1554,6 @@
    "who": "Bigdollo010",
    "kind": "level",
    "text": "reached level 49"
-  },
-  {
-   "t": "2026-12-19T12:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-19T12:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "bosses",
-   "text": "defeated 2 field bosses"
-  },
-  {
-   "t": "2026-12-19T12:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (30 total)"
-  },
-  {
-   "t": "2026-12-19T12:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-19T12:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-19T12:30:44+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 53"
   }
  ],
  "records": {
