@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T13:45:38+00:00",
- "clock": 3477467730000,
- "day": 186,
+ "savedAt": "2026-12-20T14:00:38+00:00",
+ "clock": 3486467770000,
+ "day": 187,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T13:45:38+00:00",
-   "pals": 259,
+   "lastSeen": "2026-12-20T14:00:38+00:00",
+   "pals": 254,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -74,7 +74,7 @@
      "alpha": false
     }
    ],
-   "caught": 425,
+   "caught": 427,
    "favCatch": [
     [
      "FlameBambi",
@@ -255,7 +255,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 1594,
-   "crafted": 34443,
+   "crafted": 34813,
    "areas": 70,
    "fastTravel": 76,
    "notes": 13,
@@ -469,7 +469,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1596,
-   "crafted": 34438,
+   "crafted": 34808,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -659,7 +659,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1462,
-   "crafted": 33664,
+   "crafted": 34035,
    "areas": 54,
    "fastTravel": 53,
    "notes": 7,
@@ -670,10 +670,10 @@
   {
    "name": "Tiffie",
    "level": 73,
-   "exp": 23097621,
+   "exp": 23515824,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T13:45:38+00:00",
+   "lastSeen": "2026-12-20T14:00:38+00:00",
    "pals": 99,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -690,6 +690,13 @@
    "alphas": 10,
    "topPals": [
     {
+     "name": "Helzephyr",
+     "id": "HadesBird",
+     "level": 72,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Anubis",
      "id": "Anubis",
      "level": 72,
@@ -697,22 +704,15 @@
      "alpha": true
     },
     {
-     "name": "Ronin Dark",
-     "id": "Ronin_Dark",
-     "level": 71,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Helzephyr",
-     "id": "HadesBird",
-     "level": 71,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Umihebi Fire",
      "id": "Umihebi_Fire",
+     "level": 72,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Ronin Dark",
+     "id": "Ronin_Dark",
      "level": 71,
      "lucky": false,
      "alpha": false
@@ -822,8 +822,8 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1604,
-   "crafted": 34509,
-   "areas": 55,
+   "crafted": 34879,
+   "areas": 56,
    "fastTravel": 41,
    "notes": 4,
    "npcs": 9,
@@ -833,15 +833,15 @@
   {
    "name": "Bigdollo010",
    "level": 60,
-   "exp": 6656285,
+   "exp": 6924912,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T13:45:38+00:00",
+   "lastSeen": "2026-12-20T14:00:38+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
     "id": "WingGolem",
-    "level": 58,
+    "level": 59,
     "hp": 96,
     "atk": 86,
     "def": 95,
@@ -864,28 +864,28 @@
     {
      "name": "Chillet",
      "id": "WeaselDragon",
-     "level": 58,
+     "level": 59,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 58,
+     "level": 59,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Thunder Bird",
      "id": "ThunderBird",
-     "level": 57,
+     "level": 58,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "King Bahamut",
      "id": "KingBahamut",
-     "level": 56,
+     "level": 57,
      "lucky": false,
      "alpha": false
     },
@@ -961,7 +961,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 880,
-   "crafted": 30119,
+   "crafted": 30489,
    "areas": 26,
    "fastTravel": 31,
    "notes": 5,
@@ -1073,7 +1073,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 302,
-   "crafted": 22746,
+   "crafted": 23116,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1203,7 +1203,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1463,
-   "crafted": 33684,
+   "crafted": 34055,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
