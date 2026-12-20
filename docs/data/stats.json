@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T22:45:38+00:00",
- "clock": 3801467760000,
- "day": 203,
+ "savedAt": "2026-12-20T23:01:08+00:00",
+ "clock": 3810767760000,
+ "day": 204,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,17 +10,17 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:45:38+00:00",
-   "pals": 310,
+   "lastSeen": "2026-12-20T23:01:08+00:00",
+   "pals": 324,
    "bestIv": {
-    "name": "Shark Kid Fire",
-    "id": "SharkKid_Fire",
-    "level": 32,
-    "hp": 81,
-    "atk": 100,
-    "def": 100,
+    "name": "Dome Armor Dragon",
+    "id": "DomeArmorDragon",
+    "level": 1,
+    "hp": 92,
+    "atk": 97,
+    "def": 99,
     "lucky": false,
-    "alpha": false
+    "alpha": true
    },
    "lucky": 6,
    "luckyDeck": [
@@ -31,7 +31,7 @@
     "PinkRabbit",
     "SheepBall"
    ],
-   "alphas": 35,
+   "alphas": 39,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -76,7 +76,7 @@
      "alpha": true
     }
    ],
-   "caught": 533,
+   "caught": 547,
    "favCatch": [
     [
      "LazyCatfish",
@@ -176,6 +176,7 @@
     "Kelpie",
     "Kelpie_Fire",
     "KendoFrog",
+    "KendoFrog_Dark",
     "KingAlpaca",
     "KingBahamut",
     "Kirin",
@@ -254,19 +255,19 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 167,
+   "species": 168,
    "bosses": 29,
    "towers": 7,
    "dungeons": 28,
    "camps": 5,
-   "effigies": 3,
+   "effigies": 4,
    "spheres": 1692,
-   "crafted": 48906,
+   "crafted": 49259,
    "areas": 74,
-   "fastTravel": 79,
+   "fastTravel": 81,
    "notes": 13,
    "npcs": 42,
-   "seen": 161,
+   "seen": 162,
    "technologies": 242
   },
   {
@@ -477,7 +478,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 48901,
+   "crafted": 49254,
    "areas": 63,
    "fastTravel": 57,
    "notes": 7,
@@ -491,7 +492,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:45:38+00:00",
+   "lastSeen": "2026-12-20T23:01:08+00:00",
    "pals": 120,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -666,15 +667,15 @@
     "WoolFox"
    ],
    "species": 99,
-   "bosses": 28,
+   "bosses": 29,
    "towers": 5,
    "dungeons": 12,
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 48127,
-   "areas": 68,
-   "fastTravel": 67,
+   "crafted": 48480,
+   "areas": 69,
+   "fastTravel": 68,
    "notes": 7,
    "npcs": 8,
    "seen": 93,
@@ -682,11 +683,11 @@
   },
   {
    "name": "Tiffie",
-   "level": 78,
-   "exp": 41376823,
+   "level": 79,
+   "exp": 41588053,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:45:38+00:00",
+   "lastSeen": "2026-12-20T23:01:08+00:00",
    "pals": 123,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -842,7 +843,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 48972,
+   "crafted": 49325,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -853,10 +854,10 @@
   {
    "name": "Drumar",
    "level": 68,
-   "exp": 14593378,
+   "exp": 14807435,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:45:38+00:00",
+   "lastSeen": "2026-12-20T23:01:08+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Purple Spider",
@@ -875,7 +876,7 @@
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 67,
+     "level": 68,
      "lucky": false,
      "alpha": false
     },
@@ -958,11 +959,11 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 37209,
+   "crafted": 37562,
    "areas": 40,
    "fastTravel": 26,
    "notes": 4,
-   "npcs": 20,
+   "npcs": 21,
    "seen": 19,
    "technologies": 115
   },
@@ -1097,7 +1098,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 44582,
+   "crafted": 44935,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1227,7 +1228,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 48147,
+   "crafted": 48500,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1237,6 +1238,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T23:01:08+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (168 total)"
+  },
+  {
+   "t": "2026-12-20T23:01:08+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed 4 Alpha Pals"
+  },
+  {
+   "t": "2026-12-20T23:01:08+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-20T23:01:08+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 79"
+  },
   {
    "t": "2026-12-20T22:45:38+00:00",
    "who": "Dracule MiGoat",
@@ -1572,30 +1597,6 @@
    "who": "Drumar",
    "kind": "level",
    "text": "reached level 59"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Faycal",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (96 total)"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Faycal",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
@@ -1685,26 +1686,26 @@
    {
     "id": "iv",
     "label": "Best IV Pal",
-    "who": "Dracule MiGoat",
-    "value": 285,
-    "shown": "Fire Cult Flame Thrower 285/300",
-    "t": "2026-12-17T22:45:39+00:00"
+    "who": "Cheesebeast69",
+    "value": 288,
+    "shown": "Dome Armor Dragon 288/300",
+    "t": "2026-12-20T23:01:08+00:00"
    },
    {
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 310,
-    "shown": "310 Pals",
-    "t": "2026-12-20T22:45:38+00:00"
+    "value": 324,
+    "shown": "324 Pals",
+    "t": "2026-12-20T23:01:08+00:00"
    },
    {
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 167,
-    "shown": "167 species",
-    "t": "2026-12-20T22:30:38+00:00"
+    "value": 168,
+    "shown": "168 species",
+    "t": "2026-12-20T23:01:08+00:00"
    }
   ]
  },
