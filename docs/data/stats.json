@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T21:45:38+00:00",
- "clock": 3765467690000,
- "day": 201,
+ "savedAt": "2026-12-20T22:02:08+00:00",
+ "clock": 3775367790000,
+ "day": 202,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:45:38+00:00",
+   "lastSeen": "2026-12-20T22:02:08+00:00",
    "pals": 288,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -69,11 +69,11 @@
      "alpha": true
     },
     {
-     "name": "Blue Dragon",
-     "id": "BlueDragon",
+     "name": "Poseidon Orca",
+     "id": "PoseidonOrca",
      "level": 78,
      "lucky": false,
-     "alpha": false
+     "alpha": true
     }
    ],
    "caught": 511,
@@ -260,7 +260,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1692,
-   "crafted": 47143,
+   "crafted": 47491,
    "areas": 73,
    "fastTravel": 78,
    "notes": 13,
@@ -474,7 +474,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 47138,
+   "crafted": 47486,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -488,8 +488,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:45:38+00:00",
-   "pals": 119,
+   "lastSeen": "2026-12-20T22:02:08+00:00",
+   "pals": 120,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -552,7 +552,7 @@
      "alpha": true
     }
    ],
-   "caught": 137,
+   "caught": 138,
    "favCatch": [
     [
      "RedArmorBird",
@@ -603,6 +603,7 @@
     "Gorilla",
     "GrassGolem",
     "GrassMammoth",
+    "HadesBird_Electric",
     "HawkBird",
     "Hedgehog_Ice",
     "IceDeer",
@@ -661,28 +662,28 @@
     "WingGolem_Fire",
     "WoolFox"
    ],
-   "species": 98,
+   "species": 99,
    "bosses": 28,
    "towers": 5,
    "dungeons": 12,
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 46364,
-   "areas": 66,
-   "fastTravel": 66,
+   "crafted": 46712,
+   "areas": 67,
+   "fastTravel": 67,
    "notes": 7,
    "npcs": 8,
-   "seen": 92,
+   "seen": 93,
    "technologies": 221
   },
   {
    "name": "Tiffie",
    "level": 78,
-   "exp": 40627224,
+   "exp": 40754725,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:45:38+00:00",
+   "lastSeen": "2026-12-20T22:02:08+00:00",
    "pals": 123,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -838,7 +839,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 47209,
+   "crafted": 47557,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -954,7 +955,7 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 35446,
+   "crafted": 35794,
    "areas": 40,
    "fastTravel": 26,
    "notes": 4,
@@ -1093,7 +1094,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 42819,
+   "crafted": 43167,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1223,7 +1224,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 46384,
+   "crafted": 46732,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1233,6 +1234,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T22:02:08+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (99 total)"
+  },
   {
    "t": "2026-12-20T21:31:08+00:00",
    "who": "Cheesebeast69",
@@ -1586,12 +1593,6 @@
    "who": "Bigdollo010",
    "kind": "level",
    "text": "reached level 63"
-  },
-  {
-   "t": "2026-12-20T15:01:08+00:00",
-   "who": "Bigdollo010",
-   "kind": "towers",
-   "text": "beat a tower boss"
   }
  ],
  "records": {
