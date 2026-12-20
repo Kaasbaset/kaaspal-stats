@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T20:30:38+00:00",
- "clock": 3720467720000,
+ "savedAt": "2026-12-20T20:45:38+00:00",
+ "clock": 3729467760000,
  "day": 199,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T20:30:38+00:00",
-   "pals": 282,
+   "lastSeen": "2026-12-20T20:45:38+00:00",
+   "pals": 283,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -258,7 +258,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1691,
-   "crafted": 46043,
+   "crafted": 46384,
    "areas": 72,
    "fastTravel": 77,
    "notes": 13,
@@ -472,7 +472,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1693,
-   "crafted": 46038,
+   "crafted": 46379,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -486,8 +486,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T20:30:38+00:00",
-   "pals": 119,
+   "lastSeen": "2026-12-20T20:45:38+00:00",
+   "pals": 118,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -665,7 +665,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1559,
-   "crafted": 45264,
+   "crafted": 45605,
    "areas": 62,
    "fastTravel": 61,
    "notes": 7,
@@ -675,12 +675,12 @@
   },
   {
    "name": "Tiffie",
-   "level": 75,
-   "exp": 28248196,
+   "level": 76,
+   "exp": 32644411,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T20:30:38+00:00",
-   "pals": 106,
+   "lastSeen": "2026-12-20T20:45:38+00:00",
+   "pals": 120,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -691,21 +691,44 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 0,
-   "luckyDeck": [],
-   "alphas": 11,
+   "lucky": 1,
+   "luckyDeck": [
+    "OctopusGirl_Neutral"
+   ],
+   "alphas": 13,
    "topPals": [
     {
      "name": "Ronin Dark",
      "id": "Ronin_Dark",
-     "level": 73,
+     "level": 74,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Helzephyr",
      "id": "HadesBird",
-     "level": 73,
+     "level": 74,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Anubis",
+     "id": "Anubis",
+     "level": 74,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Umihebi Fire",
+     "id": "Umihebi_Fire",
+     "level": 74,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Wind Chimes",
+     "id": "WindChimes",
+     "level": 74,
      "lucky": false,
      "alpha": false
     },
@@ -715,31 +738,14 @@
      "level": 73,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Anubis",
-     "id": "Anubis",
-     "level": 73,
-     "lucky": false,
-     "alpha": true
-    },
-    {
-     "name": "Wind Chimes",
-     "id": "WindChimes",
-     "level": 73,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Umihebi Fire",
-     "id": "Umihebi_Fire",
-     "level": 72,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 104,
+   "caught": 118,
    "favCatch": [
+    [
+     "JetDragon",
+     15
+    ],
     [
      "Umihebi_Fire",
      11
@@ -747,10 +753,6 @@
     [
      "ChickenPal",
      10
-    ],
-    [
-     "JetDragon",
-     5
     ]
    ],
    "deck": [
@@ -798,6 +800,8 @@
     "Monkey",
     "NaughtyCat",
     "NightFox",
+    "NightLady",
+    "OctopusGirl_Neutral",
     "Penguin",
     "PinkCat",
     "PlantSlime",
@@ -816,34 +820,35 @@
     "Umihebi_Fire",
     "WeaselDragon",
     "WeaselDragon_Fire",
+    "WhiteAlienDragon",
     "WhiteMoth",
     "WhiteMoth_Neutral",
     "WindChimes",
     "WingGolem",
     "WizardOwl"
    ],
-   "species": 68,
+   "species": 71,
    "bosses": 14,
    "towers": 3,
    "dungeons": 7,
    "camps": 2,
    "effigies": 3,
    "spheres": 1701,
-   "crafted": 46109,
+   "crafted": 46450,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
    "npcs": 9,
-   "seen": 69,
+   "seen": 72,
    "technologies": 110
   },
   {
    "name": "Drumar",
    "level": 67,
-   "exp": 13820316,
+   "exp": 13881482,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T20:30:38+00:00",
+   "lastSeen": "2026-12-20T20:45:38+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Purple Spider",
@@ -862,7 +867,7 @@
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 66,
+     "level": 67,
      "lucky": false,
      "alpha": false
     },
@@ -945,13 +950,13 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 399,
-   "crafted": 34346,
+   "crafted": 34687,
    "areas": 37,
    "fastTravel": 25,
    "notes": 4,
    "npcs": 19,
    "seen": 19,
-   "technologies": 105
+   "technologies": 115
   },
   {
    "name": "Bigdollo010",
@@ -1084,7 +1089,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 977,
-   "crafted": 41719,
+   "crafted": 42060,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1214,7 +1219,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1560,
-   "crafted": 45284,
+   "crafted": 45625,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1224,6 +1229,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T20:45:38+00:00",
+   "who": "Tiffie",
+   "kind": "level",
+   "text": "reached level 76"
+  },
+  {
+   "t": "2026-12-20T20:45:38+00:00",
+   "who": "Tiffie",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-20T20:45:38+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 3 new species to the Paldeck (71 total)"
+  },
+  {
+   "t": "2026-12-20T20:45:38+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-20T20:30:38+00:00",
    "who": "Cheesebeast69",
@@ -1559,30 +1588,6 @@
    "who": "Bigdollo010",
    "kind": "level",
    "text": "reached level 60"
-  },
-  {
-   "t": "2026-12-20T13:31:08+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 59"
-  },
-  {
-   "t": "2026-12-20T13:31:08+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (40 total)"
-  },
-  {
-   "t": "2026-12-20T13:15:38+00:00",
-   "who": "Bigdollo010",
-   "kind": "level",
-   "text": "reached level 58"
-  },
-  {
-   "t": "2026-12-20T13:15:38+00:00",
-   "who": "Bigdollo010",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
