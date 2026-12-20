@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T02:45:44+00:00",
- "clock": 3081762930000,
- "day": 165,
+ "savedAt": "2026-12-20T03:01:14+00:00",
+ "clock": 3091062840000,
+ "day": 166,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-20T02:45:44+00:00",
-   "pals": 258,
+   "online": false,
+   "lastSeen": "2026-12-20T03:00:10+00:00",
+   "pals": 255,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -69,7 +69,7 @@
     {
      "name": "Blue Dragon",
      "id": "BlueDragon",
-     "level": 77,
+     "level": 78,
      "lucky": false,
      "alpha": false
     }
@@ -252,7 +252,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1593,
-   "crafted": 28576,
+   "crafted": 28650,
    "areas": 65,
    "fastTravel": 72,
    "notes": 12,
@@ -266,8 +266,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T02:45:44+00:00",
-   "pals": 132,
+   "lastSeen": "2026-12-20T03:00:50+00:00",
+   "pals": 133,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -294,29 +294,29 @@
      "alpha": true
     },
     {
-     "name": "Suzaku",
-     "id": "Suzaku",
-     "level": 78,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "White Shield Dragon",
      "id": "WhiteShieldDragon",
-     "level": 78,
+     "level": 79,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 78,
+     "level": 79,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "Ghost Anglerfish Fire",
      "id": "GhostAnglerfish_Fire",
+     "level": 79,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Suzaku",
+     "id": "Suzaku",
      "level": 78,
      "lucky": false,
      "alpha": false
@@ -329,7 +329,7 @@
      "alpha": false
     }
    ],
-   "caught": 138,
+   "caught": 139,
    "favCatch": [
     [
      "SheepBall",
@@ -411,6 +411,7 @@
     "LizardMan",
     "LizardMan_Fire",
     "Manticore_Dark",
+    "MimicDog",
     "Monkey_Fire",
     "Mutant",
     "NegativeKoala",
@@ -455,19 +456,19 @@
     "WindChimes",
     "WingGolem"
    ],
-   "species": 114,
+   "species": 115,
    "bosses": 37,
    "towers": 6,
    "dungeons": 14,
    "camps": 4,
-   "effigies": 6,
+   "effigies": 1,
    "spheres": 1595,
-   "crafted": 28571,
-   "areas": 60,
-   "fastTravel": 55,
+   "crafted": 28645,
+   "areas": 61,
+   "fastTravel": 56,
    "notes": 7,
    "npcs": 27,
-   "seen": 109,
+   "seen": 110,
    "technologies": 136
   },
   {
@@ -652,7 +653,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 27797,
+   "crafted": 27871,
    "areas": 54,
    "fastTravel": 53,
    "notes": 7,
@@ -810,7 +811,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 28642,
+   "crafted": 28716,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -922,7 +923,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 16879,
+   "crafted": 16953,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1059,7 +1060,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 24252,
+   "crafted": 24326,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1189,7 +1190,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 27817,
+   "crafted": 27891,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1199,6 +1200,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T03:01:14+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (115 total)"
+  },
   {
    "t": "2026-12-20T02:45:44+00:00",
    "who": "Cheesebeast69",
@@ -1552,12 +1559,6 @@
    "who": "Bigdollo010",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-19T13:45:14+00:00",
-   "who": "Bigdollo010",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (32 total)"
   }
  ],
  "records": {
