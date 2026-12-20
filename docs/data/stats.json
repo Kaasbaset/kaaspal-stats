@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T00:45:44+00:00",
- "clock": 3009762930000,
- "day": 161,
+ "savedAt": "2026-12-20T01:00:44+00:00",
+ "clock": 3018762810000,
+ "day": 162,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T00:45:44+00:00",
+   "lastSeen": "2026-12-20T01:00:44+00:00",
    "pals": 258,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -250,11 +250,11 @@
    "camps": 4,
    "effigies": 4,
    "spheres": 1593,
-   "crafted": 26529,
+   "crafted": 26712,
    "areas": 60,
    "fastTravel": 68,
    "notes": 12,
-   "npcs": 36,
+   "npcs": 38,
    "seen": 152,
    "technologies": 199
   },
@@ -263,8 +263,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-20T00:45:44+00:00",
+   "online": false,
+   "lastSeen": "2026-12-20T00:48:44+00:00",
    "pals": 114,
    "bestIv": {
     "name": "Female Soldier03",
@@ -440,9 +440,9 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1461,
-   "crafted": 25750,
+   "crafted": 25933,
    "areas": 54,
-   "fastTravel": 52,
+   "fastTravel": 53,
    "notes": 7,
    "npcs": 7,
    "seen": 88,
@@ -451,10 +451,10 @@
   {
    "name": "Dracule MiGoat",
    "level": 77,
-   "exp": 36437401,
+   "exp": 36538299,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T00:45:44+00:00",
+   "lastSeen": "2026-12-20T01:00:44+00:00",
    "pals": 124,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -503,16 +503,16 @@
      "alpha": false
     },
     {
-     "name": "Poseidon Orca",
-     "id": "PoseidonOrca",
-     "level": 72,
+     "name": "White Shield Dragon",
+     "id": "WhiteShieldDragon",
+     "level": 73,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "White Shield Dragon",
-     "id": "WhiteShieldDragon",
-     "level": 72,
+     "name": "Anubis",
+     "id": "Anubis",
+     "level": 73,
      "lucky": false,
      "alpha": true
     }
@@ -645,13 +645,13 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1595,
-   "crafted": 26524,
+   "crafted": 26707,
    "areas": 57,
    "fastTravel": 50,
    "notes": 5,
    "npcs": 22,
    "seen": 104,
-   "technologies": 134
+   "technologies": 135
   },
   {
    "name": "Tiffie",
@@ -803,7 +803,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1603,
-   "crafted": 26595,
+   "crafted": 26778,
    "areas": 53,
    "fastTravel": 40,
    "notes": 4,
@@ -915,7 +915,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 301,
-   "crafted": 14832,
+   "crafted": 15015,
    "areas": 27,
    "fastTravel": 17,
    "notes": 3,
@@ -1052,7 +1052,7 @@
    "camps": 1,
    "effigies": 6,
    "spheres": 879,
-   "crafted": 22205,
+   "crafted": 22388,
    "areas": 24,
    "fastTravel": 26,
    "notes": 5,
@@ -1182,7 +1182,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1462,
-   "crafted": 25770,
+   "crafted": 25953,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
