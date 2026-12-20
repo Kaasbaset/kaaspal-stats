@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T22:30:38+00:00",
- "clock": 3792467770000,
+ "savedAt": "2026-12-20T22:45:38+00:00",
+ "clock": 3801467760000,
  "day": 203,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:30:38+00:00",
-   "pals": 308,
+   "lastSeen": "2026-12-20T22:45:38+00:00",
+   "pals": 310,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -22,7 +22,7 @@
     "lucky": false,
     "alpha": false
    },
-   "lucky": 7,
+   "lucky": 6,
    "luckyDeck": [
     "Carbunclo",
     "ChickenPal",
@@ -76,7 +76,7 @@
      "alpha": true
     }
    ],
-   "caught": 531,
+   "caught": 533,
    "favCatch": [
     [
      "LazyCatfish",
@@ -261,22 +261,22 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1692,
-   "crafted": 48582,
+   "crafted": 48906,
    "areas": 74,
    "fastTravel": 79,
    "notes": 13,
    "npcs": 42,
    "seen": 161,
-   "technologies": 239
+   "technologies": 242
   },
   {
    "name": "Dracule MiGoat",
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-20T22:30:19+00:00",
-   "pals": 140,
+   "online": false,
+   "lastSeen": "2026-12-20T22:34:27+00:00",
+   "pals": 141,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -293,19 +293,19 @@
     "Ganesha",
     "Werewolf"
    ],
-   "alphas": 38,
+   "alphas": 39,
    "topPals": [
     {
      "name": "Wing Golem",
      "id": "WingGolem",
-     "level": 79,
+     "level": 80,
      "lucky": false,
      "alpha": true
     },
     {
      "name": "White Shield Dragon",
      "id": "WhiteShieldDragon",
-     "level": 79,
+     "level": 80,
      "lucky": false,
      "alpha": true
     },
@@ -338,7 +338,7 @@
      "alpha": false
     }
    ],
-   "caught": 144,
+   "caught": 145,
    "favCatch": [
     [
      "SheepBall",
@@ -407,6 +407,7 @@
     "Horus",
     "IceCrocodile",
     "IceHorse",
+    "IceHorse_Dark",
     "Kelpie_Fire",
     "KendoFrog",
     "KingAlpaca",
@@ -469,19 +470,19 @@
     "WindChimes",
     "WingGolem"
    ],
-   "species": 119,
-   "bosses": 37,
+   "species": 120,
+   "bosses": 38,
    "towers": 7,
    "dungeons": 14,
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 48577,
-   "areas": 62,
+   "crafted": 48901,
+   "areas": 63,
    "fastTravel": 57,
    "notes": 7,
    "npcs": 40,
-   "seen": 114,
+   "seen": 115,
    "technologies": 137
   },
   {
@@ -490,7 +491,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:30:38+00:00",
+   "lastSeen": "2026-12-20T22:45:38+00:00",
    "pals": 120,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -671,8 +672,8 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 47803,
-   "areas": 67,
+   "crafted": 48127,
+   "areas": 68,
    "fastTravel": 67,
    "notes": 7,
    "npcs": 8,
@@ -682,10 +683,10 @@
   {
    "name": "Tiffie",
    "level": 78,
-   "exp": 41065410,
+   "exp": 41376823,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:30:38+00:00",
+   "lastSeen": "2026-12-20T22:45:38+00:00",
    "pals": 123,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -714,20 +715,20 @@
     {
      "name": "Anubis",
      "id": "Anubis",
-     "level": 76,
+     "level": 77,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "Umihebi Fire",
-     "id": "Umihebi_Fire",
-     "level": 76,
+     "name": "Wind Chimes",
+     "id": "WindChimes",
+     "level": 77,
      "lucky": false,
      "alpha": false
     },
     {
-     "name": "Wind Chimes",
-     "id": "WindChimes",
+     "name": "Umihebi Fire",
+     "id": "Umihebi_Fire",
      "level": 76,
      "lucky": false,
      "alpha": false
@@ -841,7 +842,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 48648,
+   "crafted": 48972,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -852,15 +853,15 @@
   {
    "name": "Drumar",
    "level": 68,
-   "exp": 14397258,
+   "exp": 14593378,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-20T21:22:25+00:00",
+   "online": true,
+   "lastSeen": "2026-12-20T22:45:38+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Purple Spider",
     "id": "PurpleSpider",
-    "level": 35,
+    "level": 45,
     "hp": 92,
     "atk": 80,
     "def": 86,
@@ -957,7 +958,7 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 36874,
+   "crafted": 37209,
    "areas": 40,
    "fastTravel": 26,
    "notes": 4,
@@ -1096,7 +1097,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 44258,
+   "crafted": 44582,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1226,7 +1227,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 47823,
+   "crafted": 48147,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1236,6 +1237,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T22:45:38+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-20T22:45:38+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (120 total)"
+  },
+  {
+   "t": "2026-12-20T22:45:38+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-20T22:30:38+00:00",
    "who": "Cheesebeast69",
@@ -1577,24 +1596,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 58"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Drumar",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-20T18:07:08+00:00",
-   "who": "Drumar",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
@@ -1693,9 +1694,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 308,
-    "shown": "308 Pals",
-    "t": "2026-12-20T22:30:38+00:00"
+    "value": 310,
+    "shown": "310 Pals",
+    "t": "2026-12-20T22:45:38+00:00"
    },
    {
     "id": "species",
