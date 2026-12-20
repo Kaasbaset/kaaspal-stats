@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T18:07:08+00:00",
- "clock": 3634367750000,
- "day": 194,
+ "savedAt": "2026-12-20T18:15:38+00:00",
+ "clock": 3639467750000,
+ "day": 195,
  "server": "Kaaspal",
  "players": [
   {
@@ -256,7 +256,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 1594,
-   "crafted": 37994,
+   "crafted": 38062,
    "areas": 72,
    "fastTravel": 77,
    "notes": 13,
@@ -470,7 +470,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1596,
-   "crafted": 37989,
+   "crafted": 38057,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -484,7 +484,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:07:08+00:00",
+   "lastSeen": "2026-12-20T18:15:38+00:00",
    "pals": 116,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -543,7 +543,7 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     }
@@ -662,7 +662,7 @@
    "camps": 0,
    "effigies": 3,
    "spheres": 1462,
-   "crafted": 37215,
+   "crafted": 37283,
    "areas": 55,
    "fastTravel": 53,
    "notes": 7,
@@ -826,7 +826,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1604,
-   "crafted": 38060,
+   "crafted": 38128,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -965,7 +965,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 880,
-   "crafted": 33670,
+   "crafted": 33738,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -975,11 +975,11 @@
   },
   {
    "name": "Drumar",
-   "level": 58,
-   "exp": 5734822,
+   "level": 59,
+   "exp": 6022375,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:07:08+00:00",
+   "lastSeen": "2026-12-20T18:15:38+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
@@ -1077,7 +1077,7 @@
    "camps": 1,
    "effigies": 4,
    "spheres": 302,
-   "crafted": 26297,
+   "crafted": 26365,
    "areas": 27,
    "fastTravel": 18,
    "notes": 3,
@@ -1207,7 +1207,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1463,
-   "crafted": 37235,
+   "crafted": 37303,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1217,6 +1217,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T18:15:38+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 59"
+  },
   {
    "t": "2026-12-20T18:07:08+00:00",
    "who": "Faycal",
@@ -1570,12 +1576,6 @@
    "who": "Dracule MiGoat",
    "kind": "camps",
    "text": "conquered an enemy camp"
-  },
-  {
-   "t": "2026-12-20T01:30:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "towers",
-   "text": "beat a tower boss"
   }
  ],
  "records": {
