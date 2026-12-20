@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T22:02:08+00:00",
- "clock": 3775367790000,
+ "savedAt": "2026-12-20T22:15:38+00:00",
+ "clock": 3783467680000,
  "day": 202,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:02:08+00:00",
-   "pals": 288,
+   "lastSeen": "2026-12-20T22:15:38+00:00",
+   "pals": 298,
    "bestIv": {
     "name": "Shark Kid Fire",
     "id": "SharkKid_Fire",
@@ -76,7 +76,7 @@
      "alpha": true
     }
    ],
-   "caught": 511,
+   "caught": 521,
    "favCatch": [
     [
      "LazyCatfish",
@@ -260,7 +260,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1692,
-   "crafted": 47491,
+   "crafted": 48214,
    "areas": 73,
    "fastTravel": 78,
    "notes": 13,
@@ -474,7 +474,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 47486,
+   "crafted": 48209,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -488,7 +488,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:02:08+00:00",
+   "lastSeen": "2026-12-20T22:15:38+00:00",
    "pals": 120,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -669,7 +669,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 46712,
+   "crafted": 47435,
    "areas": 67,
    "fastTravel": 67,
    "notes": 7,
@@ -680,10 +680,10 @@
   {
    "name": "Tiffie",
    "level": 78,
-   "exp": 40754725,
+   "exp": 40861538,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T22:02:08+00:00",
+   "lastSeen": "2026-12-20T22:15:38+00:00",
    "pals": 123,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -839,7 +839,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 47557,
+   "crafted": 48280,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -955,7 +955,7 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 35794,
+   "crafted": 36517,
    "areas": 40,
    "fastTravel": 26,
    "notes": 4,
@@ -1094,7 +1094,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 43167,
+   "crafted": 43890,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1224,7 +1224,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 46732,
+   "crafted": 47455,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1691,9 +1691,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 288,
-    "shown": "288 Pals",
-    "t": "2026-12-20T21:31:08+00:00"
+    "value": 298,
+    "shown": "298 Pals",
+    "t": "2026-12-20T22:15:38+00:00"
    },
    {
     "id": "species",
