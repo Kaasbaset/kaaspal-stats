@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-20T18:45:38+00:00",
- "clock": 3657467680000,
- "day": 195,
+ "savedAt": "2026-12-20T19:00:38+00:00",
+ "clock": 3666467790000,
+ "day": 196,
  "server": "Kaaspal",
  "players": [
   {
@@ -256,7 +256,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 1600,
-   "crafted": 39090,
+   "crafted": 39199,
    "areas": 72,
    "fastTravel": 77,
    "notes": 13,
@@ -470,7 +470,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1602,
-   "crafted": 39085,
+   "crafted": 39199,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -484,8 +484,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:45:38+00:00",
-   "pals": 116,
+   "lastSeen": "2026-12-20T19:00:38+00:00",
+   "pals": 117,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -503,7 +503,7 @@
     "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 19,
+   "alphas": 20,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -543,12 +543,12 @@
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 76,
+     "level": 77,
      "lucky": false,
      "alpha": false
     }
    ],
-   "caught": 135,
+   "caught": 136,
    "favCatch": [
     [
      "RedArmorBird",
@@ -603,6 +603,7 @@
     "Hedgehog_Ice",
     "IceDeer",
     "IceHorse",
+    "IceHorse_Dark",
     "JetDragon",
     "Kelpie",
     "KendoFrog",
@@ -655,19 +656,19 @@
     "WingGolem",
     "WoolFox"
    ],
-   "species": 96,
-   "bosses": 24,
+   "species": 97,
+   "bosses": 27,
    "towers": 3,
    "dungeons": 9,
    "camps": 0,
-   "effigies": 3,
+   "effigies": 4,
    "spheres": 1468,
-   "crafted": 38311,
-   "areas": 55,
-   "fastTravel": 53,
+   "crafted": 38425,
+   "areas": 58,
+   "fastTravel": 56,
    "notes": 7,
    "npcs": 8,
-   "seen": 90,
+   "seen": 91,
    "technologies": 219
   },
   {
@@ -826,7 +827,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1610,
-   "crafted": 39156,
+   "crafted": 39265,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -965,7 +966,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 886,
-   "crafted": 34766,
+   "crafted": 34875,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -975,16 +976,16 @@
   },
   {
    "name": "Drumar",
-   "level": 60,
-   "exp": 6655863,
+   "level": 61,
+   "exp": 7215551,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T18:45:38+00:00",
+   "lastSeen": "2026-12-20T19:00:38+00:00",
    "pals": 14,
    "bestIv": {
     "name": "Leaf Momonga",
     "id": "LeafMomonga",
-    "level": 59,
+    "level": 60,
     "hp": 67,
     "atk": 95,
     "def": 87,
@@ -1003,6 +1004,27 @@
      "alpha": false
     },
     {
+     "name": "Leaf Momonga",
+     "id": "LeafMomonga",
+     "level": 60,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Ragnahawk",
+     "id": "RedArmorBird",
+     "level": 60,
+     "lucky": false,
+     "alpha": false
+    },
+    {
+     "name": "Volcano Dragon",
+     "id": "VolcanoDragon",
+     "level": 60,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Foxparks",
      "id": "Kitsunebi",
      "level": 59,
@@ -1010,30 +1032,9 @@
      "alpha": false
     },
     {
-     "name": "Leaf Momonga",
-     "id": "LeafMomonga",
-     "level": 59,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Ragnahawk",
-     "id": "RedArmorBird",
-     "level": 59,
-     "lucky": false,
-     "alpha": false
-    },
-    {
-     "name": "Volcano Dragon",
-     "id": "VolcanoDragon",
-     "level": 59,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Direhowl",
      "id": "Garm",
-     "level": 55,
+     "level": 57,
      "lucky": false,
      "alpha": false
     }
@@ -1071,15 +1072,15 @@
     "VolcanoDragon"
    ],
    "species": 15,
-   "bosses": 7,
+   "bosses": 10,
    "towers": 5,
-   "dungeons": 1,
+   "dungeons": 3,
    "camps": 1,
    "effigies": 4,
    "spheres": 308,
-   "crafted": 27393,
-   "areas": 27,
-   "fastTravel": 18,
+   "crafted": 27502,
+   "areas": 30,
+   "fastTravel": 19,
    "notes": 3,
    "npcs": 18,
    "seen": 15,
@@ -1207,7 +1208,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1469,
-   "crafted": 38331,
+   "crafted": 38445,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1217,6 +1218,42 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 3 field bosses"
+  },
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (97 total)"
+  },
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 61"
+  },
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Drumar",
+   "kind": "bosses",
+   "text": "defeated 3 field bosses"
+  },
+  {
+   "t": "2026-12-20T19:00:38+00:00",
+   "who": "Drumar",
+   "kind": "dungeons",
+   "text": "cleared 2 dungeons"
+  },
   {
    "t": "2026-12-20T18:45:38+00:00",
    "who": "Drumar",
@@ -1540,42 +1577,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (153 total)"
-  },
-  {
-   "t": "2026-12-20T02:00:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-20T02:00:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (113 total)"
-  },
-  {
-   "t": "2026-12-20T02:00:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-20T01:45:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-20T01:45:44+00:00",
-   "who": "Cheesebeast69",
-   "kind": "camps",
-   "text": "conquered an enemy camp"
-  },
-  {
-   "t": "2026-12-20T01:45:44+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "level",
-   "text": "reached level 79"
   }
  ],
  "records": {
