@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T23:43:08+00:00",
- "clock": 3835967830000,
+ "savedAt": "2026-12-20T23:45:38+00:00",
+ "clock": 3837467780000,
  "day": 205,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T23:43:08+00:00",
+   "lastSeen": "2026-12-20T23:45:38+00:00",
    "pals": 343,
    "bestIv": {
     "name": "Dome Armor Dragon",
@@ -267,7 +267,7 @@
    "camps": 5,
    "effigies": 6,
    "spheres": 1692,
-   "crafted": 50589,
+   "crafted": 50641,
    "areas": 77,
    "fastTravel": 86,
    "notes": 13,
@@ -483,7 +483,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 50584,
+   "crafted": 50636,
    "areas": 63,
    "fastTravel": 57,
    "notes": 7,
@@ -497,8 +497,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T23:43:08+00:00",
-   "pals": 120,
+   "lastSeen": "2026-12-20T23:45:38+00:00",
+   "pals": 121,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -516,7 +516,7 @@
     "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 20,
+   "alphas": 21,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -561,7 +561,7 @@
      "alpha": true
     }
    ],
-   "caught": 138,
+   "caught": 139,
    "favCatch": [
     [
      "RedArmorBird",
@@ -667,23 +667,24 @@
     "WeaselDragon",
     "WeaselDragon_Fire",
     "Werewolf_Ice",
+    "WhiteAlienDragon",
     "WingGolem",
     "WingGolem_Fire",
     "WoolFox"
    ],
-   "species": 99,
+   "species": 100,
    "bosses": 29,
    "towers": 5,
    "dungeons": 12,
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 49810,
+   "crafted": 49862,
    "areas": 69,
    "fastTravel": 68,
    "notes": 7,
    "npcs": 8,
-   "seen": 93,
+   "seen": 94,
    "technologies": 221
   },
   {
@@ -692,7 +693,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T23:43:08+00:00",
+   "lastSeen": "2026-12-20T23:45:38+00:00",
    "pals": 124,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -848,7 +849,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 50655,
+   "crafted": 50707,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -859,10 +860,10 @@
   {
    "name": "Drumar",
    "level": 71,
-   "exp": 19453642,
+   "exp": 19489534,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T23:43:08+00:00",
+   "lastSeen": "2026-12-20T23:45:38+00:00",
    "pals": 18,
    "bestIv": {
     "name": "Purple Spider",
@@ -964,7 +965,7 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 38892,
+   "crafted": 38944,
    "areas": 46,
    "fastTravel": 27,
    "notes": 5,
@@ -1103,7 +1104,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 46265,
+   "crafted": 46317,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1233,7 +1234,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 49830,
+   "crafted": 49882,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1243,6 +1244,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-20T23:45:38+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (100 total)"
+  },
+  {
+   "t": "2026-12-20T23:45:38+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-20T23:43:08+00:00",
    "who": "Cheesebeast69",
@@ -1590,18 +1603,6 @@
    "who": "Drumar",
    "kind": "camps",
    "text": "conquered an enemy camp"
-  },
-  {
-   "t": "2026-12-20T19:30:38+00:00",
-   "who": "Drumar",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-20T19:15:38+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 62"
   }
  ],
  "records": {
