@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-20T21:31:08+00:00",
- "clock": 3756767720000,
+ "savedAt": "2026-12-20T21:45:38+00:00",
+ "clock": 3765467690000,
  "day": 201,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:31:08+00:00",
+   "lastSeen": "2026-12-20T21:45:38+00:00",
    "pals": 288,
    "bestIv": {
     "name": "Shark Kid Fire",
@@ -62,18 +62,18 @@
      "alpha": true
     },
     {
+     "name": "Jet Dragon",
+     "id": "JetDragon",
+     "level": 78,
+     "lucky": false,
+     "alpha": true
+    },
+    {
      "name": "Blue Dragon",
      "id": "BlueDragon",
      "level": 78,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
-     "level": 77,
-     "lucky": false,
-     "alpha": true
     }
    ],
    "caught": 511,
@@ -260,7 +260,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1692,
-   "crafted": 47098,
+   "crafted": 47143,
    "areas": 73,
    "fastTravel": 78,
    "notes": 13,
@@ -474,7 +474,7 @@
    "camps": 4,
    "effigies": 1,
    "spheres": 1694,
-   "crafted": 47093,
+   "crafted": 47138,
    "areas": 62,
    "fastTravel": 57,
    "notes": 7,
@@ -488,7 +488,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:31:08+00:00",
+   "lastSeen": "2026-12-20T21:45:38+00:00",
    "pals": 119,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -668,9 +668,9 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1560,
-   "crafted": 46319,
-   "areas": 63,
-   "fastTravel": 63,
+   "crafted": 46364,
+   "areas": 66,
+   "fastTravel": 66,
    "notes": 7,
    "npcs": 8,
    "seen": 92,
@@ -679,10 +679,10 @@
   {
    "name": "Tiffie",
    "level": 78,
-   "exp": 39752004,
+   "exp": 40627224,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-20T21:31:08+00:00",
+   "lastSeen": "2026-12-20T21:45:38+00:00",
    "pals": 123,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -704,7 +704,7 @@
     {
      "name": "Helzephyr",
      "id": "HadesBird",
-     "level": 76,
+     "level": 77,
      "lucky": false,
      "alpha": false
     },
@@ -739,7 +739,7 @@
     {
      "name": "Jet Dragon",
      "id": "JetDragon",
-     "level": 74,
+     "level": 75,
      "lucky": false,
      "alpha": false
     }
@@ -838,7 +838,7 @@
    "camps": 2,
    "effigies": 3,
    "spheres": 1702,
-   "crafted": 47164,
+   "crafted": 47209,
    "areas": 57,
    "fastTravel": 42,
    "notes": 4,
@@ -954,7 +954,7 @@
    "camps": 2,
    "effigies": 4,
    "spheres": 400,
-   "crafted": 35401,
+   "crafted": 35446,
    "areas": 40,
    "fastTravel": 26,
    "notes": 4,
@@ -1093,7 +1093,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 978,
-   "crafted": 42774,
+   "crafted": 42819,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1223,7 +1223,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1561,
-   "crafted": 46339,
+   "crafted": 46384,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
