@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-21T16:15:34+00:00",
- "clock": 4430684220000,
+ "savedAt": "2026-12-21T16:30:34+00:00",
+ "clock": 4439684140000,
  "day": 236,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T16:15:34+00:00",
-   "pals": 452,
+   "lastSeen": "2026-12-21T16:30:34+00:00",
+   "pals": 459,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 732,
+   "caught": 738,
    "favCatch": [
     [
      "JetDragon",
@@ -160,6 +160,7 @@
     "Garm",
     "GhostBeast",
     "GhostBlackCat",
+    "GhostDragon",
     "GhostDragon_Fire",
     "Gorilla",
     "GrassMammoth",
@@ -217,6 +218,7 @@
     "NegativeKoala",
     "NegativeOctopus",
     "NightBlueHorse",
+    "NightBlueHorse_Neutral",
     "NightFox",
     "NightLady",
     "NightLady_Dark",
@@ -280,19 +282,19 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 192,
+   "species": 194,
    "bosses": 33,
    "towers": 26,
    "dungeons": 29,
    "camps": 5,
    "effigies": 3,
    "spheres": 1704,
-   "crafted": 74162,
+   "crafted": 74226,
    "areas": 83,
    "fastTravel": 111,
    "notes": 20,
    "npcs": 59,
-   "seen": 186,
+   "seen": 188,
    "technologies": 252
   },
   {
@@ -300,8 +302,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-21T16:15:34+00:00",
+   "online": false,
+   "lastSeen": "2026-12-21T16:15:40+00:00",
    "pals": 182,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -524,7 +526,7 @@
    "camps": 5,
    "effigies": 5,
    "spheres": 1706,
-   "crafted": 74157,
+   "crafted": 74221,
    "areas": 82,
    "fastTravel": 85,
    "notes": 10,
@@ -538,7 +540,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T16:15:34+00:00",
+   "lastSeen": "2026-12-21T16:30:34+00:00",
    "pals": 31,
    "bestIv": {
     "name": "Purple Spider",
@@ -644,11 +646,11 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 412,
-   "crafted": 62465,
+   "crafted": 62529,
    "areas": 62,
    "fastTravel": 44,
-   "notes": 7,
-   "npcs": 34,
+   "notes": 8,
+   "npcs": 35,
    "seen": 23,
    "technologies": 116
   },
@@ -850,7 +852,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1572,
-   "crafted": 73383,
+   "crafted": 73447,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -864,8 +866,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T16:15:34+00:00",
-   "pals": 129,
+   "lastSeen": "2026-12-21T16:30:34+00:00",
+   "pals": 135,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -883,7 +885,7 @@
     "NightBlueHorse_Neutral",
     "OctopusGirl_Neutral"
    ],
-   "alphas": 23,
+   "alphas": 24,
    "topPals": [
     {
      "name": "Volcano Dragon",
@@ -928,7 +930,7 @@
      "alpha": true
     }
    ],
-   "caught": 173,
+   "caught": 179,
    "favCatch": [
     [
      "JetDragon",
@@ -950,6 +952,7 @@
     "BirdDragon_Ice",
     "BlackGriffon",
     "BluePlatypus",
+    "BlueSkyDragon",
     "Boar",
     "CandleGhost",
     "CatMage_Fire",
@@ -978,11 +981,13 @@
     "Ganesha",
     "GhostDragon_Fire",
     "GrassGolem_Dark",
+    "GrassMinotaur_Ice",
     "GrassPanda_Electric",
     "GrassRabbitMan",
     "HadesBird",
     "Horus_Water",
     "IceHorse",
+    "IceNarwhal_Fire",
     "JetDragon",
     "KendoFrog",
     "KendoFrog_Dark",
@@ -1027,21 +1032,22 @@
     "WhiteMoth_Neutral",
     "WindChimes",
     "WingGolem",
+    "WingGolem_Fire",
     "WizardOwl"
    ],
-   "species": 85,
-   "bosses": 18,
+   "species": 89,
+   "bosses": 19,
    "towers": 13,
    "dungeons": 7,
    "camps": 3,
    "effigies": 0,
    "spheres": 1714,
-   "crafted": 74228,
+   "crafted": 74292,
    "areas": 71,
-   "fastTravel": 77,
+   "fastTravel": 80,
    "notes": 6,
    "npcs": 27,
-   "seen": 86,
+   "seen": 90,
    "technologies": 116
   },
   {
@@ -1175,7 +1181,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 990,
-   "crafted": 69838,
+   "crafted": 69902,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1305,7 +1311,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1573,
-   "crafted": 73403,
+   "crafted": 73467,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1315,6 +1321,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T16:30:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (194 total)"
+  },
+  {
+   "t": "2026-12-21T16:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-21T16:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 4 new species to the Paldeck (89 total)"
+  },
+  {
+   "t": "2026-12-21T16:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-21T16:15:34+00:00",
    "who": "Dracule MiGoat",
@@ -1650,30 +1680,6 @@
    "who": "Dracule MiGoat",
    "kind": "bosses",
    "text": "defeated 3 field bosses"
-  },
-  {
-   "t": "2026-12-21T13:31:04+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (136 total)"
-  },
-  {
-   "t": "2026-12-21T13:31:04+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-21T13:31:04+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
-  },
-  {
-   "t": "2026-12-21T13:31:04+00:00",
-   "who": "Tiffie",
-   "kind": "towers",
-   "text": "beat a tower boss"
   }
  ],
  "records": {
@@ -1772,17 +1778,17 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 452,
-    "shown": "452 Pals",
-    "t": "2026-12-21T15:45:34+00:00"
+    "value": 459,
+    "shown": "459 Pals",
+    "t": "2026-12-21T16:30:34+00:00"
    },
    {
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 192,
-    "shown": "192 species",
-    "t": "2026-12-21T14:00:34+00:00"
+    "value": 194,
+    "shown": "194 species",
+    "t": "2026-12-21T16:30:34+00:00"
    }
   ]
  },
