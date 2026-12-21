@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-21T14:45:34+00:00",
- "clock": 4376684180000,
- "day": 233,
+ "savedAt": "2026-12-21T15:01:04+00:00",
+ "clock": 4385984200000,
+ "day": 234,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:45:34+00:00",
-   "pals": 442,
+   "lastSeen": "2026-12-21T15:01:04+00:00",
+   "pals": 448,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 63,
+   "alphas": 64,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,7 +77,7 @@
      "alpha": true
     }
    ],
-   "caught": 722,
+   "caught": 728,
    "favCatch": [
     [
      "JetDragon",
@@ -287,7 +287,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1704,
-   "crafted": 73926,
+   "crafted": 73963,
    "areas": 83,
    "fastTravel": 111,
    "notes": 20,
@@ -301,7 +301,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:45:34+00:00",
+   "lastSeen": "2026-12-21T15:01:04+00:00",
    "pals": 162,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -520,13 +520,13 @@
    "camps": 5,
    "effigies": 5,
    "spheres": 1706,
-   "crafted": 73921,
+   "crafted": 73958,
    "areas": 81,
    "fastTravel": 72,
    "notes": 10,
    "npcs": 44,
    "seen": 132,
-   "technologies": 145
+   "technologies": 147
   },
   {
    "name": "Faycal",
@@ -726,7 +726,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1572,
-   "crafted": 73147,
+   "crafted": 73184,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -739,8 +739,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-21T14:45:34+00:00",
+   "online": false,
+   "lastSeen": "2026-12-21T14:48:50+00:00",
    "pals": 120,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -902,7 +902,7 @@
    "camps": 3,
    "effigies": 0,
    "spheres": 1714,
-   "crafted": 73992,
+   "crafted": 74029,
    "areas": 71,
    "fastTravel": 63,
    "notes": 5,
@@ -913,10 +913,10 @@
   {
    "name": "Drumar",
    "level": 77,
-   "exp": 34615738,
+   "exp": 34883076,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:45:34+00:00",
+   "lastSeen": "2026-12-21T15:01:04+00:00",
    "pals": 31,
    "bestIv": {
     "name": "Purple Spider",
@@ -1022,9 +1022,9 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 412,
-   "crafted": 62229,
+   "crafted": 62266,
    "areas": 61,
-   "fastTravel": 36,
+   "fastTravel": 40,
    "notes": 6,
    "npcs": 26,
    "seen": 23,
@@ -1161,7 +1161,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 990,
-   "crafted": 69602,
+   "crafted": 69639,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1291,7 +1291,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1573,
-   "crafted": 73167,
+   "crafted": 73204,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1301,6 +1301,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T15:01:04+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-21T14:45:34+00:00",
    "who": "Drumar",
@@ -1654,12 +1660,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (187 total)"
-  },
-  {
-   "t": "2026-12-21T12:15:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (124 total)"
   }
  ],
  "records": {
