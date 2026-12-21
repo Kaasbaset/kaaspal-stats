@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-21T22:45:34+00:00",
- "clock": 4664684190000,
- "day": 248,
+ "savedAt": "2026-12-21T23:00:04+00:00",
+ "clock": 4673384250000,
+ "day": 249,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:45:34+00:00",
+   "lastSeen": "2026-12-21T23:00:04+00:00",
    "pals": 546,
    "bestIv": {
     "name": "Jet Dragon",
@@ -306,7 +306,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:45:34+00:00",
+   "lastSeen": "2026-12-21T23:00:04+00:00",
    "pals": 200,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -539,11 +539,11 @@
    "spheres": 1824,
    "crafted": 81779,
    "areas": 83,
-   "fastTravel": 87,
+   "fastTravel": 88,
    "notes": 10,
    "npcs": 56,
    "seen": 143,
-   "technologies": 149
+   "technologies": 152
   },
   {
    "name": "Drumar",
@@ -671,9 +671,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-21T12:10:40+00:00",
-   "pals": 135,
+   "online": true,
+   "lastSeen": "2026-12-21T23:00:04+00:00",
+   "pals": 133,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -858,7 +858,7 @@
     "WorldTreeDragon"
    ],
    "species": 110,
-   "bosses": 31,
+   "bosses": 33,
    "towers": 16,
    "dungeons": 12,
    "camps": 0,
@@ -878,8 +878,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:45:34+00:00",
-   "pals": 200,
+   "lastSeen": "2026-12-21T23:00:04+00:00",
+   "pals": 216,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -890,15 +890,16 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 5,
+   "lucky": 6,
    "luckyDeck": [
     "ChickenPal",
     "FluffyBird",
+    "GrassMammoth",
     "NightBlueHorse_Neutral",
     "OctopusGirl_Neutral",
     "Werewolf_Ice"
    ],
-   "alphas": 40,
+   "alphas": 47,
    "topPals": [
     {
      "name": "Volcano Dragon",
@@ -943,7 +944,7 @@
      "alpha": true
     }
    ],
-   "caught": 244,
+   "caught": 260,
    "favCatch": [
     [
      "JetDragon",
@@ -970,11 +971,13 @@
     "BlackCentaur",
     "BlackGriffon",
     "BlackPuppy",
+    "BlueDragon_Ice",
     "BluePlatypus",
     "BlueSkyDragon",
     "BlueThunderHorse",
     "Boar",
     "CandleGhost",
+    "CaptainPenguin",
     "CatMage_Fire",
     "ChickenPal",
     "ColorfulBird",
@@ -984,6 +987,7 @@
     "DarkFlameFox",
     "DarkScorpion",
     "Deer",
+    "Deer_Ground",
     "DomeArmorDragon",
     "DreamDemon",
     "DrillGame",
@@ -1002,24 +1006,31 @@
     "FoxMage",
     "FoxMage_Dark",
     "Ganesha",
+    "Garm",
     "GhostDragon_Fire",
     "GrassGolem_Dark",
     "GrassMammoth",
+    "GrassMinotaur",
     "GrassMinotaur_Ice",
     "GrassPanda_Electric",
     "GrassRabbitMan",
     "HadesBird",
     "HawkBird",
+    "Hedgehog_Ice",
     "Horus_Water",
     "IceFox",
     "IceHorse",
+    "IceHorse_Dark",
+    "IceNarwhal",
     "IceNarwhal_Fire",
     "IceWitch",
+    "JellyfishFairy",
     "JetDragon",
     "KendoFrog",
     "KendoFrog_Dark",
     "KingBahamut",
     "KingWhale",
+    "Kirin",
     "Kitsunebi",
     "Kitsunebi_Ice",
     "LavaGirl",
@@ -1032,6 +1043,7 @@
     "Manticore",
     "Manticore_Dark",
     "Monkey",
+    "MopKing",
     "Mothman",
     "MushroomDragon",
     "MysteryMask",
@@ -1048,6 +1060,7 @@
     "PinkRabbit_Grass",
     "PlantSlime",
     "Plesiosaur",
+    "PoseidonOrca",
     "PurpleSpider",
     "QueenBee",
     "RedArmorBird",
@@ -1055,6 +1068,7 @@
     "Ronin",
     "Ronin_Dark",
     "SaintCentaur",
+    "SakuraSaurus",
     "SamuraiDog",
     "ScorpionMan",
     "SharkKid",
@@ -1084,19 +1098,19 @@
     "WizardOwl",
     "WorldTreeDragon"
    ],
-   "species": 136,
-   "bosses": 34,
+   "species": 149,
+   "bosses": 40,
    "towers": 13,
-   "dungeons": 10,
+   "dungeons": 12,
    "camps": 4,
    "effigies": 0,
    "spheres": 1832,
    "crafted": 81850,
-   "areas": 87,
-   "fastTravel": 114,
+   "areas": 93,
+   "fastTravel": 122,
    "notes": 6,
    "npcs": 27,
-   "seen": 125,
+   "seen": 138,
    "technologies": 118
   },
   {
@@ -1370,6 +1384,42 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 2 field bosses"
+  },
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Tiffie",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Tiffie",
+   "kind": "bosses",
+   "text": "defeated 6 field bosses"
+  },
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 13 new species to the Paldeck (149 total)"
+  },
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Tiffie",
+   "kind": "dungeons",
+   "text": "cleared 2 dungeons"
+  },
+  {
+   "t": "2026-12-21T23:00:04+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed 7 Alpha Pals"
+  },
   {
    "t": "2026-12-21T22:45:34+00:00",
    "who": "Cheesebeast69",
@@ -1693,42 +1743,6 @@
    "who": "Cheesebeast69",
    "kind": "towers",
    "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T16:00:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T16:00:34+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 80"
-  },
-  {
-   "t": "2026-12-21T16:00:34+00:00",
-   "who": "Drumar",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T16:00:34+00:00",
-   "who": "Tiffie",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "towers",
-   "text": "beat 6 tower bosses"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat 3 tower bosses"
   }
  ],
  "records": {
