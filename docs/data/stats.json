@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-21T19:15:34+00:00",
- "clock": 4538684190000,
+ "savedAt": "2026-12-21T19:30:34+00:00",
+ "clock": 4547684140000,
  "day": 242,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T19:15:34+00:00",
-   "pals": 457,
+   "lastSeen": "2026-12-21T19:30:34+00:00",
+   "pals": 479,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 65,
+   "alphas": 64,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 740,
+   "caught": 762,
    "favCatch": [
     [
      "JetDragon",
@@ -289,13 +289,13 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1704,
-   "crafted": 78538,
+   "crafted": 78544,
    "areas": 83,
    "fastTravel": 111,
    "notes": 20,
    "npcs": 59,
    "seen": 188,
-   "technologies": 252
+   "technologies": 253
   },
   {
    "name": "Dracule MiGoat",
@@ -526,7 +526,7 @@
    "camps": 5,
    "effigies": 5,
    "spheres": 1706,
-   "crafted": 78533,
+   "crafted": 78539,
    "areas": 82,
    "fastTravel": 85,
    "notes": 10,
@@ -647,7 +647,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 412,
-   "crafted": 66841,
+   "crafted": 66847,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -853,7 +853,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1572,
-   "crafted": 77759,
+   "crafted": 77765,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -866,9 +866,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-21T16:33:40+00:00",
-   "pals": 135,
+   "online": true,
+   "lastSeen": "2026-12-21T19:30:34+00:00",
+   "pals": 136,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -931,7 +931,7 @@
      "alpha": true
     }
    ],
-   "caught": 179,
+   "caught": 180,
    "favCatch": [
     [
      "JetDragon",
@@ -939,7 +939,7 @@
     ],
     [
      "Umihebi_Fire",
-     11
+     12
     ],
     [
      "ChickenPal",
@@ -1043,7 +1043,7 @@
    "camps": 3,
    "effigies": 0,
    "spheres": 1714,
-   "crafted": 78604,
+   "crafted": 78610,
    "areas": 71,
    "fastTravel": 80,
    "notes": 6,
@@ -1182,7 +1182,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 990,
-   "crafted": 74214,
+   "crafted": 74220,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1312,7 +1312,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1573,
-   "crafted": 77779,
+   "crafted": 77785,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1779,9 +1779,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 460,
-    "shown": "460 Pals",
-    "t": "2026-12-21T17:16:04+00:00"
+    "value": 479,
+    "shown": "479 Pals",
+    "t": "2026-12-21T19:30:34+00:00"
    },
    {
     "id": "species",
