@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-21T20:30:34+00:00",
- "clock": 4583684180000,
+ "savedAt": "2026-12-21T20:45:34+00:00",
+ "clock": 4592684170000,
  "day": 244,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T20:30:34+00:00",
-   "pals": 500,
+   "lastSeen": "2026-12-21T20:45:34+00:00",
+   "pals": 524,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 66,
+   "alphas": 67,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,23 +77,24 @@
      "alpha": false
     }
    ],
-   "caught": 783,
+   "caught": 807,
    "favCatch": [
     [
      "JetDragon",
      140
     ],
     [
-     "LazyCatfish",
-     52
+     "Umihebi_Fire",
+     66
     ],
     [
-     "FlameBambi",
-     51
+     "LazyCatfish",
+     52
     ]
    ],
    "deck": [
     "Alpaca",
+    "AmaterasuWolf",
     "AmaterasuWolf_Dark",
     "Anubis",
     "BadCatgirl",
@@ -204,6 +205,7 @@
     "LittleBriarRose",
     "LizardMan_Fire",
     "LotusDragon",
+    "Manticore",
     "Manticore_Dark",
     "MimicDog",
     "Monkey",
@@ -266,6 +268,7 @@
     "Umihebi",
     "Umihebi_Fire",
     "VioletFairy",
+    "VolcanicMonster",
     "VolcanicMonster_Ice",
     "VolcanoDragon",
     "WeaselDragon",
@@ -282,19 +285,19 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 195,
+   "species": 198,
    "bosses": 33,
    "towers": 26,
    "dungeons": 29,
    "camps": 5,
    "effigies": 3,
    "spheres": 1726,
-   "crafted": 79496,
+   "crafted": 79824,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
    "npcs": 59,
-   "seen": 188,
+   "seen": 191,
    "technologies": 253
   },
   {
@@ -526,7 +529,7 @@
    "camps": 5,
    "effigies": 5,
    "spheres": 1728,
-   "crafted": 79491,
+   "crafted": 79819,
    "areas": 82,
    "fastTravel": 85,
    "notes": 10,
@@ -647,7 +650,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 434,
-   "crafted": 67799,
+   "crafted": 68127,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -853,7 +856,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1594,
-   "crafted": 78717,
+   "crafted": 79045,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -866,8 +869,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-21T20:10:52+00:00",
+   "online": true,
+   "lastSeen": "2026-12-21T20:45:34+00:00",
    "pals": 138,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -1045,7 +1048,7 @@
    "camps": 3,
    "effigies": 0,
    "spheres": 1736,
-   "crafted": 79562,
+   "crafted": 79890,
    "areas": 71,
    "fastTravel": 80,
    "notes": 6,
@@ -1184,7 +1187,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1012,
-   "crafted": 75172,
+   "crafted": 75500,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1314,7 +1317,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1595,
-   "crafted": 78737,
+   "crafted": 79065,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1324,6 +1327,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T20:45:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 3 new species to the Paldeck (198 total)"
+  },
+  {
+   "t": "2026-12-21T20:45:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-21T20:30:34+00:00",
    "who": "Cheesebeast69",
@@ -1671,18 +1686,6 @@
    "who": "Cheesebeast69",
    "kind": "towers",
    "text": "beat 2 tower bosses"
-  },
-  {
-   "t": "2026-12-21T14:00:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 3 new species to the Paldeck (192 total)"
-  },
-  {
-   "t": "2026-12-21T14:00:34+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
@@ -1781,17 +1784,17 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 500,
-    "shown": "500 Pals",
-    "t": "2026-12-21T20:30:34+00:00"
+    "value": 524,
+    "shown": "524 Pals",
+    "t": "2026-12-21T20:45:34+00:00"
    },
    {
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 195,
-    "shown": "195 species",
-    "t": "2026-12-21T20:30:34+00:00"
+    "value": 198,
+    "shown": "198 species",
+    "t": "2026-12-21T20:45:34+00:00"
    }
   ]
  },
