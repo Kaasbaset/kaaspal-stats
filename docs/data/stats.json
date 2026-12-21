@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-21T20:15:34+00:00",
- "clock": 4574684230000,
- "day": 243,
+ "savedAt": "2026-12-21T20:30:34+00:00",
+ "clock": 4583684180000,
+ "day": 244,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T20:15:34+00:00",
-   "pals": 499,
+   "lastSeen": "2026-12-21T20:30:34+00:00",
+   "pals": 500,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 782,
+   "caught": 783,
    "favCatch": [
     [
      "JetDragon",
@@ -282,14 +282,14 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 194,
+   "species": 195,
    "bosses": 33,
    "towers": 26,
    "dungeons": 29,
    "camps": 5,
    "effigies": 3,
    "spheres": 1726,
-   "crafted": 79399,
+   "crafted": 79496,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
@@ -526,7 +526,7 @@
    "camps": 5,
    "effigies": 5,
    "spheres": 1728,
-   "crafted": 79394,
+   "crafted": 79491,
    "areas": 82,
    "fastTravel": 85,
    "notes": 10,
@@ -647,7 +647,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 434,
-   "crafted": 67702,
+   "crafted": 67799,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -853,7 +853,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1594,
-   "crafted": 78620,
+   "crafted": 78717,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -1045,7 +1045,7 @@
    "camps": 3,
    "effigies": 0,
    "spheres": 1736,
-   "crafted": 79465,
+   "crafted": 79562,
    "areas": 71,
    "fastTravel": 80,
    "notes": 6,
@@ -1184,7 +1184,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1012,
-   "crafted": 75075,
+   "crafted": 75172,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1314,7 +1314,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1595,
-   "crafted": 78640,
+   "crafted": 78737,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1324,6 +1324,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T20:30:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (195 total)"
+  },
   {
    "t": "2026-12-21T20:15:34+00:00",
    "who": "Cheesebeast69",
@@ -1677,12 +1683,6 @@
    "who": "Tiffie",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-21T14:00:34+00:00",
-   "who": "Tiffie",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (76 total)"
   }
  ],
  "records": {
@@ -1781,17 +1781,17 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 499,
-    "shown": "499 Pals",
-    "t": "2026-12-21T20:15:34+00:00"
+    "value": 500,
+    "shown": "500 Pals",
+    "t": "2026-12-21T20:30:34+00:00"
    },
    {
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 194,
-    "shown": "194 species",
-    "t": "2026-12-21T16:30:34+00:00"
+    "value": 195,
+    "shown": "195 species",
+    "t": "2026-12-21T20:30:34+00:00"
    }
   ]
  },
