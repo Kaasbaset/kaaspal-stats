@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-21T14:30:34+00:00",
- "clock": 4367684240000,
+ "savedAt": "2026-12-21T14:45:34+00:00",
+ "clock": 4376684180000,
  "day": 233,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "lastSeen": "2026-12-21T14:45:34+00:00",
    "pals": 442,
    "bestIv": {
     "name": "Jet Dragon",
@@ -301,7 +301,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "lastSeen": "2026-12-21T14:45:34+00:00",
    "pals": 162,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
@@ -350,21 +350,21 @@
      "alpha": false
     },
     {
-     "name": "Ghost Dragon",
-     "id": "GhostDragon",
-     "level": 80,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
      "level": 79,
      "lucky": false,
      "alpha": false
+    },
+    {
+     "name": "Poseidon Orca",
+     "id": "PoseidonOrca",
+     "level": 79,
+     "lucky": false,
+     "alpha": true
     }
    ],
-   "caught": 164,
+   "caught": 165,
    "favCatch": [
     [
      "SheepBall",
@@ -521,8 +521,8 @@
    "effigies": 5,
    "spheres": 1706,
    "crafted": 73921,
-   "areas": 79,
-   "fastTravel": 70,
+   "areas": 81,
+   "fastTravel": 72,
    "notes": 10,
    "npcs": 44,
    "seen": 132,
@@ -740,7 +740,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "lastSeen": "2026-12-21T14:45:34+00:00",
    "pals": 120,
    "bestIv": {
     "name": "White Moth Neutral",
@@ -912,11 +912,11 @@
   },
   {
    "name": "Drumar",
-   "level": 76,
-   "exp": 32749014,
+   "level": 77,
+   "exp": 34615738,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "lastSeen": "2026-12-21T14:45:34+00:00",
    "pals": 31,
    "bestIv": {
     "name": "Purple Spider",
@@ -968,11 +968,11 @@
      "alpha": true
     },
     {
-     "name": "Direhowl",
-     "id": "Garm",
-     "level": 72,
+     "name": "King Whale otomo",
+     "id": "KingWhale_otomo",
+     "level": 74,
      "lucky": false,
-     "alpha": false
+     "alpha": true
     }
    ],
    "caught": 37,
@@ -1023,10 +1023,10 @@
    "effigies": 4,
    "spheres": 412,
    "crafted": 62229,
-   "areas": 58,
-   "fastTravel": 34,
-   "notes": 5,
-   "npcs": 24,
+   "areas": 61,
+   "fastTravel": 36,
+   "notes": 6,
+   "npcs": 26,
    "seen": 23,
    "technologies": 116
   },
@@ -1301,6 +1301,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T14:45:34+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 77"
+  },
   {
    "t": "2026-12-21T14:30:34+00:00",
    "who": "Cheesebeast69",
@@ -1654,12 +1660,6 @@
    "who": "Dracule MiGoat",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (124 total)"
-  },
-  {
-   "t": "2026-12-21T12:15:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "camps",
-   "text": "conquered an enemy camp"
   }
  ],
  "records": {
