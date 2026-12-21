@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-21T14:15:34+00:00",
- "clock": 4358684230000,
- "day": 232,
+ "savedAt": "2026-12-21T14:30:34+00:00",
+ "clock": 4367684240000,
+ "day": 233,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:15:34+00:00",
-   "pals": 441,
+   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "pals": 442,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 62,
+   "alphas": 63,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,7 +77,7 @@
      "alpha": true
     }
    ],
-   "caught": 713,
+   "caught": 722,
    "favCatch": [
     [
      "JetDragon",
@@ -282,12 +282,12 @@
    ],
    "species": 192,
    "bosses": 33,
-   "towers": 18,
+   "towers": 19,
    "dungeons": 29,
    "camps": 5,
    "effigies": 3,
    "spheres": 1704,
-   "crafted": 73924,
+   "crafted": 73926,
    "areas": 83,
    "fastTravel": 111,
    "notes": 20,
@@ -301,8 +301,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:15:34+00:00",
-   "pals": 161,
+   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "pals": 162,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -319,7 +319,7 @@
     "Ganesha",
     "Werewolf"
    ],
-   "alphas": 46,
+   "alphas": 47,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -364,7 +364,7 @@
      "alpha": false
     }
    ],
-   "caught": 163,
+   "caught": 164,
    "favCatch": [
     [
      "SheepBall",
@@ -449,6 +449,7 @@
     "KingAlpaca",
     "KingBahamut",
     "KingBahamut_Dragon",
+    "KingWhale",
     "Kirin",
     "Kitsunebi",
     "LavaGirl",
@@ -512,19 +513,19 @@
     "WindChimes",
     "WingGolem"
    ],
-   "species": 137,
+   "species": 138,
    "bosses": 44,
-   "towers": 10,
+   "towers": 11,
    "dungeons": 17,
    "camps": 5,
    "effigies": 5,
    "spheres": 1706,
-   "crafted": 73919,
-   "areas": 78,
-   "fastTravel": 69,
+   "crafted": 73921,
+   "areas": 79,
+   "fastTravel": 70,
    "notes": 10,
    "npcs": 44,
-   "seen": 131,
+   "seen": 132,
    "technologies": 145
   },
   {
@@ -725,7 +726,7 @@
    "camps": 0,
    "effigies": 4,
    "spheres": 1572,
-   "crafted": 73145,
+   "crafted": 73147,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -739,8 +740,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:15:34+00:00",
-   "pals": 119,
+   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "pals": 120,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -756,7 +757,7 @@
     "FluffyBird",
     "OctopusGirl_Neutral"
    ],
-   "alphas": 19,
+   "alphas": 20,
    "topPals": [
     {
      "name": "Anubis",
@@ -801,7 +802,7 @@
      "alpha": true
     }
    ],
-   "caught": 163,
+   "caught": 164,
    "favCatch": [
     [
      "JetDragon",
@@ -854,6 +855,7 @@
     "KendoFrog",
     "KendoFrog_Dark",
     "KingBahamut",
+    "KingWhale",
     "Kitsunebi",
     "LavaGirl",
     "LazyCatfish",
@@ -893,29 +895,29 @@
     "WingGolem",
     "WizardOwl"
    ],
-   "species": 76,
+   "species": 77,
    "bosses": 16,
-   "towers": 8,
+   "towers": 9,
    "dungeons": 7,
    "camps": 3,
    "effigies": 0,
    "spheres": 1714,
-   "crafted": 73990,
+   "crafted": 73992,
    "areas": 71,
-   "fastTravel": 62,
+   "fastTravel": 63,
    "notes": 5,
    "npcs": 16,
-   "seen": 77,
+   "seen": 78,
    "technologies": 116
   },
   {
    "name": "Drumar",
-   "level": 75,
-   "exp": 30783330,
+   "level": 76,
+   "exp": 32749014,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T14:15:34+00:00",
-   "pals": 30,
+   "lastSeen": "2026-12-21T14:30:34+00:00",
+   "pals": 31,
    "bestIv": {
     "name": "Purple Spider",
     "id": "PurpleSpider",
@@ -928,40 +930,40 @@
    },
    "lucky": 0,
    "luckyDeck": [],
-   "alphas": 3,
+   "alphas": 4,
    "topPals": [
     {
      "name": "Incineram",
      "id": "Baphomet",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Leaf Momonga",
      "id": "LeafMomonga",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ragnahawk",
      "id": "RedArmorBird",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Volcano Dragon",
      "id": "VolcanoDragon",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": false
     },
     {
      "name": "Ice Horse",
      "id": "IceHorse",
-     "level": 75,
+     "level": 76,
      "lucky": false,
      "alpha": true
     },
@@ -973,7 +975,7 @@
      "alpha": false
     }
    ],
-   "caught": 36,
+   "caught": 37,
    "favCatch": [
     [
      "JetDragon",
@@ -998,6 +1000,7 @@
     "Garm",
     "IceHorse",
     "JetDragon",
+    "KingWhale",
     "Kitsunebi",
     "LavaGirl",
     "LeafMomonga",
@@ -1012,19 +1015,19 @@
     "SheepBall",
     "VolcanoDragon"
    ],
-   "species": 22,
+   "species": 23,
    "bosses": 26,
-   "towers": 8,
+   "towers": 9,
    "dungeons": 11,
    "camps": 3,
    "effigies": 4,
    "spheres": 412,
-   "crafted": 62227,
+   "crafted": 62229,
    "areas": 58,
    "fastTravel": 34,
    "notes": 5,
    "npcs": 24,
-   "seen": 22,
+   "seen": 23,
    "technologies": 116
   },
   {
@@ -1158,7 +1161,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 990,
-   "crafted": 69600,
+   "crafted": 69602,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1288,7 +1291,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1573,
-   "crafted": 73165,
+   "crafted": 73167,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1298,6 +1301,78 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (138 total)"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (77 total)"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Drumar",
+   "kind": "level",
+   "text": "reached level 76"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Drumar",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Drumar",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (23 total)"
+  },
+  {
+   "t": "2026-12-21T14:30:34+00:00",
+   "who": "Drumar",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-21T14:15:34+00:00",
    "who": "Dracule MiGoat",
@@ -1585,78 +1660,6 @@
    "who": "Dracule MiGoat",
    "kind": "camps",
    "text": "conquered an enemy camp"
-  },
-  {
-   "t": "2026-12-21T12:15:34+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-21T12:15:34+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (110 total)"
-  },
-  {
-   "t": "2026-12-21T12:15:34+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-21T11:45:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (185 total)"
-  },
-  {
-   "t": "2026-12-21T11:45:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-21T11:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (122 total)"
-  },
-  {
-   "t": "2026-12-21T11:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-21T11:30:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "species",
-   "text": "added 5 new species to the Paldeck (184 total)"
-  },
-  {
-   "t": "2026-12-21T11:30:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 8 Alpha Pals"
-  },
-  {
-   "t": "2026-12-21T11:30:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T11:30:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (121 total)"
-  },
-  {
-   "t": "2026-12-21T11:30:34+00:00",
-   "who": "Faycal",
-   "kind": "towers",
-   "text": "beat 2 tower bosses"
   }
  ],
  "records": {
