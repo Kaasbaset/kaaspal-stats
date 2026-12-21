@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-21T22:30:34+00:00",
- "clock": 4655684200000,
+ "savedAt": "2026-12-21T22:45:34+00:00",
+ "clock": 4664684190000,
  "day": 248,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:30:34+00:00",
-   "pals": 532,
+   "lastSeen": "2026-12-21T22:45:34+00:00",
+   "pals": 546,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 840,
+   "caught": 853,
    "favCatch": [
     [
      "JetDragon",
@@ -85,7 +85,7 @@
     ],
     [
      "Umihebi_Fire",
-     98
+     110
     ],
     [
      "LazyCatfish",
@@ -287,7 +287,7 @@
    ],
    "species": 198,
    "bosses": 34,
-   "towers": 26,
+   "towers": 27,
    "dungeons": 29,
    "camps": 5,
    "effigies": 3,
@@ -306,8 +306,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:30:34+00:00",
-   "pals": 189,
+   "lastSeen": "2026-12-21T22:45:34+00:00",
+   "pals": 200,
    "bestIv": {
     "name": "Fire Cult Flame Thrower",
     "id": "FireCult_FlameThrower",
@@ -325,7 +325,7 @@
     "Ganesha",
     "Werewolf"
    ],
-   "alphas": 52,
+   "alphas": 56,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -370,18 +370,18 @@
      "alpha": true
     }
    ],
-   "caught": 191,
+   "caught": 202,
    "favCatch": [
     [
      "GhostDragon",
      19
     ],
     [
-     "SheepBall",
-     3
+     "OctopusGirl_Neutral",
+     4
     ],
     [
-     "Human",
+     "SheepBall",
      3
     ]
    ],
@@ -453,12 +453,15 @@
     "IceHorse",
     "IceHorse_Dark",
     "IceNarwhal",
+    "IceNarwhal_Fire",
+    "JellyfishFairy",
     "JetDragon",
     "Kelpie_Fire",
     "KendoFrog",
     "KingAlpaca",
     "KingBahamut",
     "KingBahamut_Dragon",
+    "KingSunfish_Thunder",
     "KingWhale",
     "Kirin",
     "Kitsunebi",
@@ -482,6 +485,7 @@
     "NegativeOctopus",
     "NightBlueHorse",
     "NightFox",
+    "OctopusGirl",
     "OctopusGirl_Neutral",
     "PandaGirl",
     "Penguin",
@@ -526,7 +530,7 @@
     "WingGolem_Fire",
     "WorldTreeDragon"
    ],
-   "species": 145,
+   "species": 149,
    "bosses": 45,
    "towers": 15,
    "dungeons": 17,
@@ -535,10 +539,10 @@
    "spheres": 1824,
    "crafted": 81779,
    "areas": 83,
-   "fastTravel": 86,
+   "fastTravel": 87,
    "notes": 10,
    "npcs": 56,
-   "seen": 139,
+   "seen": 143,
    "technologies": 149
   },
   {
@@ -874,8 +878,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-21T22:30:34+00:00",
-   "pals": 190,
+   "lastSeen": "2026-12-21T22:45:34+00:00",
+   "pals": 200,
    "bestIv": {
     "name": "White Moth Neutral",
     "id": "WhiteMoth_Neutral",
@@ -894,7 +898,7 @@
     "OctopusGirl_Neutral",
     "Werewolf_Ice"
    ],
-   "alphas": 35,
+   "alphas": 40,
    "topPals": [
     {
      "name": "Volcano Dragon",
@@ -939,7 +943,7 @@
      "alpha": true
     }
    ],
-   "caught": 235,
+   "caught": 244,
    "favCatch": [
     [
      "JetDragon",
@@ -963,6 +967,7 @@
     "BerryGoat_Dark",
     "BirdDragon",
     "BirdDragon_Ice",
+    "BlackCentaur",
     "BlackGriffon",
     "BlackPuppy",
     "BluePlatypus",
@@ -974,8 +979,10 @@
     "ChickenPal",
     "ColorfulBird",
     "CuteFox",
+    "CuteMole",
     "DarkCrow",
     "DarkFlameFox",
+    "DarkScorpion",
     "Deer",
     "DomeArmorDragon",
     "DreamDemon",
@@ -1034,6 +1041,7 @@
     "NightBlueHorse_Neutral",
     "NightFox",
     "NightLady",
+    "OctopusGirl",
     "OctopusGirl_Neutral",
     "Penguin",
     "PinkCat",
@@ -1043,13 +1051,16 @@
     "PurpleSpider",
     "QueenBee",
     "RedArmorBird",
+    "RockBeast",
     "Ronin",
     "Ronin_Dark",
+    "SaintCentaur",
     "SamuraiDog",
     "ScorpionMan",
     "SharkKid",
     "SheepBall",
     "SumoDog",
+    "Suzaku",
     "SwordCutlassfish",
     "TentacleTurtle",
     "TentacleTurtle_Ground",
@@ -1073,19 +1084,19 @@
     "WizardOwl",
     "WorldTreeDragon"
    ],
-   "species": 128,
-   "bosses": 31,
+   "species": 136,
+   "bosses": 34,
    "towers": 13,
-   "dungeons": 9,
+   "dungeons": 10,
    "camps": 4,
    "effigies": 0,
    "spheres": 1832,
    "crafted": 81850,
-   "areas": 84,
-   "fastTravel": 107,
+   "areas": 87,
+   "fastTravel": 114,
    "notes": 6,
    "npcs": 27,
-   "seen": 118,
+   "seen": 125,
    "technologies": 118
   },
   {
@@ -1359,6 +1370,48 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 4 new species to the Paldeck (149 total)"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed 4 Alpha Pals"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Tiffie",
+   "kind": "bosses",
+   "text": "defeated 3 field bosses"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 8 new species to the Paldeck (136 total)"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Tiffie",
+   "kind": "dungeons",
+   "text": "cleared a dungeon"
+  },
+  {
+   "t": "2026-12-21T22:45:34+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed 5 Alpha Pals"
+  },
   {
    "t": "2026-12-21T22:30:34+00:00",
    "who": "Cheesebeast69",
@@ -1676,48 +1729,6 @@
    "who": "Dracule MiGoat",
    "kind": "towers",
    "text": "beat 3 tower bosses"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (139 total)"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Tiffie",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Tiffie",
-   "kind": "towers",
-   "text": "beat 3 tower bosses"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Tiffie",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (81 total)"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Tiffie",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-21T15:45:34+00:00",
-   "who": "Drumar",
-   "kind": "level",
-   "text": "reached level 78"
   }
  ],
  "records": {
@@ -1816,9 +1827,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 532,
-    "shown": "532 Pals",
-    "t": "2026-12-21T22:15:34+00:00"
+    "value": 546,
+    "shown": "546 Pals",
+    "t": "2026-12-21T22:45:34+00:00"
    },
    {
     "id": "species",
