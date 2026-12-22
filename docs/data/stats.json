@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T17:00:45+00:00",
- "clock": 5321550400000,
- "day": 283,
+ "savedAt": "2026-12-22T17:15:45+00:00",
+ "clock": 5330550390000,
+ "day": 284,
  "server": "Kaaspal",
  "players": [
   {
@@ -698,12 +698,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T17:00:45+00:00",
-   "pals": 143,
+   "lastSeen": "2026-12-22T17:15:45+00:00",
+   "pals": 144,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
-    "level": 57,
+    "level": 58,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -717,7 +717,7 @@
     "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 33,
+   "alphas": 34,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -762,7 +762,7 @@
      "alpha": true
     }
    ],
-   "caught": 163,
+   "caught": 164,
    "favCatch": [
     [
      "RedArmorBird",
@@ -828,6 +828,7 @@
     "KingAlpaca",
     "KingBahamut",
     "KingWhale",
+    "Kirin",
     "Kitsunebi",
     "Kitsunebi_Ice",
     "LavaGirl",
@@ -886,19 +887,19 @@
     "WoolFox",
     "WorldTreeDragon"
    ],
-   "species": 113,
-   "bosses": 36,
+   "species": 114,
+   "bosses": 37,
    "towers": 16,
    "dungeons": 12,
    "camps": 0,
    "effigies": 0,
    "spheres": 1858,
    "crafted": 101657,
-   "areas": 78,
-   "fastTravel": 101,
+   "areas": 79,
+   "fastTravel": 104,
    "notes": 10,
    "npcs": 20,
-   "seen": 107,
+   "seen": 108,
    "technologies": 254
   },
   {
@@ -1426,6 +1427,24 @@
  ],
  "feed": [
   {
+   "t": "2026-12-22T17:15:45+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
+   "t": "2026-12-22T17:15:45+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (114 total)"
+  },
+  {
+   "t": "2026-12-22T17:15:45+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
    "t": "2026-12-22T17:00:45+00:00",
    "who": "Faycal",
    "kind": "alphas",
@@ -1766,24 +1785,6 @@
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T01:30:34+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-22T01:15:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T01:15:34+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
   }
  ],
  "records": {
