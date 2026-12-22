@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T02:30:34+00:00",
- "clock": 4799684080000,
- "day": 255,
+ "savedAt": "2026-12-22T02:45:34+00:00",
+ "clock": 4808684100000,
+ "day": 256,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,17 +10,17 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T02:30:34+00:00",
-   "pals": 574,
+   "lastSeen": "2026-12-22T02:45:34+00:00",
+   "pals": 558,
    "bestIv": {
-    "name": "Jet Dragon",
-    "id": "JetDragon",
+    "name": "World Tree Dragon otomo",
+    "id": "WorldTreeDragon_otomo",
     "level": 80,
     "hp": 100,
     "atk": 100,
     "def": 100,
     "lucky": false,
-    "alpha": false
+    "alpha": true
    },
    "lucky": 7,
    "luckyDeck": [
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 69,
+   "alphas": 73,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 884,
+   "caught": 911,
    "favCatch": [
     [
      "JetDragon",
@@ -88,8 +88,8 @@
      110
     ],
     [
-     "LazyCatfish",
-     52
+     "DomeArmorDragon",
+     69
     ]
    ],
    "deck": [
@@ -295,7 +295,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1848,
-   "crafted": 92729,
+   "crafted": 92867,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
@@ -309,8 +309,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T02:30:34+00:00",
-   "pals": 237,
+   "lastSeen": "2026-12-22T02:45:34+00:00",
+   "pals": 259,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -328,7 +328,7 @@
     "Ganesha",
     "Werewolf"
    ],
-   "alphas": 59,
+   "alphas": 60,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -373,19 +373,19 @@
      "alpha": true
     }
    ],
-   "caught": 239,
+   "caught": 261,
    "favCatch": [
+    [
+     "GhostDragon",
+     39
+    ],
     [
      "IceHorse_Dark",
      22
     ],
     [
-     "GhostDragon",
-     19
-    ],
-    [
      "JetDragon",
-     10
+     12
     ]
    ],
    "deck": [
@@ -541,7 +541,7 @@
    "camps": 5,
    "effigies": 6,
    "spheres": 1850,
-   "crafted": 92724,
+   "crafted": 92862,
    "areas": 83,
    "fastTravel": 90,
    "notes": 10,
@@ -662,7 +662,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 556,
-   "crafted": 81032,
+   "crafted": 81170,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -869,7 +869,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1716,
-   "crafted": 91950,
+   "crafted": 92088,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -1114,7 +1114,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1858,
-   "crafted": 92795,
+   "crafted": 92933,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1253,7 +1253,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1134,
-   "crafted": 88405,
+   "crafted": 88543,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1383,7 +1383,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1717,
-   "crafted": 91970,
+   "crafted": 92108,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1393,6 +1393,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T02:45:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed 4 Alpha Pals"
+  },
+  {
+   "t": "2026-12-22T02:45:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-22T02:30:34+00:00",
    "who": "Cheesebeast69",
@@ -1740,18 +1752,6 @@
    "who": "Tiffie",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (91 total)"
-  },
-  {
-   "t": "2026-12-21T20:15:34+00:00",
-   "who": "Tiffie",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-21T20:01:04+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
