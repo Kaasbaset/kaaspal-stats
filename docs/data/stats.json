@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T02:15:34+00:00",
- "clock": 4790684140000,
+ "savedAt": "2026-12-22T02:30:34+00:00",
+ "clock": 4799684080000,
  "day": 255,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T02:15:34+00:00",
-   "pals": 548,
+   "lastSeen": "2026-12-22T02:30:34+00:00",
+   "pals": 574,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 68,
+   "alphas": 69,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 858,
+   "caught": 884,
    "favCatch": [
     [
      "JetDragon",
@@ -295,7 +295,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1848,
-   "crafted": 92439,
+   "crafted": 92729,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
@@ -309,8 +309,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T02:15:34+00:00",
-   "pals": 235,
+   "lastSeen": "2026-12-22T02:30:34+00:00",
+   "pals": 237,
    "bestIv": {
     "name": "Jet Dragon",
     "id": "JetDragon",
@@ -373,7 +373,7 @@
      "alpha": true
     }
    ],
-   "caught": 237,
+   "caught": 239,
    "favCatch": [
     [
      "IceHorse_Dark",
@@ -416,6 +416,7 @@
     "CuteFox",
     "CuteMole",
     "DarkCrow",
+    "DarkScorpion_Ground",
     "Deer",
     "DomeArmorDragon",
     "DreamDemon",
@@ -533,19 +534,19 @@
     "WingGolem_Fire",
     "WorldTreeDragon"
    ],
-   "species": 149,
+   "species": 150,
    "bosses": 45,
    "towers": 15,
    "dungeons": 17,
    "camps": 5,
    "effigies": 6,
    "spheres": 1850,
-   "crafted": 92434,
+   "crafted": 92724,
    "areas": 83,
    "fastTravel": 90,
    "notes": 10,
    "npcs": 56,
-   "seen": 143,
+   "seen": 144,
    "technologies": 156
   },
   {
@@ -661,7 +662,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 556,
-   "crafted": 80742,
+   "crafted": 81032,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -868,7 +869,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1716,
-   "crafted": 91660,
+   "crafted": 91950,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -881,7 +882,7 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
+   "online": false,
    "lastSeen": "2026-12-22T02:15:02+00:00",
    "pals": 234,
    "bestIv": {
@@ -1113,7 +1114,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1858,
-   "crafted": 92505,
+   "crafted": 92795,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1252,7 +1253,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1134,
-   "crafted": 88115,
+   "crafted": 88405,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1266,7 +1267,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:39:31+00:00",
+   "lastSeen": "2026-12-17T02:39:32+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1382,7 +1383,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1717,
-   "crafted": 91680,
+   "crafted": 91970,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1392,6 +1393,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T02:30:34+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-22T02:30:34+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (150 total)"
+  },
   {
    "t": "2026-12-22T02:15:34+00:00",
    "who": "Dracule MiGoat",
@@ -1739,18 +1752,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-21T20:01:04+00:00",
-   "who": "Tiffie",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-21T20:01:04+00:00",
-   "who": "Tiffie",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (90 total)"
   }
  ],
  "records": {
@@ -1849,9 +1850,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 551,
-    "shown": "551 Pals",
-    "t": "2026-12-22T01:45:34+00:00"
+    "value": 574,
+    "shown": "574 Pals",
+    "t": "2026-12-22T02:30:34+00:00"
    },
    {
     "id": "species",
