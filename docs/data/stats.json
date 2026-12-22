@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T22:00:45+00:00",
- "clock": 5501551620000,
+ "savedAt": "2026-12-22T22:15:45+00:00",
+ "clock": 5510551910000,
  "day": 293,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T22:00:45+00:00",
-   "pals": 691,
+   "lastSeen": "2026-12-22T22:15:45+00:00",
+   "pals": 694,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -79,7 +79,7 @@
      "alpha": false
     }
    ],
-   "caught": 1596,
+   "caught": 1599,
    "favCatch": [
     [
      "DomeArmorDragon",
@@ -135,6 +135,7 @@
     "CuteMole",
     "DarkAlien",
     "DarkCrow",
+    "DarkMechaDragon",
     "DarkScorpion",
     "Deer",
     "Deer_Ground",
@@ -208,6 +209,7 @@
     "LazyDragon",
     "LazyDragon_Electric",
     "LeafMomonga",
+    "LegendDeer",
     "LilyQueen",
     "LilyQueen_Dark",
     "LittleBriarRose",
@@ -299,19 +301,19 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 210,
+   "species": 212,
    "bosses": 36,
    "towers": 27,
    "dungeons": 32,
    "camps": 5,
    "effigies": 10,
    "spheres": 2172,
-   "crafted": 110265,
+   "crafted": 110518,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
    "npcs": 59,
-   "seen": 203,
+   "seen": 205,
    "technologies": 262
   },
   {
@@ -568,7 +570,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 2174,
-   "crafted": 110260,
+   "crafted": 110513,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -689,7 +691,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 880,
-   "crafted": 98568,
+   "crafted": 98821,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -703,7 +705,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T22:00:45+00:00",
+   "lastSeen": "2026-12-22T22:15:45+00:00",
    "pals": 357,
    "bestIv": {
     "name": "Cattiva",
@@ -908,7 +910,7 @@
    "camps": 0,
    "effigies": 1,
    "spheres": 2040,
-   "crafted": 109486,
+   "crafted": 109739,
    "areas": 81,
    "fastTravel": 110,
    "notes": 10,
@@ -922,7 +924,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T22:00:45+00:00",
+   "lastSeen": "2026-12-22T22:15:45+00:00",
    "pals": 258,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1161,7 +1163,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2182,
-   "crafted": 110331,
+   "crafted": 110584,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1175,7 +1177,7 @@
    "exp": 9081907,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T15:16:46+00:00",
+   "lastSeen": "2026-12-20T15:16:45+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
@@ -1300,7 +1302,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1458,
-   "crafted": 105941,
+   "crafted": 106194,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1430,7 +1432,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2041,
-   "crafted": 109506,
+   "crafted": 109759,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1440,6 +1442,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T22:15:45+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (212 total)"
+  },
   {
    "t": "2026-12-22T22:00:45+00:00",
    "who": "Faycal",
@@ -1793,12 +1801,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T13:30:45+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "bosses",
-   "text": "defeated 4 field bosses"
   }
  ],
  "records": {
@@ -1905,9 +1907,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 210,
-    "shown": "210 species",
-    "t": "2026-12-22T21:00:45+00:00"
+    "value": 212,
+    "shown": "212 species",
+    "t": "2026-12-22T22:15:45+00:00"
    }
   ]
  },
