@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T15:15:45+00:00",
- "clock": 5258549770000,
+ "savedAt": "2026-12-22T15:31:15+00:00",
+ "clock": 5267850000000,
  "day": 280,
  "server": "Kaaspal",
  "players": [
@@ -301,7 +301,7 @@
    "camps": 5,
    "effigies": 7,
    "spheres": 1990,
-   "crafted": 101465,
+   "crafted": 101475,
    "areas": 84,
    "fastTravel": 113,
    "notes": 20,
@@ -315,8 +315,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T15:15:45+00:00",
-   "pals": 252,
+   "lastSeen": "2026-12-22T15:31:15+00:00",
+   "pals": 221,
    "bestIv": {
     "name": "Dome Armor Dragon",
     "id": "DomeArmorDragon",
@@ -335,7 +335,7 @@
     "MoonChild",
     "Werewolf"
    ],
-   "alphas": 62,
+   "alphas": 61,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -561,7 +561,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1992,
-   "crafted": 101460,
+   "crafted": 101470,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -682,7 +682,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 698,
-   "crafted": 89768,
+   "crafted": 89778,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -696,7 +696,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-22T12:51:50+00:00",
+   "lastSeen": "2026-12-22T12:51:49+00:00",
    "pals": 136,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -890,7 +890,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 1858,
-   "crafted": 100686,
+   "crafted": 100696,
    "areas": 78,
    "fastTravel": 101,
    "notes": 10,
@@ -904,8 +904,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T15:15:45+00:00",
-   "pals": 296,
+   "lastSeen": "2026-12-22T15:31:15+00:00",
+   "pals": 314,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -971,19 +971,19 @@
      "alpha": true
     }
    ],
-   "caught": 341,
+   "caught": 361,
    "favCatch": [
     [
      "JetDragon",
      66
     ],
     [
-     "DomeArmorDragon",
-     23
+     "ThunderDragonMan",
+     40
     ],
     [
-     "ThunderDragonMan",
-     20
+     "DomeArmorDragon",
+     23
     ]
    ],
    "deck": [
@@ -1143,7 +1143,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2000,
-   "crafted": 101531,
+   "crafted": 101541,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1282,7 +1282,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1276,
-   "crafted": 97141,
+   "crafted": 97151,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1412,7 +1412,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1859,
-   "crafted": 100706,
+   "crafted": 100716,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
