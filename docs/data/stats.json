@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T17:15:45+00:00",
- "clock": 5330550390000,
+ "savedAt": "2026-12-22T17:30:45+00:00",
+ "clock": 5339550410000,
  "day": 284,
  "server": "Kaaspal",
  "players": [
@@ -698,12 +698,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T17:15:45+00:00",
+   "lastSeen": "2026-12-22T17:30:45+00:00",
    "pals": 144,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
-    "level": 58,
+    "level": 62,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -892,7 +892,7 @@
    "towers": 16,
    "dungeons": 12,
    "camps": 0,
-   "effigies": 0,
+   "effigies": 1,
    "spheres": 1858,
    "crafted": 101657,
    "areas": 79,
