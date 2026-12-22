@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T10:30:45+00:00",
- "clock": 5087548410000,
- "day": 270,
+ "savedAt": "2026-12-22T10:45:45+00:00",
+ "clock": 5096548590000,
+ "day": 271,
  "server": "Kaaspal",
  "players": [
   {
@@ -314,7 +314,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-22T03:32:02+00:00",
+   "lastSeen": "2026-12-22T03:32:01+00:00",
    "pals": 223,
    "bestIv": {
     "name": "Jet Dragon",
@@ -681,8 +681,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-22T01:57:45+00:00",
+   "online": true,
+   "lastSeen": "2026-12-22T10:45:45+00:00",
    "pals": 134,
    "bestIv": {
     "name": "Volcanic Monster Ice",
