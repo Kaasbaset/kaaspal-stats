@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T14:00:45+00:00",
- "clock": 5213549500000,
+ "savedAt": "2026-12-22T14:15:45+00:00",
+ "clock": 5222549690000,
  "day": 278,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T14:00:45+00:00",
-   "pals": 640,
+   "lastSeen": "2026-12-22T14:15:45+00:00",
+   "pals": 670,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -32,7 +32,7 @@
     "SheepBall",
     "ThiefBird"
    ],
-   "alphas": 82,
+   "alphas": 83,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -77,11 +77,11 @@
      "alpha": false
     }
    ],
-   "caught": 1126,
+   "caught": 1168,
    "favCatch": [
     [
      "DomeArmorDragon",
-     207
+     248
     ],
     [
      "JetDragon",
@@ -301,7 +301,7 @@
    "camps": 5,
    "effigies": 7,
    "spheres": 1905,
-   "crafted": 100357,
+   "crafted": 100798,
    "areas": 84,
    "fastTravel": 113,
    "notes": 20,
@@ -315,7 +315,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T14:00:45+00:00",
+   "lastSeen": "2026-12-22T14:15:45+00:00",
    "pals": 229,
    "bestIv": {
     "name": "Dome Armor Dragon",
@@ -559,7 +559,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1907,
-   "crafted": 100352,
+   "crafted": 100793,
    "areas": 84,
    "fastTravel": 92,
    "notes": 11,
@@ -680,7 +680,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 613,
-   "crafted": 88660,
+   "crafted": 89101,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -888,7 +888,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 1773,
-   "crafted": 99578,
+   "crafted": 100019,
    "areas": 78,
    "fastTravel": 101,
    "notes": 10,
@@ -902,8 +902,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T14:00:45+00:00",
-   "pals": 278,
+   "lastSeen": "2026-12-22T14:15:45+00:00",
+   "pals": 292,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -924,7 +924,7 @@
     "OctopusGirl_Neutral",
     "Werewolf_Ice"
    ],
-   "alphas": 53,
+   "alphas": 54,
    "topPals": [
     {
      "name": "Volcano Dragon",
@@ -969,19 +969,19 @@
      "alpha": true
     }
    ],
-   "caught": 323,
+   "caught": 337,
    "favCatch": [
     [
      "JetDragon",
      66
     ],
     [
-     "ThunderDragonMan",
-     14
+     "DomeArmorDragon",
+     23
     ],
     [
-     "Umihebi_Fire",
-     12
+     "ThunderDragonMan",
+     16
     ]
    ],
    "deck": [
@@ -1141,7 +1141,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1915,
-   "crafted": 100423,
+   "crafted": 100864,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1280,7 +1280,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1191,
-   "crafted": 96033,
+   "crafted": 96474,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1410,7 +1410,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1774,
-   "crafted": 99598,
+   "crafted": 100039,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1420,6 +1420,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T14:15:45+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-22T14:15:45+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-22T14:00:45+00:00",
    "who": "Cheesebeast69",
@@ -1767,18 +1779,6 @@
    "who": "Cheesebeast69",
    "kind": "towers",
    "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-21T22:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (149 total)"
-  },
-  {
-   "t": "2026-12-21T22:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
   }
  ],
  "records": {
@@ -1877,9 +1877,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 640,
-    "shown": "640 Pals",
-    "t": "2026-12-22T14:00:45+00:00"
+    "value": 670,
+    "shown": "670 Pals",
+    "t": "2026-12-22T14:15:45+00:00"
    },
    {
     "id": "species",
