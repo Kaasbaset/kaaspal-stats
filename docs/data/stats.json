@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T12:45:45+00:00",
- "clock": 5168549040000,
+ "savedAt": "2026-12-22T13:00:45+00:00",
+ "clock": 5177549160000,
  "day": 275,
  "server": "Kaaspal",
  "players": [
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-22T03:07:15+00:00",
-   "pals": 581,
+   "online": true,
+   "lastSeen": "2026-12-22T13:00:45+00:00",
+   "pals": 597,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -77,7 +77,7 @@
      "alpha": false
     }
    ],
-   "caught": 985,
+   "caught": 1001,
    "favCatch": [
     [
      "JetDragon",
@@ -298,9 +298,9 @@
    "towers": 27,
    "dungeons": 31,
    "camps": 5,
-   "effigies": 4,
+   "effigies": 5,
    "spheres": 1884,
-   "crafted": 97120,
+   "crafted": 97322,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
@@ -314,17 +314,17 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T12:45:45+00:00",
-   "pals": 229,
+   "lastSeen": "2026-12-22T13:00:45+00:00",
+   "pals": 218,
    "bestIv": {
-    "name": "Jet Dragon",
-    "id": "JetDragon",
+    "name": "Dome Armor Dragon",
+    "id": "DomeArmorDragon",
     "level": 1,
-    "hp": 98,
-    "atk": 100,
-    "def": 100,
+    "hp": 100,
+    "atk": 98,
+    "def": 96,
     "lucky": false,
-    "alpha": false
+    "alpha": true
    },
    "lucky": 5,
    "luckyDeck": [
@@ -334,7 +334,7 @@
     "MoonChild",
     "Werewolf"
    ],
-   "alphas": 59,
+   "alphas": 56,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -550,7 +550,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1886,
-   "crafted": 97115,
+   "crafted": 97317,
    "areas": 84,
    "fastTravel": 91,
    "notes": 11,
@@ -671,7 +671,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 592,
-   "crafted": 85423,
+   "crafted": 85625,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -684,8 +684,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-22T12:45:45+00:00",
+   "online": false,
+   "lastSeen": "2026-12-22T12:51:50+00:00",
    "pals": 136,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -879,7 +879,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 1752,
-   "crafted": 96341,
+   "crafted": 96543,
    "areas": 78,
    "fastTravel": 101,
    "notes": 10,
@@ -893,7 +893,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T12:45:45+00:00",
+   "lastSeen": "2026-12-22T13:00:45+00:00",
    "pals": 251,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1130,7 +1130,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 1894,
-   "crafted": 97186,
+   "crafted": 97388,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1269,7 +1269,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1170,
-   "crafted": 92796,
+   "crafted": 92998,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1399,7 +1399,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1753,
-   "crafted": 96361,
+   "crafted": 96563,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1866,9 +1866,9 @@
     "id": "pals",
     "label": "Most Pals owned",
     "who": "Cheesebeast69",
-    "value": 581,
-    "shown": "581 Pals",
-    "t": "2026-12-22T03:01:04+00:00"
+    "value": 597,
+    "shown": "597 Pals",
+    "t": "2026-12-22T13:00:45+00:00"
    },
    {
     "id": "species",
