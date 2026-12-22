@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T17:30:45+00:00",
- "clock": 5339550410000,
- "day": 284,
+ "savedAt": "2026-12-22T17:45:45+00:00",
+ "clock": 5348550550000,
+ "day": 285,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-22T15:01:52+00:00",
-   "pals": 729,
+   "online": true,
+   "lastSeen": "2026-12-22T17:45:45+00:00",
+   "pals": 728,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -301,7 +301,7 @@
    "camps": 5,
    "effigies": 7,
    "spheres": 1990,
-   "crafted": 102436,
+   "crafted": 102707,
    "areas": 84,
    "fastTravel": 113,
    "notes": 20,
@@ -563,7 +563,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1992,
-   "crafted": 102431,
+   "crafted": 102702,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -684,7 +684,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 698,
-   "crafted": 90739,
+   "crafted": 91010,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -698,12 +698,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T17:30:45+00:00",
-   "pals": 144,
+   "lastSeen": "2026-12-22T17:45:45+00:00",
+   "pals": 145,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
-    "level": 62,
+    "level": 79,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -717,7 +717,7 @@
     "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 34,
+   "alphas": 35,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -748,21 +748,21 @@
      "alpha": true
     },
     {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
-     "level": 80,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Ice Horse",
      "id": "IceHorse",
      "level": 80,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Jet Dragon",
+     "id": "JetDragon",
+     "level": 80,
+     "lucky": false,
+     "alpha": true
     }
    ],
-   "caught": 164,
+   "caught": 166,
    "favCatch": [
     [
      "RedArmorBird",
@@ -822,6 +822,7 @@
     "IceDeer",
     "IceHorse",
     "IceHorse_Dark",
+    "IceNarwhal_Fire",
     "JetDragon",
     "Kelpie",
     "KendoFrog",
@@ -882,24 +883,25 @@
     "Werewolf_Ice",
     "WhiteAlienDragon",
     "WhiteDeer",
+    "WhiteDeer_Dark",
     "WingGolem",
     "WingGolem_Fire",
     "WoolFox",
     "WorldTreeDragon"
    ],
-   "species": 114,
+   "species": 116,
    "bosses": 37,
    "towers": 16,
    "dungeons": 12,
    "camps": 0,
    "effigies": 1,
    "spheres": 1858,
-   "crafted": 101657,
+   "crafted": 101928,
    "areas": 79,
-   "fastTravel": 104,
+   "fastTravel": 105,
    "notes": 10,
    "npcs": 20,
-   "seen": 108,
+   "seen": 110,
    "technologies": 254
   },
   {
@@ -1147,7 +1149,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2000,
-   "crafted": 102502,
+   "crafted": 102773,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1286,7 +1288,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1276,
-   "crafted": 98112,
+   "crafted": 98383,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1416,7 +1418,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1859,
-   "crafted": 101677,
+   "crafted": 101948,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1426,6 +1428,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T17:45:45+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (116 total)"
+  },
+  {
+   "t": "2026-12-22T17:45:45+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-22T17:15:45+00:00",
    "who": "Faycal",
@@ -1773,18 +1787,6 @@
    "who": "Cheesebeast69",
    "kind": "species",
    "text": "added 3 new species to the Paldeck (201 total)"
-  },
-  {
-   "t": "2026-12-22T01:45:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-22T01:45:34+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
