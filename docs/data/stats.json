@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T23:30:46+00:00",
- "clock": 5555552320000,
- "day": 295,
+ "savedAt": "2026-12-22T23:45:46+00:00",
+ "clock": 5564552320000,
+ "day": 296,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T23:30:46+00:00",
+   "lastSeen": "2026-12-22T23:45:46+00:00",
    "pals": 875,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -34,7 +34,7 @@
     "ThunderDragonMan",
     "WoolFox"
    ],
-   "alphas": 120,
+   "alphas": 119,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -307,8 +307,8 @@
    "dungeons": 32,
    "camps": 5,
    "effigies": 10,
-   "spheres": 2192,
-   "crafted": 117470,
+   "spheres": 2198,
+   "crafted": 117802,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -322,8 +322,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T23:30:46+00:00",
-   "pals": 230,
+   "lastSeen": "2026-12-22T23:45:46+00:00",
+   "pals": 248,
    "bestIv": {
     "name": "Dome Armor Dragon",
     "id": "DomeArmorDragon",
@@ -342,7 +342,7 @@
     "MoonChild",
     "Werewolf"
    ],
-   "alphas": 64,
+   "alphas": 68,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -387,7 +387,7 @@
      "alpha": false
     }
    ],
-   "caught": 316,
+   "caught": 334,
    "favCatch": [
     [
      "GhostDragon",
@@ -398,8 +398,8 @@
      36
     ],
     [
-     "JetDragon",
-     12
+     "DomeArmorDragon",
+     21
     ]
    ],
    "deck": [
@@ -565,18 +565,18 @@
    ],
    "species": 165,
    "bosses": 55,
-   "towers": 15,
+   "towers": 17,
    "dungeons": 18,
    "camps": 5,
    "effigies": 8,
-   "spheres": 2194,
-   "crafted": 117465,
+   "spheres": 2200,
+   "crafted": 117797,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
    "npcs": 57,
    "seen": 159,
-   "technologies": 160
+   "technologies": 161
   },
   {
    "name": "Drumar",
@@ -690,8 +690,8 @@
    "dungeons": 11,
    "camps": 3,
    "effigies": 4,
-   "spheres": 900,
-   "crafted": 105773,
+   "spheres": 906,
+   "crafted": 106105,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -704,9 +704,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-22T23:00:54+00:00",
-   "pals": 364,
+   "online": true,
+   "lastSeen": "2026-12-22T23:45:46+00:00",
+   "pals": 351,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -910,8 +910,8 @@
    "dungeons": 12,
    "camps": 0,
    "effigies": 5,
-   "spheres": 2060,
-   "crafted": 116691,
+   "spheres": 2066,
+   "crafted": 117023,
    "areas": 81,
    "fastTravel": 114,
    "notes": 12,
@@ -925,8 +925,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T23:30:46+00:00",
-   "pals": 262,
+   "lastSeen": "2026-12-22T23:45:46+00:00",
+   "pals": 263,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -993,7 +993,7 @@
      "alpha": true
     }
    ],
-   "caught": 379,
+   "caught": 380,
    "favCatch": [
     [
      "JetDragon",
@@ -1166,8 +1166,8 @@
    "dungeons": 13,
    "camps": 4,
    "effigies": 0,
-   "spheres": 2202,
-   "crafted": 117536,
+   "spheres": 2208,
+   "crafted": 117868,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1305,8 +1305,8 @@
    "dungeons": 4,
    "camps": 2,
    "effigies": 7,
-   "spheres": 1478,
-   "crafted": 113146,
+   "spheres": 1484,
+   "crafted": 113478,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1435,8 +1435,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 2061,
-   "crafted": 116711,
+   "spheres": 2067,
+   "crafted": 117043,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1446,6 +1446,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T23:45:46+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat 2 tower bosses"
+  },
+  {
+   "t": "2026-12-22T23:45:46+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed 4 Alpha Pals"
+  },
   {
    "t": "2026-12-22T23:30:46+00:00",
    "who": "Cheesebeast69",
@@ -1793,18 +1805,6 @@
    "who": "Dracule MiGoat",
    "kind": "bosses",
    "text": "defeated 3 field bosses"
-  },
-  {
-   "t": "2026-12-22T14:30:45+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T14:15:45+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
