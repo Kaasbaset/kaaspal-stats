@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-22T01:15:34+00:00",
- "clock": 4754684110000,
- "day": 253,
+ "savedAt": "2026-12-22T01:30:34+00:00",
+ "clock": 4763684180000,
+ "day": 254,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T01:15:34+00:00",
+   "lastSeen": "2026-12-22T01:30:34+00:00",
    "pals": 547,
    "bestIv": {
     "name": "Dome Armor Dragon",
@@ -292,7 +292,7 @@
    "camps": 5,
    "effigies": 3,
    "spheres": 1848,
-   "crafted": 90550,
+   "crafted": 91234,
    "areas": 83,
    "fastTravel": 112,
    "notes": 20,
@@ -537,7 +537,7 @@
    "camps": 5,
    "effigies": 6,
    "spheres": 1850,
-   "crafted": 90545,
+   "crafted": 91229,
    "areas": 83,
    "fastTravel": 88,
    "notes": 10,
@@ -658,7 +658,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 556,
-   "crafted": 78853,
+   "crafted": 79537,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -672,7 +672,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T01:15:34+00:00",
+   "lastSeen": "2026-12-22T01:30:34+00:00",
    "pals": 134,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -865,7 +865,7 @@
    "camps": 0,
    "effigies": 5,
    "spheres": 1716,
-   "crafted": 89771,
+   "crafted": 90457,
    "areas": 78,
    "fastTravel": 97,
    "notes": 10,
@@ -879,12 +879,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T01:15:34+00:00",
+   "lastSeen": "2026-12-22T01:30:34+00:00",
    "pals": 220,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
-    "level": 73,
+    "level": 79,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -1104,13 +1104,13 @@
     "WorldTreeDragon"
    ],
    "species": 153,
-   "bosses": 41,
+   "bosses": 42,
    "towers": 13,
    "dungeons": 13,
    "camps": 4,
    "effigies": 0,
    "spheres": 1858,
-   "crafted": 90616,
+   "crafted": 91300,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1249,7 +1249,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1134,
-   "crafted": 86226,
+   "crafted": 86910,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1263,7 +1263,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:39:32+00:00",
+   "lastSeen": "2026-12-17T02:39:31+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1379,7 +1379,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1717,
-   "crafted": 89791,
+   "crafted": 90477,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1389,6 +1389,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T01:30:34+00:00",
+   "who": "Tiffie",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
   {
    "t": "2026-12-22T01:15:34+00:00",
    "who": "Cheesebeast69",
@@ -1742,12 +1748,6 @@
    "who": "Tiffie",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-21T16:30:34+00:00",
-   "who": "Tiffie",
-   "kind": "species",
-   "text": "added 4 new species to the Paldeck (89 total)"
   }
  ],
  "records": {
