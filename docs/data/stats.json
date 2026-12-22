@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-22T16:45:45+00:00",
- "clock": 5312550430000,
+ "savedAt": "2026-12-22T17:00:45+00:00",
+ "clock": 5321550400000,
  "day": 283,
  "server": "Kaaspal",
  "players": [
@@ -301,7 +301,7 @@
    "camps": 5,
    "effigies": 7,
    "spheres": 1990,
-   "crafted": 102342,
+   "crafted": 102436,
    "areas": 84,
    "fastTravel": 113,
    "notes": 20,
@@ -563,7 +563,7 @@
    "camps": 5,
    "effigies": 8,
    "spheres": 1992,
-   "crafted": 102337,
+   "crafted": 102431,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -684,7 +684,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 698,
-   "crafted": 90645,
+   "crafted": 90739,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -698,12 +698,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-22T16:45:45+00:00",
-   "pals": 141,
+   "lastSeen": "2026-12-22T17:00:45+00:00",
+   "pals": 143,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
-    "level": 31,
+    "level": 57,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -717,7 +717,7 @@
     "RedFlowerBird",
     "ThunderDog"
    ],
-   "alphas": 31,
+   "alphas": 33,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -748,18 +748,18 @@
      "alpha": true
     },
     {
-     "name": "Ice Horse",
-     "id": "IceHorse",
+     "name": "Jet Dragon",
+     "id": "JetDragon",
      "level": 80,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "Hades Bird Electric",
-     "id": "HadesBird_Electric",
+     "name": "Ice Horse",
+     "id": "IceHorse",
      "level": 80,
      "lucky": false,
-     "alpha": false
+     "alpha": true
     }
    ],
    "caught": 163,
@@ -893,7 +893,7 @@
    "camps": 0,
    "effigies": 0,
    "spheres": 1858,
-   "crafted": 101563,
+   "crafted": 101657,
    "areas": 78,
    "fastTravel": 101,
    "notes": 10,
@@ -1146,7 +1146,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2000,
-   "crafted": 102408,
+   "crafted": 102502,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1285,7 +1285,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1276,
-   "crafted": 98018,
+   "crafted": 98112,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1415,7 +1415,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 1859,
-   "crafted": 101583,
+   "crafted": 101677,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1425,6 +1425,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-22T17:00:45+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-22T16:45:45+00:00",
    "who": "Faycal",
@@ -1778,12 +1784,6 @@
    "who": "Tiffie",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-21T23:45:34+00:00",
-   "who": "Cheesebeast69",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
   }
  ],
  "records": {
