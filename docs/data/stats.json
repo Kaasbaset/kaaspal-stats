@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-23T18:45:17+00:00",
- "clock": 6247974620000,
- "day": 332,
+ "savedAt": "2026-12-23T19:00:47+00:00",
+ "clock": 6257274620000,
+ "day": 333,
  "server": "Kaaspal",
  "players": [
   {
@@ -932,8 +932,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-23T18:45:17+00:00",
-   "pals": 276,
+   "lastSeen": "2026-12-23T19:00:47+00:00",
+   "pals": 280,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -956,7 +956,7 @@
     "SheepBall",
     "Werewolf_Ice"
    ],
-   "alphas": 63,
+   "alphas": 64,
    "topPals": [
     {
      "name": "Volcano Dragon",
@@ -1001,7 +1001,7 @@
      "alpha": true
     }
    ],
-   "caught": 510,
+   "caught": 514,
    "favCatch": [
     [
      "JetDragon",
@@ -1143,6 +1143,7 @@
     "SumoDog",
     "Suzaku",
     "SwordCutlassfish",
+    "SwordCutlassfish_Fire",
     "TentacleTurtle",
     "TentacleTurtle_Ground",
     "ThiefBird",
@@ -1170,7 +1171,7 @@
     "WizardOwl",
     "WorldTreeDragon"
    ],
-   "species": 164,
+   "species": 165,
    "bosses": 42,
    "towers": 14,
    "dungeons": 13,
@@ -1182,7 +1183,7 @@
    "fastTravel": 122,
    "notes": 6,
    "npcs": 28,
-   "seen": 153,
+   "seen": 154,
    "technologies": 172
   },
   {
@@ -1456,6 +1457,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-23T19:00:47+00:00",
+   "who": "Tiffie",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (165 total)"
+  },
+  {
+   "t": "2026-12-23T19:00:47+00:00",
+   "who": "Tiffie",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-23T16:45:17+00:00",
    "who": "Cheesebeast69",
@@ -1803,18 +1816,6 @@
    "who": "Faycal",
    "kind": "lucky",
    "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-22T19:15:15+00:00",
-   "who": "Faycal",
-   "kind": "bosses",
-   "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-22T19:15:15+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 3 new species to the Paldeck (120 total)"
   }
  ],
  "records": {
