@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-23T01:30:46+00:00",
- "clock": 5627552800000,
- "day": 299,
+ "savedAt": "2026-12-23T01:44:46+00:00",
+ "clock": 5635952880000,
+ "day": 300,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-23T01:30:46+00:00",
-   "pals": 845,
+   "lastSeen": "2026-12-23T01:44:46+00:00",
+   "pals": 875,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -34,7 +34,7 @@
     "ThunderDragonMan",
     "WoolFox"
    ],
-   "alphas": 133,
+   "alphas": 135,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -79,11 +79,11 @@
      "alpha": false
     }
    ],
-   "caught": 1912,
+   "caught": 1952,
    "favCatch": [
     [
      "DomeArmorDragon",
-     755
+     794
     ],
     [
      "JetDragon",
@@ -274,6 +274,7 @@
     "StuffedShark",
     "Suzaku_Water",
     "SweetsSheep",
+    "SweetsSheep_Ground",
     "SwordCutlassfish",
     "TentacleTurtle",
     "ThiefBird",
@@ -301,20 +302,20 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 212,
+   "species": 213,
    "bosses": 36,
    "towers": 27,
    "dungeons": 32,
    "camps": 5,
    "effigies": 10,
    "spheres": 2267,
-   "crafted": 119315,
+   "crafted": 120788,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
    "npcs": 59,
-   "seen": 205,
-   "technologies": 265
+   "seen": 206,
+   "technologies": 266
   },
   {
    "name": "Dracule MiGoat",
@@ -570,7 +571,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2269,
-   "crafted": 119310,
+   "crafted": 120783,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -691,7 +692,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 975,
-   "crafted": 107618,
+   "crafted": 109091,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -913,7 +914,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2135,
-   "crafted": 118536,
+   "crafted": 120009,
    "areas": 81,
    "fastTravel": 114,
    "notes": 13,
@@ -1169,7 +1170,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2277,
-   "crafted": 119381,
+   "crafted": 120854,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1308,7 +1309,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1553,
-   "crafted": 114991,
+   "crafted": 116464,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1438,7 +1439,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2136,
-   "crafted": 118556,
+   "crafted": 120029,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1448,6 +1449,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-23T01:44:46+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (213 total)"
+  },
+  {
+   "t": "2026-12-23T01:44:46+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-23T01:30:46+00:00",
    "who": "Cheesebeast69",
@@ -1795,18 +1808,6 @@
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed 3 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T16:07:45+00:00",
-   "who": "Tiffie",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T15:15:45+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
@@ -1913,9 +1914,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 212,
-    "shown": "212 species",
-    "t": "2026-12-22T22:15:45+00:00"
+    "value": 213,
+    "shown": "213 species",
+    "t": "2026-12-23T01:44:46+00:00"
    }
   ]
  },
