@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-23T22:15:17+00:00",
- "clock": 6373974550000,
+ "savedAt": "2026-12-23T22:30:47+00:00",
+ "clock": 6383274600000,
  "day": 339,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-23T22:15:17+00:00",
-   "pals": 940,
+   "lastSeen": "2026-12-23T22:30:47+00:00",
+   "pals": 847,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -34,7 +34,7 @@
     "ThunderDragonMan",
     "WoolFox"
    ],
-   "alphas": 179,
+   "alphas": 180,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -79,7 +79,7 @@
      "alpha": false
     }
    ],
-   "caught": 2573,
+   "caught": 2593,
    "favCatch": [
     [
      "DomeArmorDragon",
@@ -87,7 +87,7 @@
     ],
     [
      "IceHorse_Dark",
-     525
+     545
     ],
     [
      "JetDragon",
@@ -312,7 +312,7 @@
    "camps": 5,
    "effigies": 10,
    "spheres": 2331,
-   "crafted": 137395,
+   "crafted": 137424,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -574,7 +574,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 137390,
+   "crafted": 137419,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -588,7 +588,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-23T22:15:17+00:00",
+   "lastSeen": "2026-12-23T22:30:47+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
@@ -605,6 +605,20 @@
    "alphas": 5,
    "topPals": [
     {
+     "name": "King Whale otomo",
+     "id": "KingWhale_otomo",
+     "level": 80,
+     "lucky": false,
+     "alpha": true
+    },
+    {
+     "name": "Incineram",
+     "id": "Baphomet",
+     "level": 79,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Direhowl",
      "id": "Garm",
      "level": 79,
@@ -619,13 +633,6 @@
      "alpha": true
     },
     {
-     "name": "King Whale otomo",
-     "id": "KingWhale_otomo",
-     "level": 79,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Jet Dragon",
      "id": "JetDragon",
      "level": 79,
@@ -633,16 +640,9 @@
      "alpha": false
     },
     {
-     "name": "Leaf Momonga",
-     "id": "LeafMomonga",
-     "level": 78,
-     "lucky": false,
-     "alpha": false
-    },
-    {
      "name": "Ice Horse",
      "id": "IceHorse",
-     "level": 78,
+     "level": 79,
      "lucky": false,
      "alpha": true
     }
@@ -690,12 +690,12 @@
    ],
    "species": 24,
    "bosses": 26,
-   "towers": 13,
+   "towers": 14,
    "dungeons": 11,
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 125697,
+   "crafted": 125727,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -709,8 +709,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-23T22:15:17+00:00",
-   "pals": 516,
+   "lastSeen": "2026-12-23T22:30:47+00:00",
+   "pals": 517,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -721,7 +721,7 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 6,
+   "lucky": 7,
    "luckyDeck": [
     "FlyingManta",
     "OctopusGirl_Neutral",
@@ -730,7 +730,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 59,
+   "alphas": 60,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -775,7 +775,7 @@
      "alpha": true
     }
    ],
-   "caught": 713,
+   "caught": 714,
    "favCatch": [
     [
      "DomeArmorDragon",
@@ -921,7 +921,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 136616,
+   "crafted": 136645,
    "areas": 81,
    "fastTravel": 114,
    "notes": 13,
@@ -1181,7 +1181,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 137461,
+   "crafted": 137490,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1320,7 +1320,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 133070,
+   "crafted": 133100,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1450,7 +1450,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 136636,
+   "crafted": 136665,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1460,6 +1460,30 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-23T22:30:47+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
+  {
+   "t": "2026-12-23T22:30:47+00:00",
+   "who": "Drumar",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-23T22:30:47+00:00",
+   "who": "Faycal",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-23T22:30:47+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-23T22:15:17+00:00",
    "who": "Cheesebeast69",
@@ -1795,30 +1819,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 5 Alpha Pals"
-  },
-  {
-   "t": "2026-12-22T20:45:45+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-22T20:30:45+00:00",
-   "who": "Cheesebeast69",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-22T20:30:45+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-22T20:30:45+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
