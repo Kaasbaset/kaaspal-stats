@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-24T22:00:44+00:00",
- "clock": 7228770910000,
- "day": 384,
+ "savedAt": "2026-12-24T22:15:14+00:00",
+ "clock": 7237470780000,
+ "day": 385,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T22:00:44+00:00",
+   "lastSeen": "2026-12-24T22:15:14+00:00",
    "pals": 926,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -713,7 +713,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T22:00:44+00:00",
+   "lastSeen": "2026-12-24T22:15:14+00:00",
    "pals": 449,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -938,7 +938,7 @@
     "Yeti_Grass"
    ],
    "species": 146,
-   "bosses": 41,
+   "bosses": 42,
    "towers": 21,
    "dungeons": 12,
    "camps": 0,
@@ -946,7 +946,7 @@
    "spheres": 2199,
    "crafted": 163629,
    "areas": 82,
-   "fastTravel": 115,
+   "fastTravel": 116,
    "notes": 13,
    "npcs": 20,
    "seen": 140,
@@ -1488,6 +1488,12 @@
  ],
  "feed": [
   {
+   "t": "2026-12-24T22:15:14+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
+  {
    "t": "2026-12-24T22:00:44+00:00",
    "who": "Faycal",
    "kind": "species",
@@ -1840,12 +1846,6 @@
    "who": "Faycal",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (131 total)"
-  },
-  {
-   "t": "2026-12-23T23:45:17+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
   }
  ],
  "records": {
