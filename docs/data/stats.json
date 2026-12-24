@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-24T13:00:47+00:00",
- "clock": 6905040530000,
- "day": 367,
+ "savedAt": "2026-12-24T13:15:17+00:00",
+ "clock": 6913740640000,
+ "day": 368,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T13:00:47+00:00",
+   "lastSeen": "2026-12-24T13:15:17+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 150566,
+   "crafted": 151294,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 150561,
+   "crafted": 151289,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 138869,
+   "crafted": 139561,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -712,9 +712,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-24T13:00:47+00:00",
-   "pals": 913,
+   "online": false,
+   "lastSeen": "2026-12-24T13:09:40+00:00",
+   "pals": 925,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -780,11 +780,11 @@
      "alpha": true
     }
    ],
-   "caught": 1496,
+   "caught": 1506,
    "favCatch": [
     [
      "ThunderDragonMan",
-     453
+     463
     ],
     [
      "Sekhmet",
@@ -937,7 +937,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 149787,
+   "crafted": 150515,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1201,7 +1201,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 150632,
+   "crafted": 151360,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1340,7 +1340,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 146242,
+   "crafted": 146970,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1470,7 +1470,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 149807,
+   "crafted": 150535,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
