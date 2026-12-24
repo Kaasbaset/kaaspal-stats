@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-24T19:30:47+00:00",
- "clock": 7139040540000,
- "day": 379,
+ "savedAt": "2026-12-24T19:45:17+00:00",
+ "clock": 7147740560000,
+ "day": 380,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T19:30:47+00:00",
+   "lastSeen": "2026-12-24T19:45:17+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 153789,
+   "crafted": 153790,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 153784,
+   "crafted": 153785,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 142092,
+   "crafted": 142093,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,12 +713,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T19:30:47+00:00",
-   "pals": 815,
+   "lastSeen": "2026-12-24T19:45:17+00:00",
+   "pals": 441,
    "bestIv": {
-    "name": "Cattiva",
-    "id": "PinkCat",
-    "level": 79,
+    "name": "Ghost Angler Fish Fire",
+    "id": "GhostAnglerFish_Fire",
+    "level": 75,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -735,7 +735,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 98,
+   "alphas": 68,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -766,25 +766,25 @@
      "alpha": false
     },
     {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
-     "level": 80,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Ice Horse",
      "id": "IceHorse",
      "level": 80,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Hades Bird Electric",
+     "id": "HadesBird_Electric",
+     "level": 80,
+     "lucky": false,
+     "alpha": false
     }
    ],
-   "caught": 1542,
+   "caught": 1576,
    "favCatch": [
     [
      "ThunderDragonMan",
-     496
+     529
     ],
     [
      "Sekhmet",
@@ -792,7 +792,7 @@
     ],
     [
      "DomeArmorDragon",
-     223
+     224
     ]
    ],
    "deck": [
@@ -938,13 +938,13 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 153010,
+   "crafted": 153011,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
    "npcs": 20,
    "seen": 134,
-   "technologies": 260
+   "technologies": 261
   },
   {
    "name": "Tiffie",
@@ -1202,7 +1202,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 153855,
+   "crafted": 153856,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1341,7 +1341,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 149465,
+   "crafted": 149466,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1471,7 +1471,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 153030,
+   "crafted": 153031,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
