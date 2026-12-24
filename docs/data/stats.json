@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T22:15:14+00:00",
- "clock": 7237470780000,
+ "savedAt": "2026-12-24T22:30:47+00:00",
+ "clock": 7246580300000,
  "day": 385,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T22:15:14+00:00",
+   "lastSeen": "2026-12-24T22:30:47+00:00",
    "pals": 926,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -330,7 +330,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T12:13:14+00:00",
+   "lastSeen": "2026-12-24T12:13:36+00:00",
    "pals": 344,
    "bestIv": {
     "name": "Thunder Dragon Man",
@@ -592,7 +592,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-23T22:41:34+00:00",
+   "lastSeen": "2026-12-23T22:41:56+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T22:15:14+00:00",
-   "pals": 449,
+   "lastSeen": "2026-12-24T22:30:47+00:00",
+   "pals": 452,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -780,7 +780,7 @@
      "alpha": true
     }
    ],
-   "caught": 2111,
+   "caught": 2114,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -869,6 +869,8 @@
     "LazyCatfish",
     "LazyCatfish_Gold",
     "LeafMomonga",
+    "LilyQueen",
+    "LilyQueen_Dark",
     "LizardMan",
     "LizardMan_Fire",
     "LongCat",
@@ -937,7 +939,7 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 146,
+   "species": 148,
    "bosses": 42,
    "towers": 21,
    "dungeons": 12,
@@ -949,7 +951,7 @@
    "fastTravel": 116,
    "notes": 13,
    "npcs": 20,
-   "seen": 140,
+   "seen": 142,
    "technologies": 261
   },
   {
@@ -958,7 +960,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T11:05:58+00:00",
+   "lastSeen": "2026-12-24T11:06:20+00:00",
    "pals": 288,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1222,7 +1224,7 @@
    "exp": 9081907,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T15:18:03+00:00",
+   "lastSeen": "2026-12-20T15:18:25+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
@@ -1361,7 +1363,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:41:13+00:00",
+   "lastSeen": "2026-12-17T02:41:35+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1487,6 +1489,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T22:30:47+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (148 total)"
+  },
   {
    "t": "2026-12-24T22:15:14+00:00",
    "who": "Faycal",
@@ -1840,12 +1848,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 8 Alpha Pals"
-  },
-  {
-   "t": "2026-12-23T23:45:17+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (131 total)"
   }
  ],
  "records": {
