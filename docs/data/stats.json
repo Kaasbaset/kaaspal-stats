@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T19:00:47+00:00",
- "clock": 7121040540000,
+ "savedAt": "2026-12-24T19:15:17+00:00",
+ "clock": 7129740540000,
  "day": 379,
  "server": "Kaaspal",
  "players": [
@@ -712,8 +712,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-24T13:09:40+00:00",
+   "online": true,
+   "lastSeen": "2026-12-24T19:15:17+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Cattiva",
