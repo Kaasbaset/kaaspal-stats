@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T01:15:17+00:00",
- "clock": 6481974490000,
+ "savedAt": "2026-12-24T01:22:47+00:00",
+ "clock": 6486474550000,
  "day": 345,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T01:15:17+00:00",
-   "pals": 763,
+   "lastSeen": "2026-12-24T01:22:47+00:00",
+   "pals": 803,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -34,7 +34,7 @@
     "ThunderDragonMan",
     "WoolFox"
    ],
-   "alphas": 207,
+   "alphas": 208,
    "topPals": [
     {
      "name": "Leaf Momonga",
@@ -79,7 +79,7 @@
      "alpha": false
     }
    ],
-   "caught": 2996,
+   "caught": 3036,
    "favCatch": [
     [
      "DomeArmorDragon",
@@ -87,7 +87,7 @@
     ],
     [
      "IceHorse_Dark",
-     932
+     972
     ],
     [
      "JetDragon",
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 10,
    "spheres": 2331,
-   "crafted": 144321,
+   "crafted": 144611,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 144316,
+   "crafted": 144606,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 132624,
+   "crafted": 132914,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -932,7 +932,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 143542,
+   "crafted": 143832,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1192,7 +1192,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 144387,
+   "crafted": 144677,
    "areas": 93,
    "fastTravel": 122,
    "notes": 6,
@@ -1331,7 +1331,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 139997,
+   "crafted": 140287,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1461,7 +1461,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 143562,
+   "crafted": 143852,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1471,6 +1471,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T01:22:47+00:00",
+   "who": "Cheesebeast69",
+   "kind": "alphas",
+   "text": "tamed an Alpha Pal"
+  },
   {
    "t": "2026-12-24T01:15:17+00:00",
    "who": "Cheesebeast69",
@@ -1824,12 +1830,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-23T00:00:46+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 3 Alpha Pals"
   }
  ],
  "records": {
