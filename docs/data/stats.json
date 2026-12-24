@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T20:43:47+00:00",
- "clock": 7182840610000,
+ "savedAt": "2026-12-24T20:45:17+00:00",
+ "clock": 7183740700000,
  "day": 382,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T20:43:47+00:00",
+   "lastSeen": "2026-12-24T20:45:17+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -315,7 +315,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 163491,
+   "crafted": 163640,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -577,7 +577,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 163486,
+   "crafted": 163635,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -698,7 +698,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 151794,
+   "crafted": 151895,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -712,8 +712,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T20:43:47+00:00",
-   "pals": 449,
+   "lastSeen": "2026-12-24T20:45:17+00:00",
+   "pals": 469,
    "bestIv": {
     "name": "Thunder Dragon Man",
     "id": "ThunderDragonMan",
@@ -780,11 +780,11 @@
      "alpha": false
     }
    ],
-   "caught": 1659,
+   "caught": 1691,
    "favCatch": [
     [
      "ThunderDragonMan",
-     609
+     641
     ],
     [
      "Sekhmet",
@@ -939,7 +939,7 @@
    "camps": 0,
    "effigies": 8,
    "spheres": 2199,
-   "crafted": 162712,
+   "crafted": 162861,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1203,7 +1203,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 163557,
+   "crafted": 163706,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1342,7 +1342,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 159167,
+   "crafted": 159316,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1472,7 +1472,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 162732,
+   "crafted": 162881,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
