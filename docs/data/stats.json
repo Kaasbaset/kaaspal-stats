@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T21:45:47+00:00",
- "clock": 7220040590000,
+ "savedAt": "2026-12-24T22:00:44+00:00",
+ "clock": 7228770910000,
  "day": 384,
  "server": "Kaaspal",
  "players": [
@@ -10,8 +10,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T21:45:47+00:00",
-   "pals": 928,
+   "lastSeen": "2026-12-24T22:00:44+00:00",
+   "pals": 926,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 164214,
+   "crafted": 164408,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -330,7 +330,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T12:12:50+00:00",
+   "lastSeen": "2026-12-24T12:13:14+00:00",
    "pals": 344,
    "bestIv": {
     "name": "Thunder Dragon Man",
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 164209,
+   "crafted": 164403,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -592,7 +592,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-23T22:41:10+00:00",
+   "lastSeen": "2026-12-23T22:41:34+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 152517,
+   "crafted": 152711,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T21:45:47+00:00",
-   "pals": 446,
+   "lastSeen": "2026-12-24T22:00:44+00:00",
+   "pals": 449,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -759,6 +759,13 @@
      "alpha": false
     },
     {
+     "name": "Katress",
+     "id": "CatMage",
+     "level": 80,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Thunder Dragon Man",
      "id": "ThunderDragonMan",
      "level": 80,
@@ -771,16 +778,9 @@
      "level": 80,
      "lucky": false,
      "alpha": true
-    },
-    {
-     "name": "Hades Bird Electric",
-     "id": "HadesBird_Electric",
-     "level": 80,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 2098,
+   "caught": 2111,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -792,7 +792,7 @@
     ],
     [
      "DomeArmorDragon",
-     231
+     243
     ]
    ],
    "deck": [
@@ -839,6 +839,7 @@
     "Ganesha",
     "GhostAnglerfish_Fire",
     "GhostDragon",
+    "GhostRabbit",
     "Gorilla",
     "GrassGolem",
     "GrassGolem_Dark",
@@ -936,19 +937,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 145,
+   "species": 146,
    "bosses": 41,
    "towers": 21,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
    "spheres": 2199,
-   "crafted": 163435,
+   "crafted": 163629,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
    "npcs": 20,
-   "seen": 139,
+   "seen": 140,
    "technologies": 261
   },
   {
@@ -957,7 +958,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T11:05:34+00:00",
+   "lastSeen": "2026-12-24T11:05:58+00:00",
    "pals": 288,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1207,7 +1208,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 164280,
+   "crafted": 164474,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1221,7 +1222,7 @@
    "exp": 9081907,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T15:17:39+00:00",
+   "lastSeen": "2026-12-20T15:18:03+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
@@ -1346,7 +1347,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 159890,
+   "crafted": 160084,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1360,7 +1361,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:40:49+00:00",
+   "lastSeen": "2026-12-17T02:41:13+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1476,7 +1477,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 163455,
+   "crafted": 163649,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1486,6 +1487,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T22:00:44+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (146 total)"
+  },
   {
    "t": "2026-12-24T21:45:47+00:00",
    "who": "Faycal",
@@ -1839,12 +1846,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-23T23:30:47+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
   }
  ],
  "records": {
