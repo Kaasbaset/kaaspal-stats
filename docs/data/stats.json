@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T10:15:17+00:00",
- "clock": 6805740700000,
+ "savedAt": "2026-12-24T10:30:47+00:00",
+ "clock": 6815040580000,
  "day": 362,
  "server": "Kaaspal",
  "players": [
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 147340,
+   "crafted": 147432,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -330,8 +330,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T10:15:17+00:00",
-   "pals": 318,
+   "lastSeen": "2026-12-24T10:30:47+00:00",
+   "pals": 319,
    "bestIv": {
     "name": "Dome Armor Dragon",
     "id": "DomeArmorDragon",
@@ -395,7 +395,7 @@
      "alpha": false
     }
    ],
-   "caught": 437,
+   "caught": 438,
    "favCatch": [
     [
      "GhostDragon_Fire",
@@ -572,13 +572,13 @@
     "WorldTreeDragon"
    ],
    "species": 165,
-   "bosses": 55,
+   "bosses": 56,
    "towers": 19,
    "dungeons": 18,
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 147335,
+   "crafted": 147427,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 135643,
+   "crafted": 135735,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T10:15:17+00:00",
-   "pals": 749,
+   "lastSeen": "2026-12-24T10:30:47+00:00",
+   "pals": 740,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -933,7 +933,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 146561,
+   "crafted": 146653,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -947,7 +947,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T10:15:17+00:00",
+   "lastSeen": "2026-12-24T10:30:47+00:00",
    "pals": 287,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1196,9 +1196,9 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 147406,
+   "crafted": 147498,
    "areas": 93,
-   "fastTravel": 124,
+   "fastTravel": 125,
    "notes": 6,
    "npcs": 28,
    "seen": 157,
@@ -1335,7 +1335,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 143016,
+   "crafted": 143108,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1465,7 +1465,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 146581,
+   "crafted": 146673,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1475,6 +1475,12 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T10:30:47+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "bosses",
+   "text": "defeated a field boss"
+  },
   {
    "t": "2026-12-24T10:15:17+00:00",
    "who": "Dracule MiGoat",
@@ -1828,12 +1834,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 3 Alpha Pals"
-  },
-  {
-   "t": "2026-12-23T02:45:16+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
