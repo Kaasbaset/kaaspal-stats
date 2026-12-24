@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T20:15:17+00:00",
- "clock": 7165740580000,
+ "savedAt": "2026-12-24T20:30:47+00:00",
+ "clock": 7175040710000,
  "day": 381,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T20:15:17+00:00",
+   "lastSeen": "2026-12-24T20:30:47+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -315,7 +315,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 154922,
+   "crafted": 161147,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -577,7 +577,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 154917,
+   "crafted": 161142,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -698,7 +698,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 143225,
+   "crafted": 149450,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -712,8 +712,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T20:15:17+00:00",
-   "pals": 442,
+   "lastSeen": "2026-12-24T20:30:47+00:00",
+   "pals": 472,
    "bestIv": {
     "name": "Thunder Dragon Man",
     "id": "ThunderDragonMan",
@@ -735,7 +735,7 @@
     "ThunderDog_Ice",
     "ThunderDragonMan"
    ],
-   "alphas": 70,
+   "alphas": 75,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -759,6 +759,13 @@
      "alpha": false
     },
     {
+     "name": "Thunder Dragon Man",
+     "id": "ThunderDragonMan",
+     "level": 80,
+     "lucky": false,
+     "alpha": false
+    },
+    {
      "name": "Ice Horse",
      "id": "IceHorse",
      "level": 80,
@@ -771,20 +778,13 @@
      "level": 80,
      "lucky": false,
      "alpha": false
-    },
-    {
-     "name": "Wing Golem Fire",
-     "id": "WingGolem_Fire",
-     "level": 80,
-     "lucky": false,
-     "alpha": false
     }
    ],
-   "caught": 1577,
+   "caught": 1607,
    "favCatch": [
     [
      "ThunderDragonMan",
-     529
+     558
     ],
     [
      "Sekhmet",
@@ -792,7 +792,7 @@
     ],
     [
      "DomeArmorDragon",
-     224
+     225
     ]
    ],
    "deck": [
@@ -934,12 +934,12 @@
    ],
    "species": 141,
    "bosses": 41,
-   "towers": 17,
+   "towers": 21,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
    "spheres": 2199,
-   "crafted": 154143,
+   "crafted": 160368,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1203,7 +1203,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 154988,
+   "crafted": 161213,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1342,7 +1342,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 150598,
+   "crafted": 156823,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1472,7 +1472,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 154163,
+   "crafted": 160388,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1482,6 +1482,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T20:30:47+00:00",
+   "who": "Faycal",
+   "kind": "towers",
+   "text": "beat 4 tower bosses"
+  },
+  {
+   "t": "2026-12-24T20:30:47+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 5 Alpha Pals"
+  },
   {
    "t": "2026-12-24T20:00:47+00:00",
    "who": "Faycal",
@@ -1829,18 +1841,6 @@
    "who": "Faycal",
    "kind": "lucky",
    "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-23T22:30:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-23T22:15:17+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
   }
  ],
  "records": {
