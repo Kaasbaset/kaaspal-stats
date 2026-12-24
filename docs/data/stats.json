@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-24T21:00:47+00:00",
- "clock": 7193040650000,
- "day": 382,
+ "savedAt": "2026-12-24T21:15:17+00:00",
+ "clock": 7201740610000,
+ "day": 383,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T21:00:47+00:00",
+   "lastSeen": "2026-12-24T21:15:17+00:00",
    "pals": 925,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -315,7 +315,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 163885,
+   "crafted": 163995,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -577,7 +577,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 163880,
+   "crafted": 163990,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -698,7 +698,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 152188,
+   "crafted": 152298,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -712,8 +712,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T21:00:47+00:00",
-   "pals": 483,
+   "lastSeen": "2026-12-24T21:15:17+00:00",
+   "pals": 511,
    "bestIv": {
     "name": "Thunder Dragon Man",
     "id": "ThunderDragonMan",
@@ -735,7 +735,7 @@
     "ThunderDog_Ice",
     "ThunderDragonMan"
    ],
-   "alphas": 82,
+   "alphas": 95,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -780,11 +780,11 @@
      "alpha": false
     }
    ],
-   "caught": 1885,
+   "caught": 2057,
    "favCatch": [
     [
      "ThunderDragonMan",
-     828
+     998
     ],
     [
      "Sekhmet",
@@ -792,7 +792,7 @@
     ],
     [
      "DomeArmorDragon",
-     229
+     230
     ]
    ],
    "deck": [
@@ -870,6 +870,7 @@
     "LizardMan",
     "LizardMan_Fire",
     "LongCat",
+    "LotusDragon",
     "Manticore",
     "Manticore_Dark",
     "MimicDog",
@@ -934,19 +935,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 143,
+   "species": 144,
    "bosses": 41,
    "towers": 21,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
    "spheres": 2199,
-   "crafted": 163106,
+   "crafted": 163216,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
    "npcs": 20,
-   "seen": 137,
+   "seen": 138,
    "technologies": 261
   },
   {
@@ -1205,7 +1206,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 163951,
+   "crafted": 164061,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1344,7 +1345,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 159561,
+   "crafted": 159671,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1474,7 +1475,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 163126,
+   "crafted": 163236,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1484,6 +1485,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T21:15:17+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (144 total)"
+  },
+  {
+   "t": "2026-12-24T21:15:17+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 13 Alpha Pals"
+  },
   {
    "t": "2026-12-24T21:00:47+00:00",
    "who": "Faycal",
@@ -1831,18 +1844,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-23T22:45:47+00:00",
-   "who": "Drumar",
-   "kind": "dungeons",
-   "text": "cleared a dungeon"
-  },
-  {
-   "t": "2026-12-23T22:45:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
   }
  ],
  "records": {
