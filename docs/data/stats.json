@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-24T11:30:47+00:00",
- "clock": 6851040620000,
- "day": 364,
+ "savedAt": "2026-12-24T11:45:17+00:00",
+ "clock": 6859740710000,
+ "day": 365,
  "server": "Kaaspal",
  "players": [
   {
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 148783,
+   "crafted": 149160,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -330,12 +330,12 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T11:30:47+00:00",
-   "pals": 335,
+   "lastSeen": "2026-12-24T11:45:17+00:00",
+   "pals": 337,
    "bestIv": {
     "name": "Thunder Dragon Man",
     "id": "ThunderDragonMan",
-    "level": 65,
+    "level": 80,
     "hp": 100,
     "atk": 100,
     "def": 100,
@@ -350,7 +350,7 @@
     "MoonChild",
     "Werewolf"
    ],
-   "alphas": 76,
+   "alphas": 78,
    "topPals": [
     {
      "name": "Wing Golem",
@@ -395,7 +395,7 @@
      "alpha": false
     }
    ],
-   "caught": 466,
+   "caught": 468,
    "favCatch": [
     [
      "GhostDragon_Fire",
@@ -573,12 +573,12 @@
    ],
    "species": 165,
    "bosses": 56,
-   "towers": 21,
+   "towers": 24,
    "dungeons": 18,
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 148778,
+   "crafted": 149155,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 137086,
+   "crafted": 137463,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T11:30:47+00:00",
-   "pals": 836,
+   "lastSeen": "2026-12-24T11:45:17+00:00",
+   "pals": 758,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -735,7 +735,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 94,
+   "alphas": 87,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -766,22 +766,26 @@
      "alpha": false
     },
     {
-     "name": "Anubis",
-     "id": "Anubis",
-     "level": 80,
-     "lucky": false,
-     "alpha": true
-    },
-    {
      "name": "Jet Dragon",
      "id": "JetDragon",
      "level": 80,
      "lucky": false,
      "alpha": true
+    },
+    {
+     "name": "Ice Horse",
+     "id": "IceHorse",
+     "level": 80,
+     "lucky": false,
+     "alpha": true
     }
    ],
-   "caught": 1224,
+   "caught": 1292,
    "favCatch": [
+    [
+     "ThunderDragonMan",
+     256
+    ],
     [
      "Sekhmet",
      251
@@ -789,10 +793,6 @@
     [
      "DomeArmorDragon",
      220
-    ],
-    [
-     "IceHorse_Dark",
-     212
     ]
    ],
    "deck": [
@@ -935,7 +935,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 148004,
+   "crafted": 148381,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1199,7 +1199,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 148849,
+   "crafted": 149226,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1338,7 +1338,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 144459,
+   "crafted": 144836,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1468,7 +1468,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 148024,
+   "crafted": 148401,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1478,6 +1478,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-24T11:45:17+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "towers",
+   "text": "beat 3 tower bosses"
+  },
+  {
+   "t": "2026-12-24T11:45:17+00:00",
+   "who": "Dracule MiGoat",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-24T11:15:17+00:00",
    "who": "Dracule MiGoat",
@@ -1825,18 +1837,6 @@
    "who": "Tiffie",
    "kind": "lucky",
    "text": "found a Lucky Pal"
-  },
-  {
-   "t": "2026-12-23T13:15:17+00:00",
-   "who": "Tiffie",
-   "kind": "towers",
-   "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-23T13:00:47+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
   }
  ],
  "records": {
