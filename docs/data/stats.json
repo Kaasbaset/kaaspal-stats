@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-24T11:15:17+00:00",
- "clock": 6841740610000,
+ "savedAt": "2026-12-24T11:30:47+00:00",
+ "clock": 6851040620000,
  "day": 364,
  "server": "Kaaspal",
  "players": [
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2331,
-   "crafted": 147993,
+   "crafted": 148783,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -330,17 +330,17 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T11:15:17+00:00",
-   "pals": 329,
+   "lastSeen": "2026-12-24T11:30:47+00:00",
+   "pals": 335,
    "bestIv": {
-    "name": "Dome Armor Dragon",
-    "id": "DomeArmorDragon",
-    "level": 1,
+    "name": "Thunder Dragon Man",
+    "id": "ThunderDragonMan",
+    "level": 65,
     "hp": 100,
-    "atk": 98,
-    "def": 96,
+    "atk": 100,
+    "def": 100,
     "lucky": false,
-    "alpha": true
+    "alpha": false
    },
    "lucky": 5,
    "luckyDeck": [
@@ -395,7 +395,7 @@
      "alpha": false
     }
    ],
-   "caught": 448,
+   "caught": 466,
    "favCatch": [
     [
      "GhostDragon_Fire",
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2333,
-   "crafted": 147988,
+   "crafted": 148778,
    "areas": 86,
    "fastTravel": 96,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1039,
-   "crafted": 136296,
+   "crafted": 137086,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-24T11:15:17+00:00",
-   "pals": 882,
+   "lastSeen": "2026-12-24T11:30:47+00:00",
+   "pals": 836,
    "bestIv": {
     "name": "Cattiva",
     "id": "PinkCat",
@@ -735,7 +735,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 95,
+   "alphas": 94,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -766,21 +766,21 @@
      "alpha": false
     },
     {
-     "name": "Jet Dragon",
-     "id": "JetDragon",
+     "name": "Anubis",
+     "id": "Anubis",
      "level": 80,
      "lucky": false,
      "alpha": true
     },
     {
-     "name": "Ice Horse",
-     "id": "IceHorse",
+     "name": "Jet Dragon",
+     "id": "JetDragon",
      "level": 80,
      "lucky": false,
      "alpha": true
     }
    ],
-   "caught": 1176,
+   "caught": 1224,
    "favCatch": [
     [
      "Sekhmet",
@@ -935,7 +935,7 @@
    "camps": 0,
    "effigies": 7,
    "spheres": 2199,
-   "crafted": 147214,
+   "crafted": 148004,
    "areas": 82,
    "fastTravel": 115,
    "notes": 13,
@@ -1199,7 +1199,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2341,
-   "crafted": 148059,
+   "crafted": 148849,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1338,7 +1338,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1617,
-   "crafted": 143669,
+   "crafted": 144459,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1468,7 +1468,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2200,
-   "crafted": 147234,
+   "crafted": 148024,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
