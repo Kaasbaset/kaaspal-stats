@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-25T21:15:17+00:00",
- "clock": 8065040260000,
+ "savedAt": "2026-12-25T21:30:47+00:00",
+ "clock": 8074340270000,
  "day": 428,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T21:15:17+00:00",
+   "lastSeen": "2026-12-25T21:30:47+00:00",
    "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -317,7 +317,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2333,
-   "crafted": 187421,
+   "crafted": 187714,
    "areas": 85,
    "fastTravel": 115,
    "notes": 20,
@@ -579,7 +579,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2335,
-   "crafted": 187416,
+   "crafted": 187709,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -700,7 +700,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1041,
-   "crafted": 175719,
+   "crafted": 176017,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -714,8 +714,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T21:15:17+00:00",
-   "pals": 422,
+   "lastSeen": "2026-12-25T21:30:47+00:00",
+   "pals": 500,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -740,7 +740,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 110,
+   "alphas": 115,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -785,7 +785,7 @@
      "alpha": true
     }
    ],
-   "caught": 2838,
+   "caught": 2916,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -793,7 +793,7 @@
     ],
     [
      "Sekhmet",
-     270
+     343
     ],
     [
      "DomeArmorDragon",
@@ -855,6 +855,7 @@
     "GrassGolem",
     "GrassGolem_Dark",
     "GrassMammoth",
+    "GrassMinotaur_Ice",
     "HadesBird",
     "HadesBird_Electric",
     "HawkBird",
@@ -918,6 +919,8 @@
     "RockBeast",
     "RockBeast_Ice",
     "Ronin",
+    "SakuraSaurus",
+    "SakuraSaurus_Water",
     "SamuraiDog",
     "ScorpionMan",
     "Sekhmet",
@@ -959,19 +962,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 163,
+   "species": 166,
    "bosses": 42,
    "towers": 26,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
    "spheres": 2201,
-   "crafted": 186642,
-   "areas": 82,
+   "crafted": 186935,
+   "areas": 83,
    "fastTravel": 116,
    "notes": 14,
    "npcs": 20,
-   "seen": 157,
+   "seen": 160,
    "technologies": 264
   },
   {
@@ -1230,7 +1233,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2343,
-   "crafted": 187482,
+   "crafted": 187780,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1369,7 +1372,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1619,
-   "crafted": 183092,
+   "crafted": 183390,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1499,7 +1502,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2202,
-   "crafted": 186662,
+   "crafted": 186955,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1509,6 +1512,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-25T21:30:47+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 3 new species to the Paldeck (166 total)"
+  },
+  {
+   "t": "2026-12-25T21:30:47+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 5 Alpha Pals"
+  },
   {
    "t": "2026-12-25T21:15:17+00:00",
    "who": "Faycal",
@@ -1853,18 +1868,6 @@
   },
   {
    "t": "2026-12-24T12:00:47+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T11:45:17+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat 3 tower bosses"
-  },
-  {
-   "t": "2026-12-24T11:45:17+00:00",
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
