@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-25T19:00:47+00:00",
- "clock": 7984340280000,
+ "savedAt": "2026-12-25T19:15:47+00:00",
+ "clock": 7993340160000,
  "day": 424,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T19:00:47+00:00",
+   "lastSeen": "2026-12-25T19:15:47+00:00",
    "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -317,7 +317,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2333,
-   "crafted": 178275,
+   "crafted": 178396,
    "areas": 85,
    "fastTravel": 115,
    "notes": 20,
@@ -579,7 +579,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2335,
-   "crafted": 178270,
+   "crafted": 178391,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -700,7 +700,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1041,
-   "crafted": 166578,
+   "crafted": 166699,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -714,8 +714,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T19:00:47+00:00",
-   "pals": 899,
+   "lastSeen": "2026-12-25T19:15:47+00:00",
+   "pals": 384,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -739,7 +739,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 131,
+   "alphas": 98,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -784,7 +784,7 @@
      "alpha": true
     }
    ],
-   "caught": 2607,
+   "caught": 2625,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -959,7 +959,7 @@
    "camps": 0,
    "effigies": 8,
    "spheres": 2201,
-   "crafted": 177496,
+   "crafted": 177617,
    "areas": 82,
    "fastTravel": 116,
    "notes": 14,
@@ -1223,7 +1223,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2343,
-   "crafted": 178341,
+   "crafted": 178462,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1362,7 +1362,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1619,
-   "crafted": 173951,
+   "crafted": 174072,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1492,7 +1492,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2202,
-   "crafted": 177516,
+   "crafted": 177637,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
