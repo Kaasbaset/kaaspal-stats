@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-25T14:30:47+00:00",
- "clock": 7822340210000,
- "day": 415,
+ "savedAt": "2026-12-25T14:45:17+00:00",
+ "clock": 7831040280000,
+ "day": 416,
  "server": "Kaaspal",
  "players": [
   {
@@ -316,7 +316,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2332,
-   "crafted": 165906,
+   "crafted": 166028,
    "areas": 85,
    "fastTravel": 114,
    "notes": 20,
@@ -578,7 +578,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2334,
-   "crafted": 165901,
+   "crafted": 166023,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -699,7 +699,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1040,
-   "crafted": 154209,
+   "crafted": 154331,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,8 +713,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T14:30:47+00:00",
-   "pals": 462,
+   "lastSeen": "2026-12-25T14:45:17+00:00",
+   "pals": 507,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -735,7 +735,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 89,
+   "alphas": 92,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -780,7 +780,7 @@
      "alpha": true
     }
    ],
-   "caught": 2124,
+   "caught": 2169,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -788,7 +788,7 @@
     ],
     [
      "DomeArmorDragon",
-     252
+     262
     ],
     [
      "Sekhmet",
@@ -913,6 +913,7 @@
     "SnowPeafowl",
     "SnowTigerBeastman",
     "SoldierBee",
+    "Suzaku",
     "Suzaku_Water",
     "SweetsSheep",
     "ThiefBird",
@@ -940,19 +941,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 149,
+   "species": 150,
    "bosses": 42,
    "towers": 21,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
    "spheres": 2200,
-   "crafted": 165127,
+   "crafted": 165249,
    "areas": 82,
    "fastTravel": 116,
    "notes": 14,
    "npcs": 20,
-   "seen": 143,
+   "seen": 144,
    "technologies": 262
   },
   {
@@ -1211,7 +1212,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2342,
-   "crafted": 165972,
+   "crafted": 166094,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1350,7 +1351,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1618,
-   "crafted": 161582,
+   "crafted": 161704,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1480,7 +1481,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2201,
-   "crafted": 165147,
+   "crafted": 165269,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1490,6 +1491,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-25T14:45:17+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (150 total)"
+  },
+  {
+   "t": "2026-12-25T14:45:17+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 3 Alpha Pals"
+  },
   {
    "t": "2026-12-24T22:45:47+00:00",
    "who": "Faycal",
@@ -1837,18 +1850,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed 7 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T00:00:47+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (133 total)"
-  },
-  {
-   "t": "2026-12-24T00:00:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 8 Alpha Pals"
   }
  ],
  "records": {
