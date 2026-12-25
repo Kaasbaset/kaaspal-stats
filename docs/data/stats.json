@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-25T21:00:47+00:00",
- "clock": 8056340160000,
- "day": 427,
+ "savedAt": "2026-12-25T21:15:17+00:00",
+ "clock": 8065040260000,
+ "day": 428,
  "server": "Kaaspal",
  "players": [
   {
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T21:00:47+00:00",
+   "lastSeen": "2026-12-25T21:15:17+00:00",
    "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -317,7 +317,7 @@
    "camps": 5,
    "effigies": 1,
    "spheres": 2333,
-   "crafted": 187244,
+   "crafted": 187421,
    "areas": 85,
    "fastTravel": 115,
    "notes": 20,
@@ -579,7 +579,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2335,
-   "crafted": 187239,
+   "crafted": 187416,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -700,7 +700,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1041,
-   "crafted": 175547,
+   "crafted": 175719,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -714,8 +714,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T21:00:47+00:00",
-   "pals": 406,
+   "lastSeen": "2026-12-25T21:15:17+00:00",
+   "pals": 422,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -726,9 +726,10 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 12,
+   "lucky": 14,
    "luckyDeck": [
     "FlyingManta",
+    "LizardMan",
     "MimicDog",
     "OctopusGirl_Neutral",
     "PurpleSpider",
@@ -739,7 +740,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 108,
+   "alphas": 110,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -784,19 +785,19 @@
      "alpha": true
     }
    ],
-   "caught": 2817,
+   "caught": 2838,
    "favCatch": [
     [
      "ThunderDragonMan",
      1015
     ],
     [
-     "DomeArmorDragon",
-     264
+     "Sekhmet",
+     270
     ],
     [
-     "Sekhmet",
-     251
+     "DomeArmorDragon",
+     264
     ]
    ],
    "deck": [
@@ -965,7 +966,7 @@
    "camps": 0,
    "effigies": 8,
    "spheres": 2201,
-   "crafted": 186465,
+   "crafted": 186642,
    "areas": 82,
    "fastTravel": 116,
    "notes": 14,
@@ -1229,7 +1230,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2343,
-   "crafted": 187310,
+   "crafted": 187482,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1368,7 +1369,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1619,
-   "crafted": 182920,
+   "crafted": 183092,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1498,7 +1499,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2202,
-   "crafted": 186485,
+   "crafted": 186662,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1508,6 +1509,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-25T21:15:17+00:00",
+   "who": "Faycal",
+   "kind": "lucky",
+   "text": "found 2 Lucky Pals"
+  },
+  {
+   "t": "2026-12-25T21:15:17+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 2 Alpha Pals"
+  },
   {
    "t": "2026-12-25T21:00:47+00:00",
    "who": "Faycal",
@@ -1855,18 +1868,6 @@
    "who": "Dracule MiGoat",
    "kind": "alphas",
    "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T11:15:17+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-24T11:15:17+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 7 Alpha Pals"
   }
  ],
  "records": {
