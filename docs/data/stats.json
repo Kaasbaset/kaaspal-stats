@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-25T16:15:47+00:00",
- "clock": 7885340150000,
- "day": 418,
+ "savedAt": "2026-12-25T17:45:47+00:00",
+ "clock": 7939340170000,
+ "day": 421,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,9 +9,9 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-24T23:54:32+00:00",
-   "pals": 926,
+   "online": true,
+   "lastSeen": "2026-12-25T17:45:47+00:00",
+   "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
     "id": "VolcanicMonster_Ice",
@@ -79,7 +79,7 @@
      "alpha": false
     }
    ],
-   "caught": 3159,
+   "caught": 3161,
    "favCatch": [
     [
      "IceHorse_Dark",
@@ -180,6 +180,7 @@
     "GrassRabbitMan",
     "GrimGirl",
     "HadesBird",
+    "HadesBird_Electric",
     "HawkBird",
     "Hedgehog",
     "Hedgehog_Ice",
@@ -309,20 +310,20 @@
     "Yeti",
     "Yeti_Grass"
    ],
-   "species": 220,
+   "species": 221,
    "bosses": 36,
    "towers": 27,
    "dungeons": 32,
    "camps": 5,
    "effigies": 1,
-   "spheres": 2332,
-   "crafted": 175377,
+   "spheres": 2333,
+   "crafted": 177394,
    "areas": 85,
-   "fastTravel": 114,
+   "fastTravel": 115,
    "notes": 20,
    "npcs": 59,
-   "seen": 213,
-   "technologies": 266
+   "seen": 214,
+   "technologies": 276
   },
   {
    "name": "Dracule MiGoat",
@@ -577,8 +578,8 @@
    "dungeons": 18,
    "camps": 5,
    "effigies": 2,
-   "spheres": 2334,
-   "crafted": 175372,
+   "spheres": 2335,
+   "crafted": 177389,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -698,8 +699,8 @@
    "dungeons": 12,
    "camps": 3,
    "effigies": 4,
-   "spheres": 1040,
-   "crafted": 163680,
+   "spheres": 1041,
+   "crafted": 165697,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -713,7 +714,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-25T16:15:47+00:00",
+   "lastSeen": "2026-12-25T17:45:47+00:00",
    "pals": 529,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -947,12 +948,12 @@
    ],
    "species": 151,
    "bosses": 42,
-   "towers": 22,
+   "towers": 23,
    "dungeons": 12,
    "camps": 0,
    "effigies": 8,
-   "spheres": 2200,
-   "crafted": 174598,
+   "spheres": 2201,
+   "crafted": 176615,
    "areas": 82,
    "fastTravel": 116,
    "notes": 14,
@@ -1215,8 +1216,8 @@
    "dungeons": 13,
    "camps": 4,
    "effigies": 0,
-   "spheres": 2342,
-   "crafted": 175443,
+   "spheres": 2343,
+   "crafted": 177460,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1354,8 +1355,8 @@
    "dungeons": 4,
    "camps": 2,
    "effigies": 7,
-   "spheres": 1618,
-   "crafted": 171053,
+   "spheres": 1619,
+   "crafted": 173070,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1484,8 +1485,8 @@
    "dungeons": 3,
    "camps": 1,
    "effigies": 2,
-   "spheres": 2201,
-   "crafted": 174618,
+   "spheres": 2202,
+   "crafted": 176635,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1495,6 +1496,18 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-25T17:45:47+00:00",
+   "who": "Cheesebeast69",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (221 total)"
+  },
+  {
+   "t": "2026-12-25T17:45:47+00:00",
+   "who": "Faycal",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
   {
    "t": "2026-12-25T16:15:47+00:00",
    "who": "Faycal",
@@ -1842,18 +1855,6 @@
    "who": "Cheesebeast69",
    "kind": "alphas",
    "text": "tamed 4 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T01:22:47+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-24T01:15:17+00:00",
-   "who": "Cheesebeast69",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
   }
  ],
  "records": {
@@ -1960,9 +1961,9 @@
     "id": "species",
     "label": "Biggest Paldeck",
     "who": "Cheesebeast69",
-    "value": 220,
-    "shown": "220 species",
-    "t": "2026-12-24T01:00:47+00:00"
+    "value": 221,
+    "shown": "221 species",
+    "t": "2026-12-25T17:45:47+00:00"
    }
   ]
  },
