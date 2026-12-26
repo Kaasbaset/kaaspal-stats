@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-26T13:00:49+00:00",
- "clock": 8632123460000,
+ "savedAt": "2026-12-26T13:15:19+00:00",
+ "clock": 8640823550000,
  "day": 458,
  "server": "Kaaspal",
  "players": [
@@ -330,8 +330,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-26T13:00:49+00:00",
+   "online": false,
+   "lastSeen": "2026-12-26T13:00:56+00:00",
    "pals": 344,
    "bestIv": {
     "name": "Thunder Dragon Man",
