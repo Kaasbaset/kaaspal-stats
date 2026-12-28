@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-28T13:15:13+00:00",
- "clock": 10368564770000,
- "day": 548,
+ "savedAt": "2026-12-28T13:30:43+00:00",
+ "clock": 10377564680000,
+ "day": 549,
  "server": "Kaaspal",
  "players": [
   {
@@ -9,8 +9,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": false,
-   "lastSeen": "2026-12-25T23:34:58+00:00",
+   "online": true,
+   "lastSeen": "2026-12-28T13:30:43+00:00",
    "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -312,12 +312,12 @@
    ],
    "species": 221,
    "bosses": 36,
-   "towers": 27,
+   "towers": 28,
    "dungeons": 32,
    "camps": 5,
    "effigies": 1,
    "spheres": 2393,
-   "crafted": 212072,
+   "crafted": 213300,
    "areas": 85,
    "fastTravel": 115,
    "notes": 20,
@@ -331,7 +331,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-26T13:01:15+00:00",
+   "lastSeen": "2026-12-26T13:01:45+00:00",
    "pals": 344,
    "bestIv": {
     "name": "Thunder Dragon Man",
@@ -579,7 +579,7 @@
    "camps": 5,
    "effigies": 2,
    "spheres": 2395,
-   "crafted": 212067,
+   "crafted": 213295,
    "areas": 86,
    "fastTravel": 97,
    "notes": 11,
@@ -593,7 +593,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-23T22:43:04+00:00",
+   "lastSeen": "2026-12-23T22:43:34+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
@@ -700,7 +700,7 @@
    "camps": 3,
    "effigies": 4,
    "spheres": 1101,
-   "crafted": 200375,
+   "crafted": 201603,
    "areas": 62,
    "fastTravel": 44,
    "notes": 8,
@@ -714,8 +714,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-28T13:15:13+00:00",
-   "pals": 508,
+   "lastSeen": "2026-12-28T13:30:43+00:00",
+   "pals": 510,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -785,7 +785,7 @@
      "alpha": true
     }
    ],
-   "caught": 2925,
+   "caught": 2927,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -932,6 +932,7 @@
     "SnowPeafowl",
     "SnowTigerBeastman",
     "SoldierBee",
+    "SumoDog",
     "Suzaku",
     "Suzaku_Water",
     "SweetsSheep",
@@ -963,19 +964,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 167,
+   "species": 168,
    "bosses": 43,
-   "towers": 26,
+   "towers": 27,
    "dungeons": 12,
    "camps": 0,
    "effigies": 0,
    "spheres": 2261,
-   "crafted": 211293,
+   "crafted": 212521,
    "areas": 83,
    "fastTravel": 118,
    "notes": 14,
    "npcs": 20,
-   "seen": 161,
+   "seen": 162,
    "technologies": 267
   },
   {
@@ -984,7 +985,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T11:07:28+00:00",
+   "lastSeen": "2026-12-24T11:07:58+00:00",
    "pals": 288,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1234,7 +1235,7 @@
    "camps": 4,
    "effigies": 0,
    "spheres": 2403,
-   "crafted": 212138,
+   "crafted": 213366,
    "areas": 93,
    "fastTravel": 125,
    "notes": 6,
@@ -1248,7 +1249,7 @@
    "exp": 9081907,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T15:19:32+00:00",
+   "lastSeen": "2026-12-20T15:20:02+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
@@ -1373,7 +1374,7 @@
    "camps": 2,
    "effigies": 7,
    "spheres": 1679,
-   "crafted": 207748,
+   "crafted": 208976,
    "areas": 31,
    "fastTravel": 34,
    "notes": 5,
@@ -1387,7 +1388,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:42:42+00:00",
+   "lastSeen": "2026-12-17T02:43:12+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
@@ -1503,7 +1504,7 @@
    "camps": 1,
    "effigies": 2,
    "spheres": 2262,
-   "crafted": 211313,
+   "crafted": 212541,
    "areas": 11,
    "fastTravel": 10,
    "notes": 4,
@@ -1513,6 +1514,24 @@
   }
  ],
  "feed": [
+  {
+   "t": "2026-12-28T13:30:43+00:00",
+   "who": "Cheesebeast69",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-28T13:30:43+00:00",
+   "who": "Faycal",
+   "kind": "towers",
+   "text": "beat a tower boss"
+  },
+  {
+   "t": "2026-12-28T13:30:43+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (168 total)"
+  },
   {
    "t": "2026-12-25T22:15:17+00:00",
    "who": "Faycal",
@@ -1854,24 +1873,6 @@
    "who": "Faycal",
    "kind": "species",
    "text": "added 2 new species to the Paldeck (139 total)"
-  },
-  {
-   "t": "2026-12-24T13:00:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 14 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T12:15:17+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "towers",
-   "text": "beat 4 tower bosses"
-  },
-  {
-   "t": "2026-12-24T12:15:17+00:00",
-   "who": "Dracule MiGoat",
-   "kind": "alphas",
-   "text": "tamed 5 Alpha Pals"
   }
  ],
  "records": {
