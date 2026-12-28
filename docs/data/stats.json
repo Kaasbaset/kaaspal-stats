@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-28T05:00:38+00:00",
- "clock": 10071775590000,
+ "savedAt": "2026-12-28T05:15:43+00:00",
+ "clock": 10080564770000,
  "day": 533,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-25T23:35:02+00:00",
+   "lastSeen": "2026-12-25T23:35:28+00:00",
    "pals": 928,
    "bestIv": {
     "name": "Volcanic Monster Ice",
@@ -331,7 +331,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-26T13:01:19+00:00",
+   "lastSeen": "2026-12-26T13:01:45+00:00",
    "pals": 344,
    "bestIv": {
     "name": "Thunder Dragon Man",
@@ -593,7 +593,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-23T22:43:08+00:00",
+   "lastSeen": "2026-12-23T22:43:34+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
@@ -714,7 +714,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-26T23:33:17+00:00",
+   "lastSeen": "2026-12-26T23:33:43+00:00",
    "pals": 508,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -984,7 +984,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-24T11:07:32+00:00",
+   "lastSeen": "2026-12-24T11:07:58+00:00",
    "pals": 288,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -1248,7 +1248,7 @@
    "exp": 9081907,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-20T15:19:36+00:00",
+   "lastSeen": "2026-12-20T15:20:02+00:00",
    "pals": 57,
    "bestIv": {
     "name": "Wing Golem",
@@ -1387,7 +1387,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:42:46+00:00",
+   "lastSeen": "2026-12-17T02:43:12+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
