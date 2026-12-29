@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-29T19:30:27+00:00",
- "clock": 11457173270000,
- "day": 605,
+ "savedAt": "2026-12-29T19:45:27+00:00",
+ "clock": 11466173380000,
+ "day": 606,
  "server": "Kaaspal",
  "players": [
   {
@@ -715,8 +715,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-29T19:30:27+00:00",
-   "pals": 573,
+   "lastSeen": "2026-12-29T19:45:27+00:00",
+   "pals": 575,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -787,7 +787,7 @@
      "alpha": true
     }
    ],
-   "caught": 2990,
+   "caught": 2992,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -908,6 +908,7 @@
     "LazyCatfish_Gold",
     "LazyDragon_Electric",
     "LeafMomonga",
+    "LeafPrincess",
     "LilyQueen",
     "LilyQueen_Dark",
     "LizardMan",
@@ -931,6 +932,7 @@
     "NightLady_Dark",
     "OctopusGirl",
     "OctopusGirl_Neutral",
+    "OniGhostGirl",
     "Penguin",
     "PinkCat",
     "PinkLizard",
@@ -997,7 +999,7 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 199,
+   "species": 201,
    "bosses": 76,
    "towers": 29,
    "dungeons": 26,
@@ -1009,7 +1011,7 @@
    "fastTravel": 136,
    "notes": 14,
    "npcs": 20,
-   "seen": 193,
+   "seen": 195,
    "technologies": 271
   },
   {
@@ -1548,6 +1550,12 @@
  ],
  "feed": [
   {
+   "t": "2026-12-29T19:45:27+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 2 new species to the Paldeck (201 total)"
+  },
+  {
    "t": "2026-12-29T19:30:27+00:00",
    "who": "Faycal",
    "kind": "species",
@@ -1900,12 +1908,6 @@
    "who": "Faycal",
    "kind": "bosses",
    "text": "defeated a field boss"
-  },
-  {
-   "t": "2026-12-24T22:00:44+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 1 new species to the Paldeck (146 total)"
   }
  ],
  "records": {
