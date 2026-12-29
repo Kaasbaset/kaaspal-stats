@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-29T12:15:57+00:00",
- "clock": 11196473230000,
+ "savedAt": "2026-12-29T12:30:27+00:00",
+ "clock": 11205173240000,
  "day": 592,
  "server": "Kaaspal",
  "players": [
@@ -715,8 +715,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-29T12:15:57+00:00",
-   "pals": 525,
+   "lastSeen": "2026-12-29T12:30:27+00:00",
+   "pals": 552,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -727,8 +727,9 @@
     "lucky": false,
     "alpha": true
    },
-   "lucky": 14,
+   "lucky": 15,
    "luckyDeck": [
+    "FlowerDoll",
     "FlyingManta",
     "LizardMan",
     "MimicDog",
@@ -741,7 +742,7 @@
     "ThunderDog",
     "ThunderDog_Ice"
    ],
-   "alphas": 118,
+   "alphas": 130,
    "topPals": [
     {
      "name": "King Bahamut",
@@ -786,7 +787,7 @@
      "alpha": true
     }
    ],
-   "caught": 2942,
+   "caught": 2969,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -811,6 +812,7 @@
     "BerryGoat",
     "BirdDragon",
     "BirdDragon_Ice",
+    "BlackCentaur",
     "BlackMetalDragon",
     "BlackPuppy",
     "BlueThunderHorse",
@@ -830,11 +832,13 @@
     "CuteFox",
     "CuteMole",
     "DarkAlien",
+    "DarkCrow",
     "DarkMechaDragon",
     "DarkScorpion",
     "DarkScorpion_Ground",
     "Deer",
     "DomeArmorDragon",
+    "DrillGame",
     "ElecPanda",
     "ElecPomeranian",
     "FairyDragon",
@@ -845,9 +849,11 @@
     "FlameBambi",
     "FlameBuffalo",
     "FlowerDinosaur_Electric",
+    "FlowerDoll",
     "FlowerPrince",
     "FluffyBird",
     "FlyingManta",
+    "FlyingManta_Thunder",
     "FoxExorcist",
     "FoxMage",
     "Ganesha",
@@ -861,6 +867,7 @@
     "GrassGolem",
     "GrassGolem_Dark",
     "GrassMammoth",
+    "GrassMammoth_Ice",
     "GrassMinotaur_Ice",
     "GrassPanda_Electric",
     "HadesBird",
@@ -873,12 +880,14 @@
     "IceFox",
     "IceHorse",
     "IceHorse_Dark",
+    "IceNarwhal",
     "IceNarwhal_Fire",
     "JellyfishFairy",
     "JetDragon",
     "Kelpie",
     "KendoFrog",
     "KingAlpaca",
+    "KingAlpaca_Ice",
     "KingBahamut",
     "KingBahamut_Dragon",
     "KingSunfish",
@@ -890,6 +899,7 @@
     "LavaGirl",
     "LazyCatfish",
     "LazyCatfish_Gold",
+    "LazyDragon_Electric",
     "LeafMomonga",
     "LilyQueen",
     "LilyQueen_Dark",
@@ -919,6 +929,7 @@
     "PinkLizard",
     "PinkRabbit",
     "PlantSlime",
+    "PoseidonOrca",
     "PurpleSpider",
     "QueenBee",
     "RaijinDaughter",
@@ -928,6 +939,7 @@
     "RockBeast",
     "RockBeast_Ice",
     "Ronin",
+    "SaintCentaur",
     "SakuraSaurus",
     "SakuraSaurus_Water",
     "SamuraiDog",
@@ -966,6 +978,7 @@
     "WhiteAlienDragon",
     "WhiteDeer",
     "WhiteDeer_Dark",
+    "WhiteMoth",
     "WhiteTiger",
     "WhiteTiger_Ground",
     "WingGolem",
@@ -974,19 +987,19 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 177,
-   "bosses": 52,
+   "species": 189,
+   "bosses": 65,
    "towers": 29,
-   "dungeons": 15,
+   "dungeons": 21,
    "camps": 0,
-   "effigies": 0,
+   "effigies": 2,
    "spheres": 2261,
    "crafted": 227701,
-   "areas": 85,
-   "fastTravel": 122,
+   "areas": 90,
+   "fastTravel": 129,
    "notes": 14,
    "npcs": 20,
-   "seen": 171,
+   "seen": 183,
    "technologies": 271
   },
   {
@@ -1525,6 +1538,36 @@
  ],
  "feed": [
   {
+   "t": "2026-12-29T12:30:27+00:00",
+   "who": "Faycal",
+   "kind": "lucky",
+   "text": "found a Lucky Pal"
+  },
+  {
+   "t": "2026-12-29T12:30:27+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 13 field bosses"
+  },
+  {
+   "t": "2026-12-29T12:30:27+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 12 new species to the Paldeck (189 total)"
+  },
+  {
+   "t": "2026-12-29T12:30:27+00:00",
+   "who": "Faycal",
+   "kind": "dungeons",
+   "text": "cleared 6 dungeons"
+  },
+  {
+   "t": "2026-12-29T12:30:27+00:00",
+   "who": "Faycal",
+   "kind": "alphas",
+   "text": "tamed 12 Alpha Pals"
+  },
+  {
    "t": "2026-12-29T12:15:57+00:00",
    "who": "Faycal",
    "kind": "bosses",
@@ -1853,36 +1896,6 @@
    "who": "Faycal",
    "kind": "species",
    "text": "added 1 new species to the Paldeck (144 total)"
-  },
-  {
-   "t": "2026-12-24T21:15:17+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 13 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T21:00:47+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (143 total)"
-  },
-  {
-   "t": "2026-12-24T21:00:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 4 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T20:43:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 3 Alpha Pals"
-  },
-  {
-   "t": "2026-12-24T20:30:47+00:00",
-   "who": "Faycal",
-   "kind": "towers",
-   "text": "beat 4 tower bosses"
   }
  ],
  "records": {
