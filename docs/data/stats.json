@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-29T12:45:27+00:00",
- "clock": 11214173200000,
- "day": 592,
+ "savedAt": "2026-12-29T13:00:57+00:00",
+ "clock": 11223473130000,
+ "day": 593,
  "server": "Kaaspal",
  "players": [
   {
@@ -714,7 +714,7 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
+   "online": false,
    "lastSeen": "2026-12-29T12:45:09+00:00",
    "pals": 570,
    "bestIv": {
