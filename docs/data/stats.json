@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-29T21:00:57+00:00",
- "clock": 11511473400000,
+ "savedAt": "2026-12-29T21:15:27+00:00",
+ "clock": 11520173350000,
  "day": 608,
  "server": "Kaaspal",
  "players": [
@@ -715,8 +715,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-29T21:00:57+00:00",
-   "pals": 583,
+   "lastSeen": "2026-12-29T21:15:27+00:00",
+   "pals": 585,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -787,7 +787,7 @@
      "alpha": true
     }
    ],
-   "caught": 3000,
+   "caught": 3002,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -881,6 +881,7 @@
     "HawkBird",
     "Hedgehog_Ice",
     "HerculesBeetle_Ground",
+    "HoodGhost",
     "Horus",
     "IceCrocodile",
     "IceDeer",
@@ -999,7 +1000,7 @@
     "WorldTreeDragon",
     "Yeti_Grass"
    ],
-   "species": 201,
+   "species": 202,
    "bosses": 76,
    "towers": 29,
    "dungeons": 26,
@@ -1011,7 +1012,7 @@
    "fastTravel": 136,
    "notes": 14,
    "npcs": 20,
-   "seen": 195,
+   "seen": 196,
    "technologies": 272
   },
   {
@@ -1550,6 +1551,12 @@
  ],
  "feed": [
   {
+   "t": "2026-12-29T21:15:27+00:00",
+   "who": "Faycal",
+   "kind": "species",
+   "text": "added 1 new species to the Paldeck (202 total)"
+  },
+  {
    "t": "2026-12-29T20:15:27+00:00",
    "who": "Faycal",
    "kind": "alphas",
@@ -1902,12 +1909,6 @@
    "who": "Faycal",
    "kind": "alphas",
    "text": "tamed an Alpha Pal"
-  },
-  {
-   "t": "2026-12-24T22:30:47+00:00",
-   "who": "Faycal",
-   "kind": "species",
-   "text": "added 2 new species to the Paldeck (148 total)"
   }
  ],
  "records": {
