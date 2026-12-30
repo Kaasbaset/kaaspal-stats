@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-30T10:30:42+00:00",
- "clock": 11997074820000,
+ "savedAt": "2026-12-30T10:35:42+00:00",
+ "clock": 12000074880000,
  "day": 633,
  "server": "Kaaspal",
  "players": [
@@ -715,7 +715,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-30T10:30:42+00:00",
+   "lastSeen": "2026-12-30T10:35:42+00:00",
    "pals": 596,
    "bestIv": {
     "name": "World Tree Dragon otomo",
