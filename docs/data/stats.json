@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-30T08:00:42+00:00",
- "clock": 11907074130000,
+ "savedAt": "2026-12-30T08:15:42+00:00",
+ "clock": 11916074290000,
  "day": 629,
  "server": "Kaaspal",
  "players": [
@@ -1427,7 +1427,7 @@
    "exp": 1038842,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-17T02:44:01+00:00",
+   "lastSeen": "2026-12-17T02:44:00+00:00",
    "pals": 43,
    "bestIv": {
     "name": "Gumoss",
