@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-30T10:35:42+00:00",
- "clock": 12000074880000,
- "day": 633,
+ "savedAt": "2026-12-30T10:45:42+00:00",
+ "clock": 12006075100000,
+ "day": 634,
  "server": "Kaaspal",
  "players": [
   {
@@ -715,8 +715,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-30T10:35:42+00:00",
-   "pals": 596,
+   "lastSeen": "2026-12-30T10:45:42+00:00",
+   "pals": 598,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -787,7 +787,7 @@
      "alpha": true
     }
    ],
-   "caught": 3013,
+   "caught": 3015,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -1011,8 +1011,8 @@
    "effigies": 2,
    "spheres": 2261,
    "crafted": 233674,
-   "areas": 99,
-   "fastTravel": 141,
+   "areas": 100,
+   "fastTravel": 142,
    "notes": 14,
    "npcs": 20,
    "seen": 199,
