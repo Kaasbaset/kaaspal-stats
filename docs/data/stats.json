@@ -1,7 +1,7 @@
 {
- "savedAt": "2026-12-31T15:15:40+00:00",
- "clock": 13031419290000,
- "day": 687,
+ "savedAt": "2026-12-31T15:30:40+00:00",
+ "clock": 13040419320000,
+ "day": 688,
  "server": "Kaaspal",
  "players": [
   {
@@ -714,8 +714,8 @@
    "level": 80,
    "exp": 45859908,
    "guild": "Cheesepal",
-   "online": true,
-   "lastSeen": "2026-12-31T15:15:40+00:00",
+   "online": false,
+   "lastSeen": "2026-12-31T15:26:20+00:00",
    "pals": 600,
    "bestIv": {
     "name": "World Tree Dragon otomo",
@@ -789,7 +789,7 @@
      "alpha": true
     }
    ],
-   "caught": 3022,
+   "caught": 3023,
    "favCatch": [
     [
      "ThunderDragonMan",
@@ -1006,9 +1006,9 @@
     "Yeti_Grass"
    ],
    "species": 205,
-   "bosses": 83,
+   "bosses": 85,
    "towers": 29,
-   "dungeons": 29,
+   "dungeons": 33,
    "camps": 0,
    "effigies": 2,
    "spheres": 2261,
@@ -1556,6 +1556,18 @@
  ],
  "feed": [
   {
+   "t": "2026-12-31T15:30:40+00:00",
+   "who": "Faycal",
+   "kind": "bosses",
+   "text": "defeated 2 field bosses"
+  },
+  {
+   "t": "2026-12-31T15:30:40+00:00",
+   "who": "Faycal",
+   "kind": "dungeons",
+   "text": "cleared 4 dungeons"
+  },
+  {
    "t": "2026-12-30T11:00:42+00:00",
    "who": "Faycal",
    "kind": "lucky",
@@ -1902,18 +1914,6 @@
    "who": "Faycal",
    "kind": "towers",
    "text": "beat a tower boss"
-  },
-  {
-   "t": "2026-12-25T16:15:47+00:00",
-   "who": "Faycal",
-   "kind": "alphas",
-   "text": "tamed 2 Alpha Pals"
-  },
-  {
-   "t": "2026-12-25T16:00:47+00:00",
-   "who": "Faycal",
-   "kind": "lucky",
-   "text": "found a Lucky Pal"
   }
  ],
  "records": {
