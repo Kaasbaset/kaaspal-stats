@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-31T15:00:40+00:00",
- "clock": 13022419230000,
+ "savedAt": "2026-12-31T15:15:40+00:00",
+ "clock": 13031419290000,
  "day": 687,
  "server": "Kaaspal",
  "players": [
@@ -715,8 +715,8 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": true,
-   "lastSeen": "2026-12-31T15:00:40+00:00",
-   "pals": 604,
+   "lastSeen": "2026-12-31T15:15:40+00:00",
+   "pals": 600,
    "bestIv": {
     "name": "World Tree Dragon otomo",
     "id": "WorldTreeDragon_otomo",
@@ -789,7 +789,7 @@
      "alpha": true
     }
    ],
-   "caught": 3021,
+   "caught": 3022,
    "favCatch": [
     [
      "ThunderDragonMan",
