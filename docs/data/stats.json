@@ -1,6 +1,6 @@
 {
- "savedAt": "2026-12-31T16:45:10+00:00",
- "clock": 13085119610000,
+ "savedAt": "2026-12-31T17:01:10+00:00",
+ "clock": 13094719780000,
  "day": 690,
  "server": "Kaaspal",
  "players": [
@@ -594,7 +594,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-23T22:45:26+00:00",
+   "lastSeen": "2026-12-23T22:45:25+00:00",
    "pals": 33,
    "bestIv": {
     "name": "Purple Spider",
