@@ -1,6 +1,6 @@
 {
- "savedAt": "2027-01-02T05:30:29+00:00",
- "clock": 14407705110000,
+ "savedAt": "2027-01-02T05:45:29+00:00",
+ "clock": 14416705200000,
  "day": 759,
  "server": "Kaaspal",
  "players": [
@@ -10,7 +10,7 @@
    "exp": 45859908,
    "guild": "Cheesepal",
    "online": false,
-   "lastSeen": "2026-12-29T19:24:36+00:00",
+   "lastSeen": "2026-12-29T19:24:35+00:00",
    "pals": 933,
    "bestIv": {
     "name": "Volcanic Monster Ice",
